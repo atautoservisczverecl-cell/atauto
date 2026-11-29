@@ -44,11 +44,21 @@ const id = 'rez';
 
   <fieldset>
     <legend><span class="n">2</span> Termín</legend>
-    <div class="row">
-      <div class="f"><label for={`${id}-date`}>Preferovaný den *</label><input id={`${id}-date`} name="date" type="date" required /></div>
-      <div class="f"><label for={`${id}-date2`}>Náhradní den</label><input id={`${id}-date2`} name="date_alt" type="date" /></div>
+    <div class="f">
+      <span class="label" id={`${id}-cal-l`}>Preferovaný den *</span>
+      <input type="hidden" name="date" value="" />
+      <div class="cal" role="group" aria-labelledby={`${id}-cal-l`}>
+        <div class="cal-head">
+          <button type="button" class="cal-nav" data-dir="-1" aria-label="Předchozí měsíc"><Icon name="chevron" size={18} /></button>
+          <strong class="cal-title" aria-live="polite"></strong>
+          <button type="button" class="cal-nav" data-dir="1" aria-label="Další měsíc"><Icon name="chevron" size={18} /></button>
+        </div>
+        <div class="cal-dow" aria-hidden="true"><span>Po</span><span>Út</span><span>St</span><span>Čt</span><span>Pá</span><span>So</span><span>Ne</span></div>
+        <div class="cal-grid"></div>
+        <p class="cal-picked" hidden></p>
+      </div>
     </div>
-    <p class="date-msg" aria-live="polite">Otevřeno {site.hours}. Víkendy a státní svátky nelze vybrat.</p>
+    <p class="date-msg" aria-live="polite">Otevřeno {site.hours}. Šedé dny (víkendy, svátky a obsazené dny) nelze vybrat.</p>
     <div class="f">
       <span class="label" id={`${id}-tw`}>Kdy přijedete</span>
       <div class="chips" role="radiogroup" aria-labelledby={`${id}-tw`}>
@@ -120,6 +130,22 @@ const id = 'rez';
   input:focus, select:focus, textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: var(--red); }
   [aria-invalid=true] { border-color: var(--red) !important; background: var(--red-soft) !important; }
 
+  .cal { border: 1px solid #c9ced4; border-radius: 10px; background: #fff; padding: .75rem; max-width: 420px; }
+  .cal.invalid { border-color: var(--red); background: var(--red-soft); }
+  .cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: .5rem; }
+  .cal-title { font: 700 1.05rem var(--font-display); text-transform: capitalize; }
+  .cal-nav { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #dde1e5; background: #fff; border-radius: 8px; cursor: pointer; color: var(--text); }
+  .cal-nav[data-dir="-1"] :global(svg) { transform: rotate(180deg); }
+  .cal-nav:disabled { opacity: .3; cursor: default; }
+  .cal-dow, .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+  .cal-dow span { font-size: .78rem; font-weight: 600; color: var(--text-soft); padding: .2rem 0; }
+  .cal-grid :global(button) { aspect-ratio: 1; min-height: 38px; border: 0; border-radius: 8px; background: #f1f3f5; font: 600 .95rem var(--font-body); color: var(--text); cursor: pointer; }
+  .cal-grid :global(button):hover:not(:disabled) { background: #fde3e1; }
+  .cal-grid :global(button):disabled { background: transparent; color: #b7bcc2; cursor: not-allowed; text-decoration: line-through; text-decoration-color: #d5d9dd; }
+  .cal-grid :global(button)[aria-pressed="true"] { background: var(--red); color: #fff; }
+  .cal-grid :global(button).today { box-shadow: inset 0 0 0 2px #c9ced4; }
+  .cal-grid :global(button):focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+  .cal-picked { margin: .6rem 0 0; font-weight: 600; color: var(--text); }
   .svc-pick { display: grid; gap: .75rem; }
   @media (min-width: 720px) { .svc-pick { grid-template-columns: repeat(6, 1fr); } .svc-pick > .pick { grid-column: span 2; } .svc-pick > .pick:nth-child(n+4) { grid-column: span 3; } }
   .pick { position: relative; cursor: pointer; font-weight: 400; }
@@ -160,7 +186,6 @@ const id = 'rez';
 <script>
   import { insert, blockedDays, live } from '../lib/cms-public';
   let blocked = new Set<string>();
-  blockedDays().then((d) => (blocked = new Set(d)));
   // Státní svátky ČR (pevné + Velký pátek a Velikonoční pondělí)
   const easter = (y: number) => {
     const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
@@ -190,23 +215,51 @@ const id = 'rez';
     const success = form.nextElementSibling as HTMLElement;
     const msg = form.querySelector<HTMLElement>('.date-msg')!;
     const defaultMsg = msg.textContent;
-    const dates = form.querySelectorAll<HTMLInputElement>('input[type=date]');
     const pickWrap = form.querySelector<HTMLElement>('.svc-pick')!;
     const boxes = Array.from(form.querySelectorAll<HTMLInputElement>('input[name=services]'));
+    const dateIn = form.querySelector<HTMLInputElement>('input[name=date]')!;
+    const cal = form.querySelector<HTMLElement>('.cal')!;
+    const grid = cal.querySelector<HTMLElement>('.cal-grid')!;
+    const title = cal.querySelector<HTMLElement>('.cal-title')!;
+    const picked = cal.querySelector<HTMLElement>('.cal-picked')!;
+    const [prevB, nextB] = Array.from(cal.querySelectorAll<HTMLButtonElement>('.cal-nav'));
 
-    // Nejbližší možný termín: další pracovní den
-    const min = new Date(); min.setDate(min.getDate() + 1);
-    while (closedReason(iso(min))) min.setDate(min.getDate() + 1);
-    const max = new Date(); max.setDate(max.getDate() + 90);
-    dates.forEach((el) => { el.min = iso(min); el.max = iso(max); });
+    // Nejbližší možný termín: další pracovní den, nejpozději za 3 měsíce
+    const minD = new Date(); minD.setDate(minD.getDate() + 1);
+    while (closedReason(iso(minD))) minD.setDate(minD.getDate() + 1);
+    const maxD = new Date(); maxD.setDate(maxD.getDate() + 90);
+    const minS = iso(minD), maxS = iso(maxD), todayS = iso(new Date());
+    let view = new Date(minD.getFullYear(), minD.getMonth(), 1);
 
-    const check = (el: HTMLInputElement) => {
-      const r = closedReason(el.value) || (el.value && (el.value < el.min || el.value > el.max) ? 'Vyberte prosím den v rozmezí příštích tří měsíců.' : '');
-      el.setCustomValidity(r);
-      if (r) { el.setAttribute('aria-invalid', 'true'); msg.textContent = r; msg.classList.add('bad'); }
-      else { el.removeAttribute('aria-invalid'); if (![...dates].some((d) => d.validationMessage)) { msg.textContent = defaultMsg; msg.classList.remove('bad'); } }
+    const render = () => {
+      title.textContent = view.toLocaleDateString('cs-CZ', { month: 'long', year: 'numeric' });
+      prevB.disabled = view <= new Date(minD.getFullYear(), minD.getMonth(), 1);
+      nextB.disabled = view >= new Date(maxD.getFullYear(), maxD.getMonth(), 1);
+      grid.innerHTML = '';
+      const lead = (view.getDay() + 6) % 7;
+      for (let i = 0; i < lead; i++) grid.append(document.createElement('span'));
+      const days = new Date(view.getFullYear(), view.getMonth() + 1, 0).getDate();
+      for (let d = 1; d <= days; d++) {
+        const v = iso(new Date(view.getFullYear(), view.getMonth(), d));
+        const b = document.createElement('button'); b.type = 'button'; b.textContent = String(d); b.dataset.d = v;
+        const reason = v < minS || v > maxS ? 'nelze vybrat' : closedReason(v) ? 'zavřeno' : '';
+        b.disabled = !!reason;
+        b.setAttribute('aria-label', `${fmt(v)}${reason ? ` – ${reason}` : ''}`);
+        b.setAttribute('aria-pressed', String(dateIn.value === v));
+        if (v === todayS) b.classList.add('today');
+        grid.append(b);
+      }
     };
-    dates.forEach((el) => el.addEventListener('change', () => check(el)));
+    grid.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest('button'); if (!b || b.disabled) return;
+      dateIn.value = b.dataset.d!; cal.classList.remove('invalid');
+      picked.textContent = `Vybráno: ${fmt(dateIn.value)}`; picked.hidden = false;
+      msg.textContent = defaultMsg; msg.classList.remove('bad'); render();
+      (grid.querySelector('[aria-pressed="true"]') as HTMLElement | null)?.focus();
+    });
+    [prevB, nextB].forEach((b) => b.addEventListener('click', () => { view = new Date(view.getFullYear(), view.getMonth() + Number(b.dataset.dir), 1); render(); }));
+    blockedDays().then((d) => { blocked = new Set(d); render(); });
+    render();
 
     // Předvýběr služby z odkazu (#olej-prevodovka, #olej-motor, #diagnostika, #pneuservis, #klimatizace)
     const preselect = () => { const h = location.hash.slice(1); const b = boxes.find((x) => x.dataset.svc === h); if (b) { b.checked = true; pickWrap.classList.remove('invalid'); form.scrollIntoView({ behavior: 'smooth', block: 'start' }); } };
@@ -219,13 +272,13 @@ const id = 'rez';
       e.preventDefault();
       err.hidden = true;
       if (!boxes.some((b) => b.checked)) { pickWrap.classList.add('invalid'); return showError('Vyberte prosím alespoň jednu službu.', boxes[0]); }
-      dates.forEach(check);
+      if (!dateIn.value || closedReason(dateIn.value)) { cal.classList.add('invalid'); return showError('Vyberte prosím v kalendáři preferovaný den.', grid.querySelector('button:not(:disabled)')); }
       form.querySelectorAll('[aria-invalid]').forEach((el) => { if (!(el as HTMLInputElement).validationMessage) el.removeAttribute('aria-invalid'); });
       const invalid = Array.from(form.querySelectorAll<HTMLInputElement>('input,select,textarea')).filter((el) => !el.checkValidity());
       if (invalid.length) {
         invalid.forEach((el) => el.setAttribute('aria-invalid', 'true'));
         const name = form.querySelector(`label[for="${invalid[0].id}"]`)?.textContent?.replace('*', '').trim();
-        return showError(invalid[0].validationMessage && invalid[0].type === 'date' && closedReason(invalid[0].value) ? closedReason(invalid[0].value) : `Vyplňte prosím pole „${name ?? 'označené hvězdičkou'}“.`, invalid[0]);
+        return showError(`Vyplňte prosím pole „${name ?? 'označené hvězdičkou'}“.`, invalid[0]);
       }
       const btn = form.querySelector<HTMLButtonElement>('.btn-submit')!;
       btn.disabled = true; const label = btn.innerHTML; btn.textContent = 'Odesílám…';
@@ -233,7 +286,7 @@ const id = 'rez';
       let demo = false, saved = false;
       const s = (k: string) => (String(fd.get(k) || '').trim() || null);
       try {
-        await insert('bookings', { services: fd.getAll('services'), date: s('date'), date_alt: s('date_alt'), time_window: s('time'), wait: s('wait'), brand: s('brand'), model: s('model'), year: s('year'), engine: s('engine'), km: s('km'), vin: s('vin'), name: s('name'), phone: s('phone'), email: s('email'), message: s('message') });
+        await insert('bookings', { services: fd.getAll('services'), date: s('date'), time_window: s('time'), wait: s('wait'), brand: s('brand'), model: s('model'), year: s('year'), engine: s('engine'), km: s('km'), vin: s('vin'), name: s('name'), phone: s('phone'), email: s('email'), message: s('message') });
         saved = true;
       } catch {}
       try {

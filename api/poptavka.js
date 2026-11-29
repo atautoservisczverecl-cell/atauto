@@ -34,18 +34,22 @@ export default async function handler(req, res) {
     }
 
     const rows = Object.entries(fields).map(([k, v]) => `<tr><th align="left" style="padding:4px 12px 4px 0">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('');
-    const r = await fetch('https://api.resend.com/emails', {
+    const msg = {
+      to: (process.env.INQUIRY_TO || 'info@atautoservis.cz').split(',').map((s) => s.trim()).filter(Boolean),
+      reply_to: email || undefined,
+      subject: fields.form === 'rezervace' ? `Rezervace: ${fields.services || ''} – ${fields.date || ''} – ${name}` : `Poptávka z webu: ${fields.brand || ''} ${fields.model || ''} – ${name}`.replace(/\s+/g, ' '),
+      html: `<h2>${fields.form === 'rezervace' ? 'Nová rezervace termínu' : 'Nová poptávka z webu'}</h2><table>${rows}</table>`,
+      attachments,
+    };
+    const send = (from) => fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        from: process.env.INQUIRY_FROM || 'Web A.T. Autoservis <web@atautoservis.cz>',
-        to: (process.env.INQUIRY_TO || 'info@atautoservis.cz').split(',').map((s) => s.trim()).filter(Boolean),
-        reply_to: email || undefined,
-        subject: fields.form === 'rezervace' ? `Rezervace: ${fields.services || ''} – ${fields.date || ''} – ${name}` : `Poptávka z webu: ${fields.brand || ''} ${fields.model || ''} – ${name}`.replace(/\s+/g, ' '),
-        html: `<h2>${fields.form === 'rezervace' ? 'Nová rezervace termínu' : 'Nová poptávka z webu'}</h2><table>${rows}</table>`,
-        attachments,
-      }),
+      body: JSON.stringify({ from, ...msg }),
     });
+    let r = await send(process.env.INQUIRY_FROM || 'Web A.T. Autoservis <web@atautoservis.cz>');
+    // Dokud není v Resend ověřená doména atautoservis.cz, pošli přes testovacího odesílatele Resend
+    // (ten doručí jen na e-mail, pod kterým je účet v Resend založený).
+    if (!r.ok && (r.status === 403 || r.status === 422)) { console.error('resend from-domain', r.status, await r.text()); r = await send('Web A.T. Autoservis <onboarding@resend.dev>'); }
     if (!r.ok) { console.error('resend', r.status, await r.text()); return res.status(502).json({ ok: false, error: 'Odeslání se nepovedlo. Zavolejte nám prosím.' }); }
     return res.status(200).json({ ok: true });
   } catch (e) {
