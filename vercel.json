@@ -107,5 +107,11 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/stav-odesilani/",
+      "destination": "/api/poptavka?check=1"
+    }
   ]
 }

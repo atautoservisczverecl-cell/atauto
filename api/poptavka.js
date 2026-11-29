@@ -6,6 +6,7 @@ const MAX_FILES = 3, MAX_TOTAL = 8 * 1024 * 1024;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 export default async function handler(req, res) {
+  if (req.method === 'GET' && String(req.url || '').includes('check=1')) return res.status(200).json(await check());
   if (req.method !== 'POST') return res.status(405).json({ ok: false, error: 'method' });
   try {
     const chunks = []; for await (const c of req) chunks.push(c);
@@ -49,10 +50,24 @@ export default async function handler(req, res) {
     let r = await send(process.env.INQUIRY_FROM || 'Web A.T. Autoservis <web@atautoservis.cz>');
     // Dokud není v Resend ověřená doména atautoservis.cz, pošli přes testovacího odesílatele Resend
     // (ten doručí jen na e-mail, pod kterým je účet v Resend založený).
-    if (!r.ok && (r.status === 403 || r.status === 422)) { console.error('resend from-domain', r.status, await r.text()); r = await send('Web A.T. Autoservis <onboarding@resend.dev>'); }
+    if (!r.ok && r.status >= 400 && r.status < 500 && r.status !== 401) { console.error('resend from-domain', r.status, await r.text()); r = await send('Web A.T. Autoservis <onboarding@resend.dev>'); }
     if (!r.ok) { console.error('resend', r.status, await r.text()); return res.status(502).json({ ok: false, error: 'Odeslání se nepovedlo. Zavolejte nám prosím.' }); }
     return res.status(200).json({ ok: true });
   } catch (e) {
     console.error(e); return res.status(500).json({ ok: false, error: 'Odeslání se nepovedlo. Zavolejte nám prosím.' });
   }
+}
+
+// Diagnostika odesílání (bez tajných údajů): /stav-odesilani/
+async function check() {
+  const key = process.env.RESEND_API_KEY;
+  const out = { resendKey: key ? `nastaven (${key.slice(0, 3)}…, ${key.length} znaků)` : 'CHYBÍ', to: process.env.INQUIRY_TO || 'info@atautoservis.cz (výchozí)', from: process.env.INQUIRY_FROM || 'web@atautoservis.cz (výchozí)' };
+  if (!key) return out;
+  try {
+    const r = await fetch('https://api.resend.com/domains', { headers: { Authorization: `Bearer ${key}` } });
+    const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch {}
+    out.resendStatus = r.status;
+    out.domains = r.ok && j?.data ? j.data.map((d) => `${d.name}: ${d.status}`) : (j?.message || t.slice(0, 200));
+  } catch (e) { out.resendError = String(e); }
+  return out;
 }
