@@ -4,4 +4,4 @@ Astro 5 (statický web) + Vercel funkce v `api/` + administrace na `/administrac
 
 - `npm install`, `npm run dev`, `npm run build`
 - Databáze: `supabase/schema.sql`
-- Proměnné prostředí (Vercel): RESEND_API_KEY, INQUIRY_TO, INQUIRY_FROM, PUBLIC_SUPABASE_URL, PUBLIC_SUPABASE_ANON_KEY, DEPLOY_HOOK_URL
+- Proměnné prostředí (Vercel): RESEND_API_KEY (povinné), INQUIRY_TO, INQUIRY_FROM, DEPLOY_HOOK_URL. Kontrola odesílání: /stav-odesilani/
