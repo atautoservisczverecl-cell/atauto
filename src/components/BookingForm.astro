@@ -1,5 +1,5 @@
 ---
-// Rezervace termínu (výměna oleje v převodovce / v motoru, diagnostika převodovky).
+// Rezervace termínu: 3 hlavní služby (převodovky) + doplňkové služby.
 // Odesílá na stejnou serverovou funkci jako poptávka (/api/poptavka, form=rezervace).
 // Termín je předběžný – servis ho potvrdí telefonicky nebo e-mailem.
 import Icon from './Icon.astro';
@@ -7,9 +7,10 @@ import { site } from '../data/site';
 export const bookingServices = [
   { id: 'olej-prevodovka', icon: 'oil', title: 'Výměna oleje v převodovce', text: 'Dynamická výměna s proplachem měniče a chladiče.', link: '/vymena-oleje-automaticka-prevodovka/#cenik', linkText: 'Orientační ceník' },
   { id: 'diagnostika', icon: 'scan', title: 'Diagnostika převodovky', text: 'Chybové kódy, živá data, kontrola oleje a zkušební jízda.', link: '/diagnostika-automaticke-prevodovky/', linkText: 'Co diagnostika obnáší' },
-  { id: 'olej-motor', icon: 'drop', title: 'Výměna oleje v motoru', text: 'Motorový olej a filtr podle předpisu výrobce.' },
-  { id: 'pneuservis', icon: 'tire', title: 'Pneuservis', text: 'Přezutí, vyvážení a přehození kol 13″ až 21″.' },
-  { id: 'klimatizace', icon: 'snow', title: 'Plnění klimatizace', text: 'Chladivo R134a i R1234yf.' },
+  { id: 'oprava', icon: 'wrench', title: 'Oprava a repase převodovky', text: 'Převodovku prohlédneme a opravu vám předem vysvětlíme a naceníme.', link: '/oprava-automaticke-prevodovky/', linkText: 'Jak probíhá oprava' },
+  { id: 'olej-motor', icon: 'drop', title: 'Výměna oleje v motoru', text: 'Motorový olej a filtr podle předpisu výrobce.', extra: true },
+  { id: 'pneuservis', icon: 'tire', title: 'Pneuservis', text: 'Přezutí, vyvážení a přehození kol 13″ až 21″.', extra: true },
+  { id: 'klimatizace', icon: 'snow', title: 'Plnění klimatizace', text: 'Chladivo R134a i R1234yf.', extra: true },
 ];
 const brands = ['Alfa Romeo','Audi','BMW','Citroën','Cupra','Dacia','Fiat','Ford','Honda','Hyundai','Chevrolet','Chrysler','Jaguar','Jeep','Kia','Land Rover','Lexus','Mazda','Mercedes-Benz','Mini','Mitsubishi','Nissan','Opel','Peugeot','Porsche','Renault','Seat','Subaru','Suzuki','Škoda','Toyota','Volkswagen','Volvo','Jiná značka'];
 const years = Array.from({ length: new Date().getFullYear() - 1989 }, (_, i) => new Date().getFullYear() - i);
@@ -25,7 +26,7 @@ const id = 'rez';
     <legend><span class="n">1</span> Služba</legend>
     <p class="hint">Můžete vybrat i víc služeb najednou.</p>
     <div class="svc-pick">
-      {bookingServices.map((s) => (
+      {bookingServices.filter((s) => !s.extra).map((s) => (
         <label class="pick" id={`sluzba-${s.id}`}>
           <input type="checkbox" name="services" value={s.title} data-svc={s.id} />
           <span class="pick-box">
@@ -36,6 +37,19 @@ const id = 'rez';
           </span>
         </label>
       ))}
+      <p class="extra-h">Doplňkové služby</p>
+      <div class="svc-extra">
+        {bookingServices.filter((s) => s.extra).map((s) => (
+          <label class="pick pick-sm" id={`sluzba-${s.id}`} title={s.text}>
+            <input type="checkbox" name="services" value={s.title} data-svc={s.id} />
+            <span class="pick-box">
+              <span class="pick-ic"><Icon name={s.icon} size={18} /></span>
+              <span class="pick-t">{s.title}</span>
+              <span class="pick-check"><Icon name="check" size={12} /></span>
+            </span>
+          </label>
+        ))}
+      </div>
     </div>
     <p class="svc-links">
       {bookingServices.filter((s) => s.link).map((s) => <a href={s.link}>{s.linkText} <Icon name="chevron" size={14} /></a>)}
@@ -147,7 +161,13 @@ const id = 'rez';
   .cal-grid :global(button):focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
   .cal-picked { margin: .6rem 0 0; font-weight: 600; color: var(--text); }
   .svc-pick { display: grid; gap: .75rem; }
-  @media (min-width: 720px) { .svc-pick { grid-template-columns: repeat(6, 1fr); } .svc-pick > .pick { grid-column: span 2; } .svc-pick > .pick:nth-child(n+4) { grid-column: span 3; } }
+  @media (min-width: 720px) { .svc-pick { grid-template-columns: repeat(3, 1fr); } }
+  .extra-h, .svc-extra { grid-column: 1 / -1; }
+  .extra-h { margin: .6rem 0 -.25rem; font: 600 .78rem var(--font-display); letter-spacing: .12em; text-transform: uppercase; color: var(--text-soft); }
+  .svc-extra { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .pick-sm .pick-box { display: flex; align-items: center; gap: .45rem; padding: .5rem .7rem .5rem .65rem; border-width: 1px; border-radius: 999px; }
+  .pick-sm .pick-t { font-size: .9rem; padding-right: 0; }
+  .pick-sm .pick-check { position: static; width: 1.1rem; height: 1.1rem; border-width: 1px; }
   .pick { position: relative; cursor: pointer; font-weight: 400; }
   .pick input { position: absolute; opacity: 0; inset: 0; }
   .pick-box { position: relative; display: grid; gap: .35rem; height: 100%; padding: 1rem 1rem 1.1rem; border: 1.5px solid #c9ced4; border-radius: 8px; background: #fff; transition: border-color .15s, box-shadow .15s; }
@@ -261,7 +281,7 @@ const id = 'rez';
     blockedDays().then((d) => { blocked = new Set(d); render(); });
     render();
 
-    // Předvýběr služby z odkazu (#olej-prevodovka, #olej-motor, #diagnostika, #pneuservis, #klimatizace)
+    // Předvýběr služby z odkazu (#olej-prevodovka, #olej-motor, #diagnostika, #oprava, #pneuservis, #klimatizace)
     const preselect = () => { const h = location.hash.slice(1); const b = boxes.find((x) => x.dataset.svc === h); if (b) { b.checked = true; pickWrap.classList.remove('invalid'); form.scrollIntoView({ behavior: 'smooth', block: 'start' }); } };
     const h0 = location.hash.slice(1); const b0 = boxes.find((x) => x.dataset.svc === h0); if (b0) b0.checked = true;
     window.addEventListener('hashchange', preselect);
