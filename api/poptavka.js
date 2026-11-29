@@ -50,8 +50,9 @@ export default async function handler(req, res) {
     let r = await send(process.env.INQUIRY_FROM || 'Web A.T. Autoservis <web@atautoservis.cz>');
     // Dokud není v Resend ověřená doména atautoservis.cz, pošli přes testovacího odesílatele Resend
     // (ten doručí jen na e-mail, pod kterým je účet v Resend založený).
-    if (!r.ok && r.status >= 400 && r.status < 500 && r.status !== 401) { console.error('resend from-domain', r.status, await r.text()); r = await send('Web A.T. Autoservis <onboarding@resend.dev>'); }
-    if (!r.ok) { console.error('resend', r.status, await r.text()); return res.status(502).json({ ok: false, error: 'Odeslání se nepovedlo. Zavolejte nám prosím.' }); }
+    let first = '';
+    if (!r.ok && r.status >= 400 && r.status < 500 && r.status !== 401) { first = `${r.status} ${(await r.text()).slice(0, 300)}`; console.error('resend from-domain', first); r = await send('Web A.T. Autoservis <onboarding@resend.dev>'); }
+    if (!r.ok) { const second = `${r.status} ${(await r.text()).slice(0, 300)}`; console.error('resend', second); return res.status(502).json({ ok: false, error: 'Odeslání se nepovedlo. Zavolejte nám prosím.', detail: { odesilatelWeb: first, zaloha: second } }); }
     return res.status(200).json({ ok: true });
   } catch (e) {
     console.error(e); return res.status(500).json({ ok: false, error: 'Odeslání se nepovedlo. Zavolejte nám prosím.' });
