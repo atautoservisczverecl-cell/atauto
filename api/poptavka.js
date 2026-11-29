@@ -6,7 +6,7 @@ const MAX_FILES = 3, MAX_TOTAL = 8 * 1024 * 1024;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 export default async function handler(req, res) {
-  if (req.method === 'GET' && String(req.url || '').includes('check=1')) return res.status(200).json(await check());
+  if (req.method === 'GET' && String(req.url || '').includes('check=1')) { res.setHeader('Cache-Control', 'no-store'); return res.status(200).json(await check()); }
   if (req.method !== 'POST') return res.status(405).json({ ok: false, error: 'method' });
   try {
     const chunks = []; for await (const c of req) chunks.push(c);
@@ -61,7 +61,9 @@ export default async function handler(req, res) {
 // Diagnostika odesílání (bez tajných údajů): /stav-odesilani/
 async function check() {
   const key = process.env.RESEND_API_KEY;
-  const out = { resendKey: key ? `nastaven (${key.slice(0, 3)}…, ${key.length} znaků)` : 'CHYBÍ', to: process.env.INQUIRY_TO || 'info@atautoservis.cz (výchozí)', from: process.env.INQUIRY_FROM || 'web@atautoservis.cz (výchozí)' };
+  const out = { resendKey: key ? `nastaven (${key.slice(0, 3)}…, ${key.length} znaků)` : 'CHYBÍ', to: process.env.INQUIRY_TO || 'info@atautoservis.cz (výchozí)', from: process.env.INQUIRY_FROM || 'web@atautoservis.cz (výchozí)',
+    cas: new Date().toISOString(), prostredi: process.env.VERCEL_ENV || '?', projekt: process.env.VERCEL_PROJECT_PRODUCTION_URL || '?', commit: (process.env.VERCEL_GIT_COMMIT_SHA || '').slice(0, 7),
+    nazvyPromennych: Object.keys(process.env).filter((k) => /RESEND|INQUIRY|MAIL/i.test(k)) };
   if (!key) return out;
   try {
     const r = await fetch('https://api.resend.com/domains', { headers: { Authorization: `Bearer ${key}` } });
