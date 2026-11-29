@@ -27,7 +27,7 @@ const mobileNav = cmsMenu.filter((n) => n.in_mobile);
           <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>
         ))}
         <li class="has-sub">
-          <button type="button" class="sub-btn" aria-expanded="false" aria-current={otherServices.some((o) => path.startsWith(o.href)) ? 'page' : undefined}>Další servis <Icon name="chevron" size={14} /></button>
+          <button type="button" class="sub-btn" aria-expanded="false" aria-current={otherServices.some((o) => path.startsWith(o.href)) ? 'page' : undefined}>Další služby <Icon name="chevron" size={14} /></button>
           <div class="sub">
             {otherServices.map((o) => <a href={o.href}><strong>{o.label}</strong><small>{o.sub}</small></a>)}
             <a class="sub-book" href="/rezervace/">Rezervovat termín online <Icon name="arrow" size={14} /></a>
@@ -56,7 +56,7 @@ const mobileNav = cmsMenu.filter((n) => n.in_mobile);
     <div class="mm-grid">
       {transmissionLinks.map((t) => <a href={t.href}><strong>{t.label}</strong><small>{t.sub}</small></a>)}
     </div>
-    <p class="mm-label">Další servis</p>
+    <p class="mm-label">Další služby</p>
     <div class="mm-grid mm-other">
       {otherServices.map((o) => <a href={o.href}><strong>{o.label}</strong><small>{o.sub}</small></a>)}
     </div>

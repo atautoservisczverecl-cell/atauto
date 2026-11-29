@@ -7,7 +7,7 @@ import { site } from '../data/site';
 export const bookingServices = [
   { id: 'olej-prevodovka', icon: 'oil', title: 'Výměna oleje v převodovce', text: 'Dynamická výměna s proplachem měniče a chladiče.', link: '/vymena-oleje-automaticka-prevodovka/#cenik', linkText: 'Orientační ceník' },
   { id: 'diagnostika', icon: 'scan', title: 'Diagnostika převodovky', text: 'Chybové kódy, živá data, kontrola oleje a zkušební jízda.', link: '/diagnostika-automaticke-prevodovky/', linkText: 'Co diagnostika obnáší' },
-  { id: 'oprava', icon: 'wrench', title: 'Oprava a repase převodovky', text: 'Převodovku prohlédneme a opravu vám předem vysvětlíme a naceníme.', link: '/oprava-automaticke-prevodovky/', linkText: 'Jak probíhá oprava' },
+  { id: 'oprava', icon: 'wrench', title: 'Oprava automatické převodovky', text: 'Oprava i kompletní repase. Převodovku prohlédneme a opravu vám předem vysvětlíme a naceníme.', link: '/oprava-automaticke-prevodovky/', linkText: 'Jak probíhá oprava' },
   { id: 'olej-motor', icon: 'drop', title: 'Výměna oleje v motoru', text: 'Motorový olej a filtr podle předpisu výrobce.', extra: true },
   { id: 'pneuservis', icon: 'tire', title: 'Pneuservis', text: 'Přezutí, vyvážení a přehození kol 13″ až 21″.', extra: true },
   { id: 'klimatizace', icon: 'snow', title: 'Plnění klimatizace', text: 'Chladivo R134a i R1234yf.', extra: true },
@@ -37,7 +37,7 @@ const id = 'rez';
           </span>
         </label>
       ))}
-      <p class="extra-h">Doplňkové služby</p>
+      <p class="extra-h">Další služby</p>
       <div class="svc-extra">
         {bookingServices.filter((s) => s.extra).map((s) => (
           <label class="pick pick-sm" id={`sluzba-${s.id}`} title={s.text}>
