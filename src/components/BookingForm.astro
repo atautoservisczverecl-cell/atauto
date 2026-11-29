@@ -316,7 +316,7 @@ const id = 'rez';
       } catch (ex: any) {
         if (ex instanceof TypeError || location.hostname.endsWith('claude.ai') || location.protocol === 'file:') demo = true;
         else if (saved) { /* rezervace je v databázi, jen e-mail neodešel */ }
-        else { btn.disabled = false; btn.innerHTML = label; return showError(`${ex.message} Zkuste to prosím znovu, nebo zavolejte na 721 004 440.`); }
+        else { btn.disabled = false; btn.innerHTML = label; return showError('Rezervaci se nepodařilo odeslat. Zkuste to prosím znovu, nebo zavolejte na 721 004 440.'); }
       }
       const w = window as any; (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', form_id: 'rezervace', services: fd.getAll('services').join(', '), page_path: location.pathname });
       success.querySelector<HTMLElement>('.sum')!.textContent = `${fd.getAll('services').join(' + ')} · ${fmt(String(fd.get('date')))}, ${String(fd.get('time')).replace('Je mi to jedno', 'čas dle domluvy')}`;
