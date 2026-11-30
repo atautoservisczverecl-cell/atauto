@@ -1,10 +1,11 @@
 ---
+import { site } from '../data/site';
 // Cookie lišta s Google Consent Mode v2. Analytika a marketing se spustí až po souhlasu.
 ---
-<div class="consent" id="consent" hidden role="dialog" aria-labelledby="consent-title" aria-modal="false">
+<div class="consent" id="consent" data-pixel={site.metaPixelId} hidden role="dialog" aria-labelledby="consent-title" aria-modal="false">
   <div class="consent-in">
     <p id="consent-title" class="consent-h">Cookies na tomto webu</p>
-    <p>Nezbytné cookies zajišťují fungování webu. Se svolením použijeme i analytické cookies (návštěvnost, Google Analytics) a marketingové cookies (měření reklam Google Ads). Volbu můžete kdykoli změnit v patičce. <a href="/cookies/">Více o cookies</a></p>
+    <p>Nezbytné cookies zajišťují fungování webu. Se svolením použijeme i analytické cookies (návštěvnost, Google Analytics) a marketingové cookies (měření reklam Google Ads a Facebook/Instagram). Volbu můžete kdykoli změnit v patičce. <a href="/cookies/">Více o cookies</a></p>
     <div class="consent-opts" id="consent-opts" hidden>
       <label><input type="checkbox" checked disabled /> Nezbytné</label>
       <label><input type="checkbox" id="c-analytics" /> Analytické</label>
@@ -43,6 +44,14 @@
         ad_personalization: c.marketing ? 'granted' : 'denied',
       });
     }
+    // Meta (Facebook) Pixel jen se souhlasem s marketingovými cookies
+    const pixel = el.dataset.pixel;
+    if (pixel && c.marketing && !w.fbq) {
+      const f: any = (w.fbq = function (...a: any[]) { f.callMethod ? f.callMethod.apply(f, a) : f.queue.push(a); });
+      if (!w._fbq) w._fbq = f; f.push = f; f.loaded = true; f.version = '2.0'; f.queue = [];
+      const s = document.createElement('script'); s.async = true; s.src = 'https://connect.facebook.net/en_US/fbevents.js'; document.head.appendChild(s);
+      w.fbq('init', pixel); w.fbq('track', 'PageView');
+    } else if (w.fbq) w.fbq('consent', c.marketing ? 'grant' : 'revoke');
     (w.dataLayer = w.dataLayer || []).push({ event: 'consent_update', consent_analytics: c.analytics, consent_marketing: c.marketing });
   };
   const save = (c: Choice) => { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch {} apply(c); el.hidden = true; };

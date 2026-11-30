@@ -24,5 +24,6 @@ export const site = {
   // Doplnit před spuštěním:
   gtmId: '', // např. GTM-XXXXXXX
   ga4Id: '', // např. G-XXXXXXXXXX
+  metaPixelId: '2530215147378910', // Meta (Facebook) Pixel „AT Autoservis - pixel“, načte se až po souhlasu s marketingovými cookies
 };
 export const yearsOnMarket = new Date().getFullYear() - site.since;

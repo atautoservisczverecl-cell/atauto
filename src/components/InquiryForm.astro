@@ -154,7 +154,7 @@ const years = Array.from({ length: new Date().getFullYear() - 1989 }, (_, i) => 
         if (ex instanceof TypeError || location.hostname.endsWith('claude.ai') || location.protocol === 'file:') demo = true;
         else { btn.disabled = false; btn.innerHTML = label; return showError(ex.message?.includes('Zavolejte') ? 'Poptávku se nepodařilo odeslat. Zkuste to prosím znovu, nebo zavolejte na 721 004 440.' : `${ex.message} Zkuste to prosím znovu, nebo zavolejte na 721 004 440.`); }
       }
-      const w = window as any; (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', form_id: form.id, page_path: location.pathname });
+      const w = window as any; (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', form_id: form.id, page_path: location.pathname }); if (typeof w.fbq === 'function') w.fbq('track', 'Lead', { content_name: 'poptavka' });
       form.hidden = true; success.hidden = false;
       if (demo) success.querySelector<HTMLElement>('.demo-note')!.hidden = false;
       success.style.scrollMarginTop = '96px'; success.focus({ preventScroll: true }); success.scrollIntoView({ behavior: 'smooth', block: 'start' });
