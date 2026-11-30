@@ -36,7 +36,7 @@ function layout({ preheader, title, intro, table, cta, footerNote }) {
 <div style="display:none;max-height:0;overflow:hidden;opacity:0">${esc(preheader)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${BG}"><tr><td align="center" style="padding:24px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:10px;overflow:hidden">
-  <tr><td style="background:${DARK};padding:22px 28px;border-bottom:4px solid ${RED}">
+  <tr><td style="background:${RED};padding:22px 28px;border-bottom:4px solid ${DARK}">
     <a href="${SITE}" style="text-decoration:none"><img src="${LOGO}" width="240" alt="A.T. AUTOSERVIS – automatické převodovky" style="display:block;width:240px;max-width:100%;height:auto;border:0;color:#ffffff;${FONT};font-size:20px;font-weight:bold"></a>
   </td></tr>
   <tr><td style="padding:28px 28px 8px">
@@ -46,13 +46,13 @@ function layout({ preheader, title, intro, table, cta, footerNote }) {
   </td></tr>
   ${cta ? `<tr><td style="padding:20px 28px 4px">${cta}</td></tr>` : ''}
   <tr><td style="padding:22px 28px 26px"><p style="${FONT};font-size:13px;line-height:1.6;color:${MUTED};margin:0">${footerNote}</p></td></tr>
-  <tr><td style="background:${DARK};padding:20px 28px;${FONT};font-size:13px;line-height:1.7;color:#c9ccd1">
+  <tr><td style="background:${RED};padding:20px 28px;${FONT};font-size:13px;line-height:1.7;color:#ffe3e1">
     <strong style="color:#ffffff">A.T. AUTOSERVIS</strong> · specialista na automatické převodovky od roku 1991<br>
     Nádražní 272, 253 01 Hostivice · Po–Pá 8:30–17:30<br>
     <a href="tel:+420721004440" style="color:#ffffff;text-decoration:none">+420 721 004 440</a> ·
     <a href="mailto:info@atautoservis.cz" style="color:#ffffff;text-decoration:none">info@atautoservis.cz</a> ·
     <a href="${SITE}" style="color:#ffffff;text-decoration:none">www.atautoservis.cz</a><br>
-    <span style="color:#8d929a">A.T. AUTO SERVICE s.r.o. · IČO 25669338</span>
+    <span style="color:#ffd0cc">A.T. AUTO SERVICE s.r.o. · IČO 25669338</span>
   </td></tr>
 </table></td></tr></table></body></html>`;
 }
