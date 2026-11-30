@@ -55,7 +55,7 @@ export default async function handler(req, res) {
     // (ten doručí jen na e-mail, pod kterým je účet v Resend založený).
     let first = '';
     if (!r.ok && r.status >= 400 && r.status < 500 && r.status !== 401) { first = `${r.status} ${(await r.text()).slice(0, 300)}`; console.error('resend from-domain', first); r = await send('Web A.T. Autoservis <onboarding@resend.dev>'); }
-    if (!r.ok) { const second = `${r.status} ${(await r.text()).slice(0, 300)}`; console.error('resend', second); return res.status(502).json({ ok: false, error: 'Odeslání se nepovedlo. Zavolejte nám prosím.', detail: { odesilatelWeb: first, zaloha: second } }); }
+    if (!r.ok) { const second = `${r.status} ${(await r.text()).slice(0, 300)}`; console.error('resend', second); return res.status(502).json({ ok: false, error: 'Odeslání se nepovedlo. Zavolejte nám prosím.' }); }
     // Potvrzení zákazníkovi (jen z ověřené domény; chyba potvrzení nevadí)
     if (ownDomain && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       try {
