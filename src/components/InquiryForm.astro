@@ -157,7 +157,7 @@ const years = Array.from({ length: new Date().getFullYear() - 1989 }, (_, i) => 
       const w = window as any; (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', form_id: form.id, page_path: location.pathname });
       form.hidden = true; success.hidden = false;
       if (demo) success.querySelector<HTMLElement>('.demo-note')!.hidden = false;
-      success.focus();
+      success.style.scrollMarginTop = '96px'; success.focus({ preventScroll: true }); success.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
 </script>

@@ -322,7 +322,7 @@ const id = 'rez';
       success.querySelector<HTMLElement>('.sum')!.textContent = `${fd.getAll('services').join(' + ')} · ${fmt(String(fd.get('date')))}, ${String(fd.get('time')).replace('Je mi to jedno', 'čas dle domluvy')}`;
       form.hidden = true; success.hidden = false;
       if (demo && !live) success.querySelector<HTMLElement>('.demo-note')!.hidden = false;
-      success.focus();
+      success.style.scrollMarginTop = '96px'; success.focus({ preventScroll: true }); success.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
 </script>
