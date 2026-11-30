@@ -127,6 +127,10 @@
     {
       "source": "/stav-odesilani/",
       "destination": "/api/poptavka?check=1"
+    },
+    {
+      "source": "/stav-administrace/",
+      "destination": "/api/publikovat?check=1"
     }
   ]
 }
