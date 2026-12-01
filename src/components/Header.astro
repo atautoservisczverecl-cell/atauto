@@ -103,6 +103,11 @@ const mobileNav = cmsMenu.filter((n) => n.in_mobile);
   .menu-btn { display: none; background: none; border: 1px solid var(--line-dark); color: #fff; border-radius: var(--radius); padding: .55rem; cursor: pointer; }
   .show-xs { display: none; }
   @media (max-width: 1599px) { .header-cta .hide-sm { display: none; } }
+  /* Pojistka proti překrývání (větší písmo, zoom, jiné fonty): třídy nastavuje skript níže */
+  .header.hdr-compact .header-cta .hide-sm { display: none; }
+  .header.hdr-collapse .nav { display: none; }
+  .header.hdr-collapse .menu-btn { display: inline-flex; }
+  .header.hdr-collapse .header-cta { margin-left: auto; }
   @media (max-width: 1359px) { .nav { display: none; } .menu-btn { display: inline-flex; } .header-cta { margin-left: auto; } }
   @media (max-width: 640px) { .hide-sm { display: none; } .header-in { min-height: 62px; } .logo img { width: 168px; } .logo { padding: 0 .65rem; } .header-in { gap: .6rem; } }
   @media (max-width: 480px) { .hide-xs { display: none; } .show-xs { display: inline; } .header-cta .btn { padding: .6rem .75rem; font-size: 1rem; } .header-cta { gap: .45rem; } .menu-btn { padding: .45rem; } }
@@ -128,6 +133,28 @@ const mobileNav = cmsMenu.filter((n) => n.in_mobile);
   .mm-addr strong { color: #fff; }
 </style>
 <script>
+  // Když se menu a tlačítka v hlavičce nevejdou vedle sebe, schovej nejdřív „Poptat opravu“, pak přepni na menu „☰“.
+  {
+    const header = document.querySelector<HTMLElement>('header.header');
+    const nav = header?.querySelector<HTMLElement>('.nav');
+    const cta = header?.querySelector<HTMLElement>('.header-cta');
+    const overlaps = () => {
+      if (!nav || !cta || getComputedStyle(nav).display === 'none') return false;
+      const items = nav.querySelectorAll<HTMLElement>(':scope > ul > li');
+      const last = items[items.length - 1]; if (!last) return false;
+      return last.getBoundingClientRect().right > cta.getBoundingClientRect().left - 12;
+    };
+    const fit = () => {
+      if (!header) return;
+      header.classList.remove('hdr-compact', 'hdr-collapse');
+      if (overlaps()) { header.classList.add('hdr-compact'); if (overlaps()) header.classList.add('hdr-collapse'); }
+    };
+    fit();
+    addEventListener('resize', fit);
+    document.fonts?.ready.then(fit);
+    if (header && 'ResizeObserver' in window) new ResizeObserver(fit).observe(header);
+  }
+
   const btn = document.querySelector<HTMLButtonElement>('.menu-btn');
   const menu = document.getElementById('mobile-menu');
   const close = document.querySelector<HTMLButtonElement>('.mm-close');
