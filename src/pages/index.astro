@@ -120,6 +120,14 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
           </a>
         ))}
       </div>
+      <figure class="machine">
+        <img src="/img/ui/launch-cat.webp" width="344" height="528" alt="Zařízení pro dynamickou výměnu převodového oleje" loading="lazy" />
+        <figcaption>
+          <strong>Dynamická výměna oleje v převodovce</strong>
+          <span>Výměnu provádíme profesionálním zařízením, které hlídá tlak, teplotu a množství oleje v systému.</span>
+          <a href="/vymena-oleje-automaticka-prevodovka/">Postup a ceník výměny oleje <Icon name="arrow" size={16} /></a>
+        </figcaption>
+      </figure>
       <p class="also">Opravujeme také <a href="/oprava-mechatroniky/">mechatroniky a řídicí jednotky</a> a <a href="/chybove-kody-prevodovek/">vysvětlíme chybové kódy</a>. Stálým zákazníkům zajistíme i servisní prohlídku, výměnu oleje v motoru, plnění klimatizace a pneuservis. <strong>Výměnu oleje v převodovce či motoru a diagnostiku si můžete <a href="/rezervace/">rezervovat online</a>.</strong></p>
     </div>
   </section>
@@ -297,6 +305,13 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
   .svc-ic { color: var(--red); }
   .svc p { color: var(--text-soft); font-size: .97rem; }
   .more { display: inline-flex; gap: .35rem; align-items: center; font: 600 .95rem var(--font-display); color: var(--red-hover); margin-top: .3rem; }
+  .machine { margin: 1.5rem 0 0; display: flex; gap: 1.5rem; align-items: center; padding: 1.25rem 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+  .machine img { width: 96px; height: auto; flex: none; }
+  .machine figcaption { display: grid; gap: .4rem; }
+  .machine strong { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; }
+  .machine span { color: var(--text-soft); max-width: 62ch; }
+  .machine a { color: var(--text); font-weight: 600; display: inline-flex; align-items: center; gap: .35rem; }
+  @media (min-width: 700px) { .machine img { width: 120px; } }
   .also { margin-top: 1.5rem; color: var(--text-soft); max-width: 80ch; }
   .also a { color: var(--text); font-weight: 600; }
 
