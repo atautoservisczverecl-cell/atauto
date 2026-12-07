@@ -49,6 +49,8 @@ const business = {
 const crumbSchema = breadcrumbs && breadcrumbs.length ? [{
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
+  '@id': `${canonical}#drobecky`,
+  name: breadcrumbs[breadcrumbs.length - 1].label,
   itemListElement: [{ href: '/', label: 'Úvod' }, ...breadcrumbs].map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.label, item: new URL(b.href, site.url).href })),
 }] : [];
 const allSchema = [business, ...crumbSchema, ...schema];
