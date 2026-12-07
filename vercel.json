@@ -138,6 +138,10 @@
       "destination": "/sitemap-0.xml"
     },
     {
+      "source": "/sitemap_index.xml",
+      "destination": "/sitemap-index.xml"
+    },
+    {
       "source": "/stav-odesilani/",
       "destination": "/api/poptavka?check=1"
     },
