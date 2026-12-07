@@ -142,6 +142,10 @@
       "destination": "/sitemap-index.xml"
     },
     {
+      "source": "/(page|post|category|post_tag|author)-sitemap(\\d*)\\.xml",
+      "destination": "/sitemap-0.xml"
+    },
+    {
       "source": "/stav-odesilani/",
       "destination": "/api/poptavka?check=1"
     },
