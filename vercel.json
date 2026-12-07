@@ -134,6 +134,10 @@
   ],
   "rewrites": [
     {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap-0.xml"
+    },
+    {
       "source": "/stav-odesilani/",
       "destination": "/api/poptavka?check=1"
     },
