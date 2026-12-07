@@ -3,4 +3,4 @@ Allow: /
 Disallow: /dekujeme/
 Disallow: /api/
 
-Sitemap: https://www.atautoservis.cz/sitemap-index.xml
+Sitemap: https://www.atautoservis.cz/sitemap.xml
