@@ -5,7 +5,7 @@ import { site } from '../data/site';
 import { heroSources } from '../lib/hero';
 interface Props { eyebrow?: string; title: string; lead?: string; crumbs?: { href: string; label: string }[]; image?: { src: string; alt: string; w: number; h: number }; tags?: string[]; cta?: boolean; cutout?: boolean; ctaHref?: string; ctaLabel?: string; }
 const { eyebrow, title, lead, crumbs, image, tags, cta = true, cutout = false, ctaHref = '/poptavka/', ctaLabel = 'Poptat opravu' } = Astro.props;
-// Na mobilu se fotka zobrazuje ve formátu 16:9 – posíláme rovnou ořez 800×450 (~40 kB místo ~130 kB).
+// Na mobilu se fotka zobrazuje ve formátu 16:9 – posíláme rovnou ořez 1000 px (~65 kB místo ~130 kB).
 const src = image && !cutout ? heroSources(image.src) : undefined;
 ---
 <section class="phero dark">
@@ -27,7 +27,7 @@ const src = image && !cutout ? heroSources(image.src) : undefined;
     {image && (
       <figure class="phero-img" class:list={[{ cutout }]}>
         <picture>
-          {src?.mobile && <source media={src.mobileMedia} srcset={src.mobile} width="800" height="450" />}
+          {src?.mobile && <source media={src.mobileMedia} srcset={src.mobile} width="1000" height="563" />}
           <img src={image.src} alt={image.alt} width={image.w} height={image.h} fetchpriority="high" />
         </picture>
       </figure>
