@@ -6,6 +6,7 @@ import MobileBar from '../components/MobileBar.astro';
 import Consent from '../components/Consent.astro';
 import { site } from '../data/site';
 import { cmsSeo } from '../data/cms';
+import { heroSources } from '../lib/hero';
 
 interface Props {
   title: string;
@@ -15,6 +16,8 @@ interface Props {
   image?: string;
   noindex?: boolean;
   type?: 'website' | 'article';
+  /** Hero fotka stránky (LCP prvek) – přednačte se hned v <head>. */
+  heroImage?: string;
 }
 const props = Astro.props;
 const seo = cmsSeo.get(Astro.url.pathname.replace(/^\/|\/$/g, ''));
@@ -22,6 +25,7 @@ const title = seo?.seo_title || props.title;
 const description = seo?.seo_description || props.description;
 const noindex = seo?.noindex ?? props.noindex ?? false;
 const { schema = [], breadcrumbs, image = '/og-image.jpg', type = 'website' } = props;
+const hero = props.heroImage ? { src: props.heroImage, ...heroSources(props.heroImage) } : undefined;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const ogImage = new URL(image, site.url).href;
 
@@ -77,7 +81,10 @@ const allSchema = [business, ...crumbSchema, ...schema];
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  {hero && hero.mobile && <link rel="preload" as="image" href={hero.mobile} media={hero.mobileMedia} fetchpriority="high" />}
+  {hero && <link rel="preload" as="image" href={hero.src} media={hero.mobile ? '(min-width: 900px)' : undefined} fetchpriority="high" />}
   <link rel="preload" href="/fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/chakra-petch-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   <script is:inline>
     window.dataLayer = window.dataLayer || [];

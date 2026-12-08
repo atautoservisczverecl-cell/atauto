@@ -57,6 +57,7 @@ const gallery = [photos['zf'][1], photos['vw-dq381'][2], photos['jatco'][5], pho
 const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) };
 ---
 <Base title="Oprava a repase automatických převodovek | A.T. Autoservis Praha-západ" description={`Specialisté na automatické převodovky od roku ${site.since}. Diagnostika, opravy a repase DSG, ZF, Aisin, CVT i PowerShift. Hostivice u Prahy, záruka ${site.warranty}.`} schema={[faqSchema]}>
+  <link slot="head" rel="preload" as="image" href="/img/ui/prevodovka-hero.webp" imagesrcset="/img/ui/prevodovka-hero-sm.webp 640w, /img/ui/prevodovka-hero-md.webp 900w, /img/ui/prevodovka-hero.webp 1200w" imagesizes="(min-width: 960px) 45vw, min(100vw, 560px)" fetchpriority="high" />
 
   <section class="hero dark">
     <div class="wrap hero-in">
@@ -70,7 +71,7 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
         </div>
       </div>
       <figure class="hero-gear">
-        <img src="/img/ui/prevodovka-hero.webp" srcset="/img/ui/prevodovka-hero-sm.webp 640w, /img/ui/prevodovka-hero.webp 1200w" sizes="(min-width: 960px) 45vw, 100vw" width="1200" height="800" alt="Řez automatickou převodovkou s měničem točivého momentu, lamelovými spojkami a planetovými soukolími" fetchpriority="high" />
+        <img src="/img/ui/prevodovka-hero.webp" srcset="/img/ui/prevodovka-hero-sm.webp 640w, /img/ui/prevodovka-hero-md.webp 900w, /img/ui/prevodovka-hero.webp 1200w" sizes="(min-width: 960px) 45vw, min(100vw, 560px)" width="1200" height="800" alt="Řez automatickou převodovkou s měničem točivého momentu, lamelovými spojkami a planetovými soukolími" fetchpriority="high" />
       </figure>
     </div>
     <div class="wrap">
