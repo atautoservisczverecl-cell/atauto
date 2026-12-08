@@ -18,6 +18,10 @@ import { site } from '../data/site';
     </div>
   </div>
 </div>
+<script is:inline>
+  // Lištu ukážeme hned při prvním vykreslení (ne až po načtení skriptů), aby nezdržovala LCP.
+  try { if (!localStorage.getItem('at-consent-v1')) document.getElementById('consent').hidden = false; } catch (e) {}
+</script>
 <style>
   .consent { position: fixed; z-index: 90; left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); display: flex; justify-content: center; }
   .consent-in { max-width: 760px; background: var(--white); color: var(--text); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 20px 50px rgba(0,0,0,.35); padding: 1.25rem 1.4rem; display: grid; gap: .8rem; font-size: .95rem; }

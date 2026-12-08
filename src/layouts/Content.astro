@@ -31,7 +31,7 @@ const extra: Record<string, unknown>[] = [];
 if (faq?.length) extra.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) });
 if (service) extra.push({ '@context': 'https://schema.org', '@type': 'Service', name: service.name, serviceType: service.serviceType, description: service.description ?? description, provider: { '@id': `${site.url}/#firma` }, areaServed: { '@type': 'Country', name: 'Česká republika' }, url: new URL(Astro.url.pathname, site.url).href });
 ---
-<Base title={title} description={description} breadcrumbs={crumbs} schema={[...extra, ...schema]} type={type}>
+<Base title={title} description={description} breadcrumbs={crumbs} schema={[...extra, ...schema]} type={type} heroImage={heroImage?.src}>
   <PageHero eyebrow={eyebrow} title={h1} lead={lead} crumbs={crumbs} image={heroImage} tags={tags} {...(bookingFirst && booking ? { ctaHref: `/rezervace/#${booking}`, ctaLabel: 'Rezervovat termín' } : {})} />
   <slot name="top" />
   <section class="section">
