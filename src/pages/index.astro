@@ -98,9 +98,16 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
           </a>
         ))}
       </div>
+      <div class="sym-warn" role="note">
+        <span class="sym-warn-ic"><Icon name="warn" size={24} /></span>
+        <p><strong>Upozornění:</strong> Pokud převodovka vykazuje známky závady, například prokluzuje, řadí nepravidelně nebo přepne do nouzového režimu, doporučujeme vozidlo dále neprovozovat. Další jízdou může dojít k výraznému zhoršení závady a navýšení nákladů na opravu.</p>
+      </div>
       <div class="sym-cta">
-        <div><strong>Nevíte si rady? Popište nám příznaky.</strong><span>Ozveme se obvykle ještě týž pracovní den a řekneme vám, jak postupovat.</span></div>
-        <a class="btn btn-red" href="/poptavka/">Poptat diagnostiku <Icon name="arrow" /></a>
+        <div><strong>Chcete znát skutečný stav své převodovky?</strong><span>Přistavte vozidlo do našeho servisu. Provedeme odbornou diagnostiku a posoudíme technický stav převodovky. Získáte kvalifikovaný názor a doporučení dalšího postupu.</span></div>
+        <div class="btn-row">
+          <a class="btn btn-red" href="/rezervace/#diagnostika">Objednat diagnostiku <Icon name="arrow" /></a>
+          <a class="btn btn-ghost" href="/poptavka/">Popsat příznaky</a>
+        </div>
       </div>
     </div>
   </section>
@@ -297,9 +304,14 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
   .sym-ic { width: 44px; height: 44px; border-radius: 8px; background: var(--red-soft); color: var(--red); display: grid; place-items: center; flex: none; }
   .sym strong { display: block; font: 600 1.12rem var(--font-display); }
   .sym span span { color: var(--text-soft); font-size: .95rem; }
-  .sym-cta { margin-top: 1.25rem; background: var(--ink); color: var(--on-dark); border-radius: var(--radius); padding: 1.4rem 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
+  .sym-warn { margin-top: 1.25rem; display: flex; gap: 1rem; align-items: flex-start; padding: 1.15rem 1.4rem; background: var(--red-soft); border: 1px solid #f1c4bf; border-left: 4px solid var(--red); border-radius: var(--radius); }
+  .sym-warn-ic { color: var(--red); flex: none; margin-top: .1rem; }
+  .sym-warn p { margin: 0; color: var(--text); font-size: 1rem; line-height: 1.55; }
+  .sym-warn strong { color: var(--red-hover); font-family: var(--font-display); font-weight: 700; }
+  .sym-cta { margin-top: 1rem; background: var(--ink); color: var(--on-dark); border-radius: var(--radius); padding: 1.4rem 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
   .sym-cta strong { display: block; font: 700 1.2rem var(--font-display); }
-  .sym-cta span { color: var(--on-dark-soft); }
+  .sym-cta > div:first-child { flex: 1 1 420px; }
+  .sym-cta span { display: block; margin-top: .3rem; color: var(--on-dark-soft); max-width: 62ch; }
 
   .svc { display: grid; gap: .7rem; align-content: start; text-decoration: none; padding: 1.6rem 1.4rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); transition: border-color .2s, background .2s; }
   .svc:hover { border-color: var(--ink); background: #fff; }
