@@ -16,6 +16,12 @@ export const site = {
   mapUrl: 'https://maps.app.goo.gl/4oi2L1k2nFpYzSNEA', // profil firmy na Google Mapách (recenze, navigace)
   hours: 'Po–Pá 8:30–17:30',
   hoursSchema: { days: ['Monday','Tuesday','Wednesday','Thursday','Friday'], opens: '08:30', closes: '17:30' },
+  // Sociální sítě (odkazy od Kose, 12/2026; sledovací parametry odstraněny)
+  social: [
+    { id: 'youtube', label: 'YouTube', url: 'https://www.youtube.com/@atautoservis' },
+    { id: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/share/1JNcUBEkJd/' },
+    { id: 'instagram', label: 'Instagram', url: 'https://www.instagram.com/atautoservis/' },
+  ],
   since: 1991,
   warranty: 'až 24 měsíců',
   // Z obchodních podmínek: 24 měs. na nové díly, 6 měs. na repasované; podmínkou bezplatná záruční prohlídka po 1 000 km nebo do 2 měsíců.
