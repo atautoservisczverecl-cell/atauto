@@ -1,5 +1,6 @@
 ---
 import { site } from '../data/site';
+import Social from './Social.astro';
 const year = new Date().getFullYear();
 ---
 <footer class="footer dark">
@@ -53,6 +54,7 @@ const year = new Date().getFullYear();
         {site.hours}<br />
         IČO {site.ico}, DIČ {site.dic}
       </address>
+      <div class="f-social"><p class="f-h">Naše sociální sítě</p><Social heading="" /></div>
     </div>
   </div>
   <div class="wrap f-bottom">
@@ -95,6 +97,7 @@ const year = new Date().getFullYear();
   .footer a:hover { color: #fff; text-decoration: underline; }
   address { font-style: normal; color: var(--on-dark-soft); line-height: 1.8; }
   address strong { color: #fff; }
+  .f-social { margin-top: 1.75rem; }
   .f-bottom { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; border-top: 1px solid var(--line-dark); margin-top: 3rem; padding-top: 1.5rem; color: var(--on-dark-soft); font-size: .85rem; }
   .f-legal { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
   .linklike { background: none; border: 0; padding: 0; color: var(--on-dark-soft); font: inherit; cursor: pointer; text-decoration: underline; }

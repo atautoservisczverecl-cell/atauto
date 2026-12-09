@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import InquiryForm from '../components/InquiryForm.astro';
 import Icon from '../components/Icon.astro';
+import Social from '../components/Social.astro';
 import { site } from '../data/site';
 const mapSrc = 'https://www.google.com/maps?q=N%C3%A1dra%C5%BEn%C3%AD%20272%2C%20253%2001%20Hostivice&output=embed';
 ---
@@ -16,6 +17,7 @@ const mapSrc = 'https://www.google.com/maps?q=N%C3%A1dra%C5%BEn%C3%AD%20272%2C%2
         <div class="kitem"><Icon name="pin" /><span><small>Adresa provozovny</small>{site.street}, {site.zip} {site.city}<br />{site.region}</span></div>
         <div class="kitem"><Icon name="clock" /><span><small>Otevírací doba</small>Pondělí–pátek 8:30–17:30<br />Sobota a neděle zavřeno</span></div>
         <div class="kitem firm"><span><small>Fakturační údaje</small>{site.legalName}<br />IČO {site.ico}, DIČ {site.dic}</span></div>
+        <div class="kitem ksocial"><span><small>Naše sociální sítě</small><Social variant="light" heading="" /></span></div>
         <div class="map" id="map">
           <div class="map-ph">
             <p><strong>Mapa se načte z Google Maps</strong><br />Načtením souhlasíte s přenosem dat společnosti Google.</p>
@@ -52,6 +54,7 @@ const mapSrc = 'https://www.google.com/maps?q=N%C3%A1dra%C5%BEn%C3%AD%20272%2C%2
   .kitem { display: flex; gap: .9rem; align-items: flex-start; padding: 1rem 0; border-bottom: 1px solid var(--line); text-decoration: none; font-size: 1.05rem; }
   .kitem svg { color: var(--red); margin-top: .25rem; flex: none; }
   .kitem small { color: var(--text-soft); }
+  .ksocial small { margin-bottom: .6rem; }
   .firm { padding-left: 0; }
   .map { margin-top: .5rem; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: var(--white); aspect-ratio: 4 / 3; max-width: 100%; }
   .map :global(iframe) { width: 100%; height: 100%; border: 0; }
