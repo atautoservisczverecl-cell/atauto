@@ -19,14 +19,11 @@ const mapSrc = 'https://www.google.com/maps?q=N%C3%A1dra%C5%BEn%C3%AD%20272%2C%2
         <div class="kitem firm"><span><small>Fakturační údaje</small>{site.legalName}<br />IČO {site.ico}, DIČ {site.dic}</span></div>
         <div class="kitem ksocial"><span><small>Naše sociální sítě</small><Social variant="light" heading="" /></span></div>
         <div class="map" id="map">
-          <div class="map-ph">
-            <p><strong>Mapa se načte z Google Maps</strong><br />Načtením souhlasíte s přenosem dat společnosti Google.</p>
-            <div class="btn-row">
-              <button type="button" class="btn btn-dark" data-map={mapSrc}>Zobrazit mapu</button>
-              <a class="btn btn-ghost" href={site.mapUrl} target="_blank" rel="noopener">Google Mapy</a>
-              <a class="btn btn-ghost" href="https://mapy.cz/zakladni?q=N%C3%A1dra%C5%BEn%C3%AD%20272%20Hostivice" target="_blank" rel="noopener">Mapy.cz</a>
-            </div>
-          </div>
+          <iframe src={mapSrc} title="Mapa: A.T. Autoservis, Nádražní 272, Hostivice" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <div class="btn-row map-links">
+          <a class="btn btn-ghost" href={site.mapUrl} target="_blank" rel="noopener">Google Mapy</a>
+          <a class="btn btn-ghost" href="https://mapy.cz/zakladni?q=N%C3%A1dra%C5%BEn%C3%AD%20272%20Hostivice" target="_blank" rel="noopener">Mapy.cz</a>
         </div>
       </div>
       <div class="kform">
@@ -37,14 +34,6 @@ const mapSrc = 'https://www.google.com/maps?q=N%C3%A1dra%C5%BEn%C3%AD%20272%2C%2
     </div>
   </section>
 </Base>
-<script>
-  document.querySelectorAll<HTMLButtonElement>('[data-map]').forEach((b) => b.addEventListener('click', () => {
-    const box = document.getElementById('map')!;
-    const f = document.createElement('iframe');
-    f.src = b.dataset.map!; f.title = 'Mapa: A.T. Autoservis, Nádražní 272, Hostivice'; f.loading = 'lazy'; f.referrerPolicy = 'no-referrer-when-downgrade';
-    box.replaceChildren(f);
-  }));
-</script>
 <style>
   .kgrid { display: grid; gap: 2.5rem; }
   @media (min-width: 1000px) { .kgrid { grid-template-columns: 1fr 1.1fr; gap: 4rem; } }
@@ -57,10 +46,8 @@ const mapSrc = 'https://www.google.com/maps?q=N%C3%A1dra%C5%BEn%C3%AD%20272%2C%2
   .ksocial small { margin-bottom: .6rem; }
   .firm { padding-left: 0; }
   .map { margin-top: .5rem; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: var(--white); aspect-ratio: 4 / 3; max-width: 100%; }
-  .map :global(iframe) { width: 100%; height: 100%; border: 0; }
-  .map-ph { height: 100%; display: grid; place-content: center; gap: 1rem; padding: 1.5rem; text-align: center; background: repeating-linear-gradient(45deg, #eef0f2 0 14px, #e7eaed 14px 28px); }
-  .map-ph .btn-row { justify-content: center; }
-  .map-ph .btn-ghost { color: var(--text); }
+  .map iframe { display: block; width: 100%; height: 100%; border: 0; }
+  .map-links .btn-ghost { color: var(--text); }
   .kform { background: var(--white); border: 1px solid var(--line); border-radius: 8px; padding: clamp(1.25rem, 1rem + 1.5vw, 2.25rem); display: grid; gap: .8rem; align-content: start; }
   .kform > p { color: var(--text-soft); }
   .kform a { color: var(--red-hover); }
