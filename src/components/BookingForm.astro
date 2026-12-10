@@ -24,10 +24,10 @@ export const serviceSlots: Record<string, number[]> = {
 };
 const allSlots = [...new Set(Object.values(serviceSlots).flat())].sort((a, b) => a - b);
 const timeHintDefault = 'Převodovky 9:00–16:00, výměna oleje v motoru, pneuservis a klimatizace 9:00–13:00.';
-// Výměna oleje v převodovce: na počkání 9:00–13:00, od 13:00 do 16:00 vyzvednutí další pracovní den (13:00 nabízí obojí).
+// Výměna oleje v převodovce: 9:00–13:00 na počkání i vyzvednutí další den, od 14:00 jen vyzvednutí další pracovní den.
 const waitOptions = [
   { mode: 'atf', value: 'Na počkání', min: 9, max: 13 },
-  { mode: 'atf', value: 'Vyzvednu auto další pracovní den', min: 13, max: 16 },
+  { mode: 'atf', value: 'Vyzvednu auto další pracovní den', min: 9, max: 16 },
   { mode: 'other', value: 'Počkám na místě', min: 0, max: 24 },
   { mode: 'other', value: 'Nechám vůz v servisu', min: 0, max: 24 },
   { mode: 'other', value: 'Domluvíme se', min: 0, max: 24, def: true },
@@ -108,7 +108,7 @@ const id = 'rez';
           <label class="chip" data-mode={o.mode}><input type="radio" name="wait" value={o.value} data-min={o.min} data-max={o.max} checked={o.def} /><span>{o.value}</span></label>
         ))}
       </div>
-      <p class="hint wait-hint" hidden>Na počkání můžete přijet od 9:00 do 13:00. Při příjezdu od 13:00 do 16:00 si auto vyzvednete další pracovní den.</p>
+      <p class="hint wait-hint" hidden>Při příjezdu 9:00–13:00 můžete počkat na místě, nebo si auto vyzvednout další pracovní den. Při příjezdu 14:00–16:00 si auto vyzvednete další pracovní den.</p>
     </div>
   </fieldset>
 
