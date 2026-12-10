@@ -205,10 +205,17 @@ const id = 'rez';
 
   .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
   .chip { position: relative; font-weight: 400; }
-  .chip input { position: absolute; opacity: 0; inset: 0; }
-  .chip span { display: inline-block; padding: .55rem .9rem; border: 1px solid #c9ced4; border-radius: 999px; background: #fff; font-size: .92rem; cursor: pointer; }
-  .chip input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
-  .chip input:disabled + span { color: #b7bcc2; border-style: dashed; cursor: not-allowed; text-decoration: line-through; text-decoration-color: #d5d9dd; }
+  .chip { cursor: pointer; }
+  .chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .chip input:disabled { cursor: not-allowed; }
+  .chips-time .chip { display: block; }
+  .chip span { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .55rem 1rem; border: 1.5px solid #c9ced4; border-radius: 8px; background: #f1f3f5; font-weight: 600; font-size: .95rem; color: var(--text); cursor: pointer; box-shadow: 0 1px 0 rgba(0,0,0,.06); transition: background .15s, border-color .15s, color .15s; user-select: none; }
+  .chip:hover input:not(:disabled):not(:checked) + span { background: #fde3e1; border-color: var(--red); }
+  .chip input:checked + span { background: var(--red); border-color: var(--red); color: #fff; box-shadow: 0 2px 8px rgba(217,39,29,.3); }
+  .chips-time { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; max-width: 520px; }
+  @media (min-width: 560px) { .chips-time { grid-template-columns: repeat(8, minmax(0, 1fr)); max-width: none; } }
+  .chips-time .chip span { width: 100%; padding: .55rem .3rem; font: 700 1rem var(--font-display); }
+  .chip input:disabled + span { color: #b7bcc2; background: transparent; box-shadow: none; border-style: dashed; cursor: not-allowed; text-decoration: line-through; text-decoration-color: #d5d9dd; }
   .chip[hidden] { display: none; }
   .chips.invalid .chip span { border-color: var(--red); }
   .chip input:focus-visible + span { outline: 2px solid var(--red); outline-offset: 2px; }
