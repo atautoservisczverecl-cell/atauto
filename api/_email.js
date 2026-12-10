@@ -7,7 +7,7 @@ const FONT = "font-family:Arial,Helvetica,sans-serif";
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 const LABELS = {
-  services: 'Služby', date: 'Preferovaný den', time: 'Preferovaný čas', wait: 'Čekání na vůz',
+  services: 'Služby', date: 'Preferovaný den', time: 'Čas příjezdu', wait: 'Během servisu',
   name: 'Jméno', phone: 'Telefon', email: 'E-mail',
   brand: 'Značka', model: 'Model', year: 'Rok výroby', engine: 'Motor', km: 'Najeto km', vin: 'VIN',
   gearbox: 'Převodovka', gearbox_code: 'Kód převodovky', symptoms: 'Projevy závady', message: 'Zpráva', page: 'Odesláno ze stránky',
@@ -95,7 +95,7 @@ export function customerEmail(fields) {
       intro: booking
         ? `Dobrý den,<br>vaši žádost o termín jsme přijali. <strong>Termín zatím není závazný.</strong> Ozveme se vám v pracovní době (Po–Pá 8:30–17:30) a potvrdíme ho telefonicky.`
         : `Dobrý den,<br>vaši poptávku jsme přijali. Prohlédneme ji a ozveme se vám v pracovní době (Po–Pá 8:30–17:30).`,
-      table: rows(fields, booking ? ['services', 'date', 'time', 'brand', 'model'] : ['brand', 'model', 'year', 'symptoms']),
+      table: rows(fields, booking ? ['services', 'date', 'time', 'wait', 'brand', 'model'] : ['brand', 'model', 'year', 'symptoms']),
       cta: button('tel:+420721004440', 'Zavolat 721 004 440'),
       footerNote: 'Pokud potřebujete termín změnit nebo něco doplnit, stačí odpovědět na tento e-mail nebo zavolat. Tento e-mail byl odeslán automaticky z webu www.atautoservis.cz.',
     }),
