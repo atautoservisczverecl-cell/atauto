@@ -13,10 +13,29 @@ export const bookingServices = [
   { id: 'klimatizace', icon: 'snow', title: 'Plnění klimatizace', text: 'Chladivo R134a i R1234yf.', extra: true },
 ];
 const brands = ['Alfa Romeo','Audi','BMW','Citroën','Cupra','Dacia','Fiat','Ford','Honda','Hyundai','Chevrolet','Chrysler','Jaguar','Jeep','Kia','Land Rover','Lexus','Mazda','Mercedes-Benz','Mini','Mitsubishi','Nissan','Opel','Peugeot','Porsche','Renault','Seat','Subaru','Suzuki','Škoda','Toyota','Volkswagen','Volvo','Jiná značka'];
+// Časy příjezdu podle služby (hodiny). Při výběru více služeb platí jen časy společné všem.
+export const serviceSlots: Record<string, number[]> = {
+  'olej-prevodovka': [9, 10, 11, 12, 13, 14, 15, 16],
+  diagnostika: [9, 10, 11, 12, 13, 14, 15, 16],
+  oprava: [9, 10, 11, 12, 13, 14, 15, 16],
+  'olej-motor': [9, 10, 11, 12, 13],
+  pneuservis: [9, 10, 11, 12, 13],
+  klimatizace: [9, 10, 11, 12, 13],
+};
+const allSlots = [...new Set(Object.values(serviceSlots).flat())].sort((a, b) => a - b);
+const timeHintDefault = 'Převodovky 9:00–16:00, výměna oleje v motoru, pneuservis a klimatizace 9:00–13:00.';
+// Výměna oleje v převodovce: na počkání 9:00–13:00, od 13:00 do 16:00 vyzvednutí další pracovní den (13:00 nabízí obojí).
+const waitOptions = [
+  { mode: 'atf', value: 'Na počkání', min: 9, max: 13 },
+  { mode: 'atf', value: 'Vyzvednu auto další pracovní den', min: 13, max: 16 },
+  { mode: 'other', value: 'Počkám na místě', min: 0, max: 24 },
+  { mode: 'other', value: 'Nechám vůz v servisu', min: 0, max: 24 },
+  { mode: 'other', value: 'Domluvíme se', min: 0, max: 24, def: true },
+];
 const years = Array.from({ length: new Date().getFullYear() - 1989 }, (_, i) => new Date().getFullYear() - i);
 const id = 'rez';
 ---
-<form class="bform" id="rezervace-form" method="post" action="/api/poptavka" novalidate data-booking>
+<form class="bform" id="rezervace-form" method="post" action="/api/poptavka" novalidate data-booking data-slots={JSON.stringify(serviceSlots)}>
   <input type="hidden" name="form" value="rezervace" />
   <input type="hidden" name="page" value={Astro.url.pathname} />
   <input type="hidden" name="ts" value="" />
@@ -74,20 +93,22 @@ const id = 'rez';
     </div>
     <p class="date-msg" aria-live="polite">Otevřeno {site.hours}. Šedé dny (víkendy, svátky a obsazené dny) nelze vybrat.</p>
     <div class="f">
-      <span class="label" id={`${id}-tw`}>Kdy přijedete</span>
-      <div class="chips" role="radiogroup" aria-labelledby={`${id}-tw`}>
-        {['Dopoledne (8:30–12:00)', 'Odpoledne (12:00–17:30)', 'Je mi to jedno'].map((t, i) => (
-          <label class="chip"><input type="radio" name="time" value={t} checked={i === 2} /><span>{t}</span></label>
+      <span class="label" id={`${id}-tw`}>Čas příjezdu *</span>
+      <div class="chips chips-time" role="radiogroup" aria-labelledby={`${id}-tw`}>
+        {allSlots.map((h) => (
+          <label class="chip"><input type="radio" name="time" value={`${h}:00`} data-h={h} /><span>{h}:00</span></label>
         ))}
       </div>
+      <p class="hint time-hint" aria-live="polite">{timeHintDefault}</p>
     </div>
-    <div class="f">
+    <div class="f wait-f">
       <span class="label" id={`${id}-wait`}>Během servisu</span>
       <div class="chips" role="radiogroup" aria-labelledby={`${id}-wait`}>
-        {['Počkám na místě', 'Nechám vůz v servisu', 'Domluvíme se'].map((t, i) => (
-          <label class="chip"><input type="radio" name="wait" value={t} checked={i === 2} /><span>{t}</span></label>
+        {waitOptions.map((o) => (
+          <label class="chip" data-mode={o.mode}><input type="radio" name="wait" value={o.value} data-min={o.min} data-max={o.max} checked={o.def} /><span>{o.value}</span></label>
         ))}
       </div>
+      <p class="hint wait-hint" hidden>Na počkání můžete přijet od 9:00 do 13:00. Při příjezdu od 13:00 do 16:00 si auto vyzvednete další pracovní den.</p>
     </div>
   </fieldset>
 
@@ -184,9 +205,19 @@ const id = 'rez';
 
   .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
   .chip { position: relative; font-weight: 400; }
-  .chip input { position: absolute; opacity: 0; inset: 0; }
-  .chip span { display: inline-block; padding: .55rem .9rem; border: 1px solid #c9ced4; border-radius: 999px; background: #fff; font-size: .92rem; cursor: pointer; }
-  .chip input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .chip { cursor: pointer; }
+  .chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .chip input:disabled { cursor: not-allowed; }
+  .chips-time .chip { display: block; }
+  .chip span { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .55rem 1rem; border: 1.5px solid #c9ced4; border-radius: 8px; background: #f1f3f5; font-weight: 600; font-size: .95rem; color: var(--text); cursor: pointer; box-shadow: 0 1px 0 rgba(0,0,0,.06); transition: background .15s, border-color .15s, color .15s; user-select: none; }
+  .chip:hover input:not(:disabled):not(:checked) + span { background: #fde3e1; border-color: var(--red); }
+  .chip input:checked + span { background: var(--red); border-color: var(--red); color: #fff; box-shadow: 0 2px 8px rgba(217,39,29,.3); }
+  .chips-time { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; max-width: 520px; }
+  @media (min-width: 560px) { .chips-time { grid-template-columns: repeat(8, minmax(0, 1fr)); max-width: none; } }
+  .chips-time .chip span { width: 100%; padding: .55rem .3rem; font: 700 1rem var(--font-display); }
+  .chip input:disabled + span { color: #b7bcc2; background: transparent; box-shadow: none; border-style: dashed; cursor: not-allowed; text-decoration: line-through; text-decoration-color: #d5d9dd; }
+  .chip[hidden] { display: none; }
+  .chips.invalid .chip span { border-color: var(--red); }
   .chip input:focus-visible + span { outline: 2px solid var(--red); outline-offset: 2px; }
 
   .hp { position: absolute; left: -9999px; }
@@ -287,12 +318,45 @@ const id = 'rez';
     window.addEventListener('hashchange', preselect);
     boxes.forEach((b) => b.addEventListener('change', () => pickWrap.classList.remove('invalid')));
 
+    // Časy příjezdu a čekání podle vybraných služeb
+    const slots: Record<string, number[]> = JSON.parse(form.dataset.slots || '{}');
+    const timeWrap = form.querySelector<HTMLElement>('.chips-time')!;
+    const times = Array.from(timeWrap.querySelectorAll<HTMLInputElement>('input[name=time]'));
+    const timeHint = form.querySelector<HTMLElement>('.time-hint')!;
+    const timeHintDefault = timeHint.textContent;
+    const waits = Array.from(form.querySelectorAll<HTMLInputElement>('input[name=wait]'));
+    const waitHint = form.querySelector<HTMLElement>('.wait-hint')!;
+    const syncSlots = () => {
+      const sel = boxes.filter((b) => b.checked).map((b) => b.dataset.svc!);
+      const allowed = sel.length ? sel.reduce<number[]>((acc, id) => acc.filter((h) => (slots[id] || []).includes(h)), times.map((t) => Number(t.dataset.h))) : null;
+      times.forEach((t) => { const off = !!allowed && !allowed.includes(Number(t.dataset.h)); t.disabled = off; if (off) t.checked = false; });
+      const last = allowed && allowed.length ? Math.max(...allowed) : 0;
+      timeHint.textContent = allowed ? (allowed.length ? `Pro vybrané služby můžete přijet ${Math.min(...allowed)}:00–${last}:00.` : 'Vybrané služby nemají společný čas. Rezervujte je prosím zvlášť, nebo nám zavolejte.') : timeHintDefault;
+      const atf = sel.includes('olej-prevodovka');
+      const hour = Number(times.find((t) => t.checked)?.dataset.h || 0);
+      waitHint.hidden = !atf;
+      waits.forEach((w) => {
+        const lab = w.closest('label')!; const show = (lab.dataset.mode === 'atf') === atf;
+        lab.hidden = !show;
+        w.disabled = !show || (atf && !!hour && (hour < Number(w.dataset.min) || hour > Number(w.dataset.max)));
+        if (w.disabled) w.checked = false;
+      });
+      if (atf) { const ok = waits.filter((w) => !w.disabled); if (hour && ok.length === 1) ok[0].checked = true; }
+      else if (!waits.some((w) => w.checked)) { const d = waits.find((w) => w.value === 'Domluvíme se'); if (d) d.checked = true; }
+    };
+    boxes.forEach((b) => b.addEventListener('change', syncSlots));
+    times.forEach((t) => t.addEventListener('change', () => { timeWrap.classList.remove('invalid'); syncSlots(); }));
+    window.addEventListener('hashchange', syncSlots);
+    syncSlots();
+
     const showError = (m: string, field?: Element | null) => { err.textContent = m; err.hidden = false; (field as HTMLElement | null)?.focus(); };
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       err.hidden = true;
       if (!boxes.some((b) => b.checked)) { pickWrap.classList.add('invalid'); return showError('Vyberte prosím alespoň jednu službu.', boxes[0]); }
       if (!dateIn.value || closedReason(dateIn.value)) { cal.classList.add('invalid'); return showError('Vyberte prosím v kalendáři preferovaný den.', grid.querySelector('button:not(:disabled)')); }
+      if (!times.some((t) => t.checked)) { timeWrap.classList.add('invalid'); return showError('Vyberte prosím čas příjezdu.', times.find((t) => !t.disabled)); }
+      if (!waits.some((w) => w.checked)) { return showError('Vyberte prosím, jestli počkáte na místě, nebo si auto vyzvednete další pracovní den.', waits.find((w) => !w.disabled)); }
       form.querySelectorAll('[aria-invalid]').forEach((el) => { if (!(el as HTMLInputElement).validationMessage) el.removeAttribute('aria-invalid'); });
       const invalid = Array.from(form.querySelectorAll<HTMLInputElement>('input,select,textarea')).filter((el) => !el.checkValidity());
       if (invalid.length) {
@@ -319,7 +383,7 @@ const id = 'rez';
         else { btn.disabled = false; btn.innerHTML = label; return showError('Rezervaci se nepodařilo odeslat. Zkuste to prosím znovu, nebo zavolejte na 721 004 440.'); }
       }
       const w = window as any; (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', form_id: 'rezervace', services: fd.getAll('services').join(', '), page_path: location.pathname }); if (typeof w.fbq === 'function') w.fbq('track', 'Lead', { content_name: 'rezervace' });
-      success.querySelector<HTMLElement>('.sum')!.textContent = `${fd.getAll('services').join(' + ')} · ${fmt(String(fd.get('date')))}, ${String(fd.get('time')).replace('Je mi to jedno', 'čas dle domluvy')}`;
+      success.querySelector<HTMLElement>('.sum')!.textContent = `${fd.getAll('services').join(' + ')} · ${fmt(String(fd.get('date')))}, ${fd.get('time')}${fd.get('wait') ? ` · ${fd.get('wait')}` : ''}`;
       form.hidden = true; success.hidden = false;
       if (demo && !live) success.querySelector<HTMLElement>('.demo-note')!.hidden = false;
       success.style.scrollMarginTop = '96px'; success.focus({ preventScroll: true }); success.scrollIntoView({ behavior: 'smooth', block: 'start' });
