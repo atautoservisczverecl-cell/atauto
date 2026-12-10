@@ -1,0 +1,233 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Icon from '../../components/Icon.astro';
+import TxCta from '../../components/prevodovky/TxCta.astro';
+import { publishedTransmissions, urlOf, HUB, makesOf } from '../../lib/prevodovky';
+import { CATEGORIES, CONSTRUCTIONS, FAULT_AREAS, planned, type Category } from '../../data/prevodovky-schema';
+import { site } from '../../data/site';
+
+const list = await publishedTransmissions();
+const crumbs = [{ href: HUB, label: 'Problematické převodovky' }];
+const uniq = (a: string[]) => [...new Set(a)].sort((x, y) => x.localeCompare(y, 'cs'));
+const manufacturers = uniq(list.map((t) => t.manufacturer));
+const carMakes = uniq(list.flatMap(makesOf));
+const catCount = (c: string) => list.filter((t) => t.category === c).length;
+const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+
+// Nejčastěji řešené oblasti závad napříč databází (z obsahu jednotlivých stránek, ne ze statistiky)
+const areas = Object.entries(FAULT_AREAS).map(([k, label]) => ({
+  k, label, items: list.filter((t) => t.faults.some((f) => f.area === k)),
+})).filter((a) => a.items.length > 0).sort((a, b) => b.items.length - a.items.length).slice(0, 6);
+const areaText: Record<string, string> = {
+  mechatronika: 'Řídicí jednotka spojená s hydraulickým blokem. Typické jsou chyby tlaku, solenoidů a snímačů, nouzový režim a blikající indikace.',
+  spojky: 'Opotřebení suchých i mokrých spojek se projevuje cukáním při rozjezdu, prokluzem a vibracemi.',
+  hydraulika: 'Tlak oleje ovládá spojky, brzdy i řemenice. Netěsnosti a opotřebené šoupátka vedou k rázům a prokluzu.',
+  elektronika: 'Snímače otáček, teploty a polohy. Chybný signál může převodovku poslat do nouzového režimu.',
+  mechanika: 'Ložiska, ozubení, čerpadlo nebo diferenciál. Ozvou se hlukem, hučením nebo vibracemi.',
+  menic: 'Měnič točivého momentu a jeho přemosťovací spojka. Typické jsou vibrace při ustáleném tempu.',
+  olej: 'Stárnoucí olej mění třecí vlastnosti a zhoršuje řazení. Interval a postup výměny určuje výrobce vozu.',
+  tesneni: 'Úniky oleje z vík, pouzder nebo spojů snižují hladinu a tlak oleje.',
+  software: 'Adaptace a programové vybavení. Některé potíže řeší výrobci aktualizací softwaru.',
+};
+
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${site.url}${HUB}#stranka`, url: `${site.url}${HUB}`,
+    name: 'Problematické automatické převodovky – závady, příznaky a opravy', inLanguage: 'cs', isPartOf: { '@id': `${site.url}/#firma` },
+    mainEntity: { '@type': 'ItemList', itemListElement: list.map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}${urlOf(t.slug)}`, name: t.fullName })) },
+  },
+];
+---
+<Base title="Problematické automatické převodovky – závady, příznaky a opravy | A.T. Autoservis" description="Odborná databáze automatických převodovek: DSG, S tronic, PowerShift, Multitronic, CVT, ZF, Aisin a Mercedes-Benz. Typické závady, příznaky, vozy a možnosti opravy se zdroji." breadcrumbs={crumbs} schema={schema}>
+  <PageHero eyebrow="Odborná databáze" title="Problematické automatické převodovky – závady, příznaky a opravy"
+    lead="Přehled automatických převodovek z vozů běžně jezdících v Česku. U každé najdete konstrukci, vozy, ve kterých se používala, doložené typické závady, jejich příznaky a možnosti opravy. Informace odkazují na ověřitelné zdroje."
+    crumbs={crumbs} cutout ctaHref="/rezervace/#diagnostika" ctaLabel="Objednat diagnostiku"
+    image={{ src: '/img/ui/prevodovka-hero.webp', alt: 'Řez automatickou převodovkou s měničem točivého momentu a planetovými soukolími', w: 1200, h: 800 }} />
+
+  <section class="section-tight">
+    <div class="wrap hub-intro">
+      <div class="prose">
+        <h2>Proč některé převodovky „mají pověst“</h2>
+        <p>Moderní automatické převodovky jsou složitá zařízení: řídicí elektronika, hydraulika, spojky nebo měnič a desítky snímačů. Některé konstrukce jsou citlivější na způsob jízdy, stav oleje nebo opotřebení konkrétních dílů a u některých výrobci řešili závady svolávacími akcemi či prodlouženou zárukou.</p>
+        <p>Neznamená to, že každá převodovka uvedeného typu se porouchá. Na stránkách proto rozlišujeme <strong>oficiálně doložené problémy</strong> (svolávací akce, dokumenty výrobce), <strong>opakovaně popisované servisní zkušenosti</strong> a <strong>obecná doporučení</strong>. Počet oprav v servisech neříká nic o statistické poruchovosti.</p>
+      </div>
+      <div class="hub-how">
+        <h3><Icon name="search" /> Jakou převodovku mám ve voze?</h3>
+        <ol>
+          <li>Podívejte se do technického průkazu nebo servisní knížky – u některých značek je kód převodovky na štítku s výbavou.</li>
+          <li>Kód bývá vyražen nebo nalepen přímo na skříni převodovky.</li>
+          <li>Nejjistější je určení podle VIN. <a href="/poptavka/">Pošlete nám VIN</a> a převodovku dohledáme.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight light" id="databaze">
+    <div class="wrap">
+      <h2 class="db-h">Databáze převodovek</h2>
+      <form class="filters" role="search" aria-label="Vyhledání převodovky" onsubmit="return false">
+        <label class="f-search">
+          <span class="sr-only">Hledat převodovku</span>
+          <Icon name="search" />
+          <input type="search" id="tx-q" placeholder="Název, kód nebo značka vozu (např. DQ200, 0AM, Octavia)" autocomplete="off" />
+        </label>
+        <label><span>Výrobce převodovky</span>
+          <select id="tx-man"><option value="">Všichni výrobci</option>{manufacturers.map((m) => <option value={norm(m)}>{m}</option>)}</select>
+        </label>
+        <label><span>Konstrukce</span>
+          <select id="tx-con"><option value="">Všechny konstrukce</option>{Object.entries(CONSTRUCTIONS).map(([k, v]) => <option value={k}>{v}</option>)}</select>
+        </label>
+        <label><span>Značka vozu</span>
+          <select id="tx-make"><option value="">Všechny značky</option>{carMakes.map((m) => <option value={norm(m)}>{m}</option>)}</select>
+        </label>
+      </form>
+      <div class="cats" role="group" aria-label="Kategorie převodovek">
+        <button type="button" class="cat" data-cat="" aria-pressed="true">Vše <span>{list.length}</span></button>
+        {Object.entries(CATEGORIES).map(([k, v]) => (
+          <button type="button" class="cat" data-cat={k} id={`kategorie-${k}`} aria-pressed="false" disabled={catCount(k) === 0} title={catCount(k) === 0 ? 'Připravujeme' : undefined}>{v} <span>{catCount(k) || '–'}</span></button>
+        ))}
+      </div>
+      <p class="count" aria-live="polite"><span id="tx-count">{list.length}</span> převodovek</p>
+      <div class="cards">
+        {list.map((t) => {
+          const img = t.images[0];
+          const sm = img && img.src.startsWith('/img/') && img.src.endsWith('.webp') ? img.src.replace(/\.webp$/, '-sm.webp') : img?.src;
+          const hay = norm([t.name, t.fullName, ...t.codes, t.manufacturer, t.group ?? '', ...t.cars.map((c) => `${c.make} ${c.model} ${c.gen}`), ...t.seo.keywords].join(' '));
+          return (
+            <a class="card-tx" href={urlOf(t.slug)} data-q={hay} data-man={norm(t.manufacturer)} data-con={t.construction} data-cat={t.category} data-make={makesOf(t).map(norm).join('|')}>
+              {img && <span class="ct-img"><img src={sm} alt={img.alt} width={img.w} height={img.h} loading="lazy" decoding="async" /></span>}
+              <span class="ct-body">
+                <span class="ct-meta">{t.manufacturer} · {CONSTRUCTIONS[t.construction]}</span>
+                <strong class="ct-name">{t.name}</strong>
+                <span class="ct-codes">{t.codes.slice(0, 5).map((c) => <span class="tag tag-light">{c}</span>)}</span>
+                <span class="ct-spec">{t.gears}{t.clutch ? ` · ${t.clutch}` : ''}</span>
+                <span class="ct-cars">{makesOf(t).slice(0, 6).join(', ')}</span>
+                <span class="ct-faults">{t.faults.slice(0, 2).map((f) => <span><Icon name="warn" size={14} /> {f.title}</span>)}</span>
+                <span class="ct-more">Závady, příznaky a opravy <Icon name="arrow" size={16} /></span>
+              </span>
+            </a>
+          );
+        })}
+      </div>
+      <p class="empty" id="tx-empty" hidden>Žádná převodovka neodpovídá hledání. Zkuste jiný kód nebo nám <a href="/poptavka/">napište</a> – převodovku podle VIN dohledáme.</p>
+
+      <div class="planned">
+        <h3>Připravujeme</h3>
+        <p>Další převodovky doplňujeme postupně, vždy až po ověření variant, vozů a zdrojů. Do té doby vám k nim rádi poradíme telefonicky nebo e‑mailem.</p>
+        <ul>{planned.map((p) => <li><span>{p.name}</span>{p.codes && <small>{p.codes}</small>}<em>{CATEGORIES[p.category]}</em></li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight" id="zavady">
+    <div class="wrap">
+      <h2>Nejčastěji řešené závady</h2>
+      <p class="sub">Oblasti, ve kterých se závady převodovek z databáze opakují. Proklikem zjistíte detaily ke konkrétnímu typu.</p>
+      <div class="areas">
+        {areas.map((a) => (
+          <div class="area">
+            <h3>{a.label}</h3>
+            <p>{areaText[a.k]}</p>
+            <ul>{a.items.slice(0, 6).map((t) => <li><a href={`${urlOf(t.slug)}#zavady`}>{t.name}</a></li>)}</ul>
+          </div>
+        ))}
+      </div>
+      <p class="more">Chybové kódy jednotlivých převodovek vysvětlujeme v přehledu <a href="/chybove-kody-prevodovek/">chybových kódů</a>. Rozdíly mezi konstrukcemi popisuje stránka <a href="/typy-prevodovek/">typy převodovek</a>.</p>
+    </div>
+  </section>
+
+  <section class="section-tight"><div class="wrap"><TxCta ctaId="hub" /></div></section>
+</Base>
+
+<script>
+  const $ = (s: string) => document.querySelector(s) as HTMLInputElement;
+  const cards = [...document.querySelectorAll<HTMLElement>('.card-tx')];
+  const cats = [...document.querySelectorAll<HTMLButtonElement>('.cat')];
+  const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  let cat = '';
+  function apply() {
+    const q = norm($('#tx-q').value.trim()).split(/\s+/).filter(Boolean);
+    const man = $('#tx-man').value, con = $('#tx-con').value, make = $('#tx-make').value;
+    let n = 0;
+    for (const c of cards) {
+      const d = c.dataset;
+      const ok = q.every((w) => d.q!.includes(w)) && (!man || d.man === man) && (!con || d.con === con) && (!make || d.make!.split('|').includes(make)) && (!cat || d.cat === cat);
+      c.hidden = !ok; if (ok) n++;
+    }
+    (document.getElementById('tx-count') as HTMLElement).textContent = String(n);
+    (document.getElementById('tx-empty') as HTMLElement).hidden = n > 0;
+  }
+  function setCat(v: string) { cat = v; cats.forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.cat || '') === v))); apply(); }
+  cats.forEach((b) => b.addEventListener('click', () => { setCat(b.dataset.cat || ''); history.replaceState(null, '', v2h(b.dataset.cat || '')); }));
+  const v2h = (v: string) => (v ? `#kategorie-${v}` : location.pathname);
+  ['#tx-q', '#tx-man', '#tx-con', '#tx-make'].forEach((s) => $(s).addEventListener('input', apply));
+  const m = location.hash.match(/^#kategorie-(.+)$/);
+  if (m) { setCat(m[1]); document.getElementById('databaze')?.scrollIntoView(); }
+  const qs = new URLSearchParams(location.search).get('q');
+  if (qs) { $('#tx-q').value = qs; apply(); }
+</script>
+
+<style>
+  .hub-intro { display: grid; gap: 2rem; }
+  @media (min-width: 1000px) { .hub-intro { grid-template-columns: minmax(0, 1fr) 380px; gap: 4rem; align-items: start; } }
+  .hub-intro h2 { font-size: clamp(1.4rem, 1.2rem + .9vw, 1.9rem); }
+  .hub-how { background: var(--ink); color: var(--on-dark); border-radius: 8px; padding: 1.4rem 1.5rem; }
+  .hub-how h3 { display: flex; gap: .5rem; align-items: center; color: #fff; }
+  .hub-how ol { margin: .9rem 0 0; padding-left: 1.2rem; display: grid; gap: .5rem; color: var(--on-dark-soft); font-size: .96rem; }
+  .hub-how a { color: #fff; }
+  h2 { margin-bottom: 1rem; }
+  .db-h { margin-bottom: 1.25rem; }
+  .sub { color: var(--text-soft); max-width: 75ch; margin-bottom: 1.5rem; }
+
+  .filters { display: grid; gap: .8rem; margin-bottom: 1rem; }
+  @media (min-width: 900px) { .filters { grid-template-columns: 2fr 1fr 1fr 1fr; align-items: end; } }
+  .filters label { display: grid; gap: .3rem; font: 600 .8rem var(--font-display); letter-spacing: .04em; color: var(--text-soft); }
+  .filters select, .filters input { font: 1rem var(--font-body); padding: .8rem .9rem; border: 1px solid #c9cdd2; border-radius: var(--radius); background: #fff; color: var(--text); width: 100%; min-height: 50px; }
+  .f-search { position: relative; }
+  .f-search :global(svg) { position: absolute; left: .9rem; bottom: 15px; color: var(--text-soft); }
+  .f-search input { padding-left: 2.6rem; }
+  .cats { display: flex; flex-wrap: wrap; gap: .45rem; margin: .4rem 0 1rem; }
+  .cat { font: 600 .88rem var(--font-display); padding: .5rem .85rem; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--text); cursor: pointer; }
+  .cat span { color: var(--text-soft); margin-left: .25rem; font-weight: 500; }
+  .cat[aria-pressed='true'] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .cat[aria-pressed='true'] span { color: var(--on-dark-soft); }
+  .cat:disabled { opacity: .5; cursor: default; }
+  .count { font-size: .9rem; color: var(--text-soft); margin-bottom: 1rem; }
+
+  .cards { display: grid; gap: 1.1rem; }
+  @media (min-width: 640px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1000px) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .card-tx { display: grid; grid-template-rows: auto 1fr; background: var(--white); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; text-decoration: none; transition: border-color .2s, box-shadow .2s; }
+  .card-tx[hidden] { display: none; }
+  .card-tx:hover { border-color: var(--ink); box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+  .ct-img { aspect-ratio: 16 / 9; background: #eef0f2; overflow: hidden; display: block; }
+  .ct-img img { width: 100%; height: 100%; object-fit: cover; }
+  .ct-body { display: grid; gap: .55rem; padding: 1.1rem 1.2rem 1.25rem; align-content: start; }
+  .ct-meta { font: 600 .72rem var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--red-hover); }
+  .ct-name { font: 700 1.35rem/1.15 var(--font-display); }
+  .ct-codes { display: flex; flex-wrap: wrap; gap: .3rem; }
+  .ct-spec, .ct-cars { font-size: .9rem; color: var(--text-soft); }
+  .ct-faults { display: grid; gap: .25rem; font-size: .88rem; }
+  .ct-faults span { display: flex; gap: .35rem; align-items: flex-start; }
+  .ct-faults :global(svg) { color: var(--red); flex: none; margin-top: .25rem; }
+  .ct-more { display: inline-flex; gap: .3rem; align-items: center; font: 600 .92rem var(--font-display); color: var(--red-hover); margin-top: .3rem; }
+  .empty { padding: 1.5rem; background: var(--paper); border-radius: 8px; }
+  .empty a { color: var(--red-hover); }
+
+  .planned { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 2rem; }
+  .planned p { color: var(--text-soft); margin: .5rem 0 1rem; max-width: 75ch; }
+  .planned ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .planned li { display: grid; padding: .7rem .9rem; border: 1px dashed #c9cdd2; border-radius: 6px; font-weight: 600; }
+  .planned small { color: var(--text-soft); font-weight: 400; }
+  .planned em { font-style: normal; font-size: .78rem; color: var(--text-soft); }
+
+  .areas { display: grid; gap: 1rem; }
+  @media (min-width: 640px) { .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1000px) { .areas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .area { background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: 8px; padding: 1.2rem 1.3rem; }
+  .area p { color: var(--text-soft); font-size: .95rem; margin: .4rem 0 .7rem; }
+  .area ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .35rem .9rem; }
+  .area a, .more a { color: var(--red-hover); font-weight: 600; font-size: .93rem; }
+  .more { margin-top: 1.5rem; color: var(--text-soft); }
+</style>

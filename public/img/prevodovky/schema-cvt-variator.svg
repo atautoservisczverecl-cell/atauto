@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Figtree, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Zjednodušené schéma bezstupňové převodovky CVT</title>
+<desc id="d">Dvě kuželové řemenice spojené ocelovým tlačným pásem nebo řetězem. Změnou rozevření řemenic se plynule mění převodový poměr. Tlak oleje řídí hydraulický blok.</desc>
+<rect width="800" height="450" fill="#f4f5f6"/>
+<text x="30" y="40" font-size="22" font-weight="700" fill="#17191c">Princip bezstupňové převodovky (CVT)</text>
+<text x="30" y="64" font-size="14" fill="#50565e">Zjednodušená ilustrace A.T. Autoservis – nezobrazuje konkrétní typ převodovky</text>
+<g stroke="#272a2e" stroke-width="3">
+<polygon points="170,140 230,200 230,280 170,340" fill="#a6acb3"/><polygon points="290,140 230,200 230,280 290,340" fill="#c9cdd2"/>
+<polygon points="520,170 560,215 560,265 520,310" fill="#a6acb3"/><polygon points="600,170 560,215 560,265 600,310" fill="#c9cdd2"/>
+</g>
+<path d="M230 160 C 380 140, 480 190, 560 205 M230 320 C 380 340, 480 290, 560 275" stroke="#d9271d" stroke-width="10" fill="none" stroke-linecap="round"/>
+<text x="395" y="150" font-size="14" fill="#17191c" text-anchor="middle" font-weight="700">ocelový pás nebo řetěz</text>
+<text x="230" y="375" font-size="14" fill="#17191c" text-anchor="middle" font-weight="700">hnací řemenice (od motoru)</text>
+<text x="560" y="345" font-size="14" fill="#17191c" text-anchor="middle" font-weight="700">hnaná řemenice (ke kolům)</text>
+<text x="30" y="110" font-size="13.5" fill="#17191c">Kuželové kotouče se přibližují a oddalují, pás nebo řetěz tím mění pracovní průměr.</text>
+<text x="30" y="130" font-size="13.5" fill="#17191c">Převod se mění plynule, bez pevných stupňů. Přítlak řemenic zajišťuje tlak oleje.</text>
+<rect x="250" y="395" width="300" height="40" rx="8" fill="#131416"/><text x="400" y="421" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">hydraulický blok + řídicí jednotka</text>
+</svg>

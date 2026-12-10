@@ -1,0 +1,309 @@
+{
+  "status": "publikovano",
+  "name": "Mercedes-Benz 7G-Tronic 722.9",
+  "fullName": "Mercedes-Benz 7G-Tronic (722.9, NAG2) – sedmistupňový automat s hydrodynamickým měničem",
+  "codes": [
+    "722.9",
+    "7G-Tronic",
+    "7G-Tronic Plus",
+    "NAG2",
+    "W7A 400",
+    "W7A 700"
+  ],
+  "manufacturer": "Mercedes-Benz",
+  "group": "Mercedes-Benz (Daimler)",
+  "category": "mercedes",
+  "construction": "at",
+  "gears": "7 vpřed + 2 zpátečky",
+  "clutch": "hydrodynamický měnič s přemostěním na všech stupních",
+  "years": "2003–2020",
+  "summary": "Sedmistupňový automat Mercedes-Benz s elektronickým řízením integrovaným přímo v převodovce. Mercedes vydal k typickým závadám snímačů otáček a k problémům s řazením servisní pokyny. Popisujeme příznaky, nouzový režim a možnosti opravy.",
+  "intro": "**7G-Tronic** je obchodní název sedmistupňové automatické převodovky Mercedes-Benz s typovým označením **722.9** (interně NAG2). Vyráběla se v letech **2003–2020** v provedeních W7A 400 a W7A 700 pro motory s točivým momentem do 400, resp. 700 Nm. Šlo o první sedmistupňový automat v sériovém osobním voze – na podzim 2003 se objevil ve vozech E 500, S 430, S 500, CL 500 a SL 500 a později v řadě šestiválcových a dalších modelů.\n\nPozdější provedení **7G-Tronic Plus** nese stejné základní označení 722.9. Předchůdcem byl pětistupňový **5G-Tronic (722.6)**, nástupcem devítistupňový 9G-Tronic. Jde o odlišné převodovky – zkušenosti z jedné nelze automaticky přenášet na druhou.",
+  "principle": "7G-Tronic je klasický planetový automat s **hydrodynamickým měničem točivého momentu**. Má čtyři planetové soukolí, čtyři brzdy a tři spojky, nepoužívá pásové brzdy ani volnoběžky. Měnič lze přemostit na všech sedmi stupních a převodovka umí při podřazování přeskakovat stupně. Skříň je z hořčíkové slitiny.\n\nŘízení je plně elektronické. Řídicí jednotka (VGS) je umístěná přímo v převodovce, na desce s vodiči nad hydraulickým blokem, kde jsou i **snímače otáček**. Při závažné chybě převodovka přejde do **nouzového režimu**: při hydraulické závadě drží aktuální stupeň, při elektrické závadě zařadí 6. stupeň a po novém nastartování jsou k dispozici jen 2. stupeň a zpátečka.",
+  "specs": [
+    {
+      "label": "Typové označení",
+      "value": "722.9 (NAG2), W7A 400 / W7A 700",
+      "source": "wiki-7g"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "400 Nm / 700 Nm podle provedení",
+      "source": "wiki-7g"
+    },
+    {
+      "label": "Konstrukce",
+      "value": "4 planetová soukolí, 4 brzdy, 3 spojky, měnič s přemostěním na všech stupních",
+      "source": "wiki-7g"
+    },
+    {
+      "label": "Řízení",
+      "value": "plně integrované řízení převodovky (VGS) uvnitř převodovky",
+      "source": "mb-tsb-2013"
+    },
+    {
+      "label": "Výroba",
+      "value": "2003–2020, závod Stuttgart-Hedelfingen",
+      "source": "wiki-7g"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "E 500, S 430, S 500, CL 500, SL 500",
+      "gen": "generace z roku 2003",
+      "years": "od podzimu 2003",
+      "engines": "V8 – první vozy se 7G-Tronic",
+      "drive": "zadní",
+      "source": "wiki-7g"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "GLK, E kupé/kabriolet, E, CLS, SL",
+      "gen": "X204, 207, 212, 218, 231",
+      "years": "vybrané ročníky (podle servisního pokynu)",
+      "engines": "vybrané motory s 722.9",
+      "drive": "zadní / 4MATIC",
+      "source": "mb-tsb-2013"
+    }
+  ],
+  "carsNote": "7G-Tronic se během let rozšířil do většiny modelových řad Mercedes-Benz se šestiválcovými a osmiválcovými motory a později i do dalších verzí. Některé čtyřválce, motory V12 s turbem a užitkové vozy přitom dlouho používaly starší 5G-Tronic. Tabulka **není úplná** – typ převodovky ve vašem voze ověříme podle VIN.",
+  "faults": [
+    {
+      "title": "Výpadek signálu snímače výstupních otáček",
+      "area": "elektronika",
+      "text": "Servisní pokyn Mercedes-Benz LI27.50-P-056467 (2013) popisuje u vybraných vozů řad X204, 207, 212, 218 a 231 stížnosti na kvalitu řazení nebo **nouzový režim** s chybami P0722, P0723, P0729–P0735, P0606 aj. Příčina: **snímač výstupních otáček se vlivem vibrací může dostat mimo rozsah snímání** a převodovka do dalšího nastartování nezaznamená výstupní otáčky. Náprava podle provedení vozu: aktualizace softwaru, případně opravná sada integrovaného řízení převodovky (VGS).",
+      "basis": "oficialni",
+      "sources": [
+        "mb-tsb-2013"
+      ]
+    },
+    {
+      "title": "Porucha desky s vodiči a snímačů otáček",
+      "area": "elektronika",
+      "text": "Mercedes-Benz USA na svém webu s originálními díly uvádí jako nejčastější problém 7G-Tronic **selhání desky s vodiči** (conductor plate), na které jsou snímače otáček a řídicí jednotka. Vlivem dlouhodobých teplotních cyklů se snímače a spoje mohou poškodit; převodovka pak přejde do nouzového režimu a drží jeden stupeň (často druhý). Náhradní díl musí být nakódován na konkrétní vůz.",
+      "basis": "servisni",
+      "sources": [
+        "mbusa-parts"
+      ]
+    },
+    {
+      "title": "Zhoršená kvalita řazení",
+      "area": "software",
+      "text": "Servisní pokyn LI27.00-P-051451 (2014) pro všechny vozy s převodovkou 722.9 uvádí, že stížnosti na kvalitu řazení mají **různé příčiny**. Před opravou je nutné vyčíst protokol řídicí jednotky a data EEPROM (po adaptaci je už nelze obnovit), ověřit problém při jízdě a postupovat podle diagnostického stromu výrobce. Nejprve se kontroluje aktuální software řídicí jednotky motoru i převodovky.",
+      "basis": "oficialni",
+      "sources": [
+        "mb-tsb-2014"
+      ]
+    },
+    {
+      "title": "Opotřebení hydraulického bloku a stav oleje",
+      "area": "hydraulika",
+      "text": "Opotřebení hydraulického bloku se podle Mercedes-Benz USA projevuje spíše nepravidelným nebo tvrdým řazením než náhlým nouzovým režimem. Ke zhoršení řazení může přispět i zanedbaná výměna oleje.",
+      "basis": "servisni",
+      "sources": [
+        "mbusa-parts"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka drží jeden stupeň – často 2. stupeň po nastartování nebo 6. stupeň za jízdy.",
+      "icon": "warn"
+    },
+    {
+      "title": "Tvrdé nebo nepravidelné řazení",
+      "text": "Rány při řazení, hlavně mezi nižšími stupni, nebo nevyrovnané přeřazování.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R, než vůz začne táhnout.",
+      "icon": "delay"
+    },
+    {
+      "title": "Prokluz",
+      "text": "Otáčky motoru rostou bez odpovídajícího zrychlení.",
+      "icon": "slip"
+    },
+    {
+      "title": "Kontrolka a chybové kódy",
+      "text": "Svítí kontrolka motoru nebo převodovky, uložené chyby snímačů otáček.",
+      "icon": "scan"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olej na konektoru převodovky nebo pod vozem.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Načtení chyb, protokolu a dat řídicí jednotky před jakýmkoli zásahem, ověření problému jízdní zkouškou."
+    },
+    {
+      "title": "Aktualizace softwaru",
+      "text": "Nahrání aktuálního softwaru řídicí jednotky převodovky a motoru, pokud je k dispozici."
+    },
+    {
+      "title": "Oprava nebo výměna řízení VGS / desky s vodiči",
+      "text": "Při závadě snímačů otáček nebo elektroniky výměna desky nebo řídicí jednotky, nakódování a přenos adaptačních dat."
+    },
+    {
+      "title": "Oprava hydraulického bloku",
+      "text": "Při opotřebení ventilů nebo kanálů oprava či výměna hydraulického bloku."
+    },
+    {
+      "title": "Výměna oleje a filtru",
+      "text": "Výměna předepsaného oleje a filtru podle předpisu výrobce a kontrola hladiny při správné teplotě."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při poškození spojek, brzd nebo měniče rozebrání a výměna opotřebených dílů."
+    }
+  ],
+  "advice": [
+    "Při nouzovém režimu nepokračujte v dlouhé jízdě a nechte co nejdříve vyčíst chyby.",
+    "Před výměnou dílů musí servis uložit data a protokol řídicí jednotky – po adaptaci je už nelze získat zpět.",
+    "Náhradní řídicí jednotka nebo deska s vodiči musí být správná verze a nakódovaná na váš vůz.",
+    "Olej měňte podle předpisu výrobce. Při náročném provozu (tažení, město) zvažte kratší interval po konzultaci se servisem.",
+    "Pokud vám převodovka po nastartování jede jen ve druhém stupni, nejde o běžné chování – je to nouzový režim."
+  ],
+  "faq": [
+    {
+      "q": "Proč moje 7G-Tronic jede jen na druhý stupeň?",
+      "a": "Jde o nouzový režim. Pokud řídicí jednotka zjistí závažnou chybu a ta trvá i po novém nastartování, převodovka nabídne jen 2. stupeň a zpátečku. Častou příčinou bývají snímače otáček nebo řídicí elektronika, přesnou příčinu ale ukáže až diagnostika."
+    },
+    {
+      "q": "Jaký je rozdíl mezi 722.9 a 722.6?",
+      "a": "722.6 (5G-Tronic) je starší pětistupňový automat, 722.9 (7G-Tronic) je sedmistupňový s jinou konstrukcí a řízením integrovaným uvnitř převodovky. Díly ani typické závady nejsou zaměnitelné."
+    },
+    {
+      "q": "Je nutné měnit celou řídicí jednotku?",
+      "a": "Ne vždy. Mercedes podle provedení vozu nabízí aktualizaci softwaru nebo opravnou sadu řízení. Rozhoduje provedení převodovky a nález při diagnostice."
+    },
+    {
+      "q": "Lze 7G-Tronic opravit bez výměny celé převodovky?",
+      "a": "Ve většině případů závad elektroniky a snímačů ano – mění se deska s vodiči nebo řídicí jednotka. Výměna nebo repase celé převodovky je potřeba při mechanickém poškození."
+    },
+    {
+      "q": "Mám 7G-Tronic, nebo 7G-Tronic Plus?",
+      "a": "Obě nesou typové označení 722.9. Verze Plus je pozdější vývojový stupeň. Přesné provedení převodovky ve vašem voze zjistíme podle VIN."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/mercedes-7g-tronic-722-9.webp",
+      "alt": "Sedmistupňová automatická převodovka Mercedes-Benz 7G-Tronic 722.9",
+      "caption": "Převodovka Mercedes-Benz 7G-Tronic (722.9).",
+      "kind": "celek",
+      "w": 1280,
+      "h": 1061,
+      "author": "ATT24 GmbH",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_7G-Tronic_transmission.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "src": "/img/prevodovky/mercedes-7g-tronic-plus-722-9.webp",
+      "alt": "Převodovka Mercedes-Benz 7G-Tronic Plus 722.9",
+      "caption": "Pozdější provedení 7G-Tronic Plus, rovněž s označením 722.9.",
+      "kind": "detail",
+      "w": 1280,
+      "h": 953,
+      "author": "Albogex",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:7G-Tronic_Plus,_%D1%88%D0%B5%D1%81%D1%82%D0%BE%D0%B5_%D0%BF%D0%BE%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_722.9.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "src": "/img/prevodovky/schema-hydrodynamicky-automat.svg",
+      "alt": "Schéma principu klasického automatu s hydrodynamickým měničem",
+      "caption": "Zjednodušené schéma principu automatu s měničem (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mb-tsb-2013",
+      "title": "LI27.50-P-056467 – Shift quality complaints and/or automatic transmission in limp-home mode in combination with the fault codes",
+      "publisher": "Mercedes-Benz (zveřejněno NHTSA), 26. 7. 2013",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10167547-9999.pdf",
+      "type": "oficialni",
+      "note": "Příčina: snímač výstupních otáček mimo rozsah vlivem vibrací; náprava software / opravná sada VGS."
+    },
+    {
+      "id": "mb-tsb-2014",
+      "title": "LI27.00-P-051451 – Shift quality complaints on transmission 722.9 (7G-TRONIC and 7G-TRONIC PLUS)",
+      "publisher": "Mercedes-Benz (zveřejněno NHTSA), 14. 7. 2014",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10165839-9999.pdf",
+      "type": "oficialni",
+      "note": "Postup diagnostiky: protokol a EEPROM před adaptací, diagnostický strom NAG2."
+    },
+    {
+      "id": "mbusa-parts",
+      "title": "Mercedes 7G-Tronic 722.9 Transmission Problems",
+      "publisher": "Mercedes-Benz USA – web originálních dílů",
+      "url": "https://mbparts.mbusa.com/blog/mercedes-7g-tronic-722-9-transmission-problems",
+      "type": "technicky",
+      "note": "Deska s vodiči jako nejčastěji měněný díl, projevy a rozlišení závad."
+    },
+    {
+      "id": "wiki-7g",
+      "title": "Mercedes-Benz 7G-Tronic transmission",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_7G-Tronic_transmission",
+      "type": "souhrnny",
+      "note": "Parametry, historie, popis nouzového režimu."
+    }
+  ],
+  "seo": {
+    "title": "7G-Tronic 722.9 – závady, nouzový režim a oprava | A.T. Autoservis",
+    "description": "Mercedes-Benz 7G-Tronic (722.9): nouzový režim, snímače otáček a deska s vodiči podle servisních pokynů Mercedes, příznaky závad a možnosti opravy převodovky.",
+    "h1": "Mercedes-Benz 7G-Tronic (722.9) – závady, příznaky a oprava",
+    "keywords": [
+      "7G-Tronic závady",
+      "722.9 oprava",
+      "7G-Tronic nouzový režim",
+      "deska s vodiči 722.9",
+      "Mercedes převodovka jede na dvojku",
+      "oprava automatu Mercedes"
+    ]
+  },
+  "cta": "Jede váš Mercedes v nouzovém režimu nebo tvrdě řadí? Objednejte si diagnostiku převodovky 7G-Tronic.",
+  "related": [
+    "zf-6hp",
+    "zf-8hp",
+    "jatco-jf011e"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/mercedes-benz/",
+      "label": "Opravy převodovek Mercedes-Benz"
+    },
+    {
+      "href": "/typy-prevodovek/hydrodynamicke/",
+      "label": "Klasické automaty s měničem"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v automatu"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}

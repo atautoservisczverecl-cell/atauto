@@ -1,0 +1,330 @@
+{
+  "status": "publikovano",
+  "name": "Jatco JF011E (CVT)",
+  "fullName": "Jatco JF011E – plynulá převodovka CVT s ocelovým tlačným řemenem a hydrodynamickým měničem",
+  "codes": [
+    "JF011E",
+    "RE0F10A",
+    "CVT2"
+  ],
+  "manufacturer": "Jatco",
+  "group": "Jatco (Nissan)",
+  "category": "cvt",
+  "construction": "cvt",
+  "gears": "plynulá změna převodu (CVT)",
+  "clutch": "hydrodynamický měnič s přemostěním",
+  "years": "od roku 2004",
+  "summary": "Plynulá převodovka Jatco pro vozy střední třídy s motory 2,0–2,5 l – mimo jiné Nissan Qashqai a X-Trail, Mitsubishi Outlander, Renault Koleos a Suzuki Kizashi. Nissan u ní řešil prokluz řemene servisní akcí. Popisujeme příznaky, příčiny a opravu.",
+  "intro": "**JF011E** je plynulá převodovka (CVT) japonského výrobce **Jatco** pro vozy střední třídy s pohonem předních kol a motory o objemu **2,0–2,5 litru**. Výroba začala v září 2004, prvním vozem byl Nissan Lafesta (prosinec 2004). Do července 2010 Jatco vyrobil 5 milionů kusů. Nissan převodovku označuje také RE0F10A.\n\nPřevodovku používala řada značek – Nissan, Mitsubishi, Renault, Suzuki i Jeep a Dodge. Pozor: Jatco vyrábí více různých CVT (např. JF015E, JF016E, JF017E) a stejné modely vozů se během let vyráběly s různými typy. Informace z této stránky platí jen pro JF011E.",
+  "principle": "Převodový poměr se mění plynule pomocí **ocelového tlačného řemene** (článkový pás), který obíhá mezi dvěma páry kuželových řemenic. Hydraulika mění vzdálenost kuželů a tím průměr, na kterém řemen obíhá.\n\nK rozjezdu slouží **hydrodynamický měnič** s přemosťovací spojkou, podobně jako u klasického automatu. Přenos síly řemenem závisí na přítlaku řemenic – pokud za vysokého zatížení řemen krátce prokluzuje, může se opotřebovat řemen i povrch řemenic.",
+  "specs": [
+    {
+      "label": "Určení",
+      "value": "střední vozy s pohonem předních kol, motory 2,0–2,5 l",
+      "source": "jatco-2010"
+    },
+    {
+      "label": "Začátek výroby",
+      "value": "září 2004 (první vůz Nissan Lafesta, 12/2004)",
+      "source": "jatco-2010"
+    },
+    {
+      "label": "Převod výkonu",
+      "value": "ocelový tlačný řemen mezi kuželovými řemenicemi",
+      "source": "autobild-2013"
+    },
+    {
+      "label": "Rozjezdový prvek",
+      "value": "hydrodynamický měnič",
+      "source": "jatco-tr9"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "podle aplikace, např. 250 Nm (Suzuki Kizashi), 210 Nm (Renault Mégane/Scénic)",
+      "source": "jatco-tr9"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Nissan",
+      "model": "Qashqai, Qashqai+2",
+      "gen": "J10",
+      "years": "výroba 12/2006–5/2012 (servisní akce)",
+      "engines": "verze s CVT",
+      "drive": "přední / všech kol",
+      "source": "autobild-2013"
+    },
+    {
+      "make": "Nissan",
+      "model": "X-Trail",
+      "gen": "T31",
+      "years": "výroba 11/2006–9/2011 (servisní akce)",
+      "engines": "verze s CVT",
+      "drive": "přední / všech kol",
+      "source": "autobild-2013"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Outlander, ASX (RVR), Lancer (Galant Fortis)",
+      "gen": "podle modelu",
+      "years": "od 2005 (Outlander)",
+      "engines": "vybrané motory s CVT",
+      "drive": "přední / všech kol",
+      "source": "jatco-2010"
+    },
+    {
+      "make": "Renault",
+      "model": "Koleos, Mégane, Scénic, Fluence",
+      "gen": "podle modelu",
+      "years": "Mégane/Scénic od 12/2008",
+      "engines": "vybrané motory 2.0 s CVT",
+      "drive": "přední / všech kol",
+      "source": "jatco-tr9"
+    },
+    {
+      "make": "Suzuki",
+      "model": "Kizashi, SX4",
+      "gen": "podle modelu",
+      "years": "podle modelu",
+      "engines": "vybrané motory s CVT",
+      "drive": "přední / všech kol",
+      "source": "jatco-tr9"
+    },
+    {
+      "make": "Jeep, Dodge",
+      "model": "Patriot, Compass, Caliber",
+      "gen": "podle modelu",
+      "years": "podle modelu",
+      "engines": "vybrané motory s CVT",
+      "drive": "přední / všech kol",
+      "source": "jatco-2010"
+    }
+  ],
+  "carsNote": "Uvedené modely se vyráběly i s manuální převodovkou, jinými motory nebo jinými CVT Jatco. Údaje o použití pocházejí z materiálů výrobce Jatco a ze servisní akce Nissanu a **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku převodovky.",
+  "faults": [
+    {
+      "title": "Prokluz tlačného řemene při vysokém zatížení",
+      "area": "mechanika",
+      "text": "V roce 2013 Nissan vyhlásil servisní akci pro **Qashqai a Qashqai+2 (výroba 1. 12. 2006 – 15. 5. 2012)** a **X-Trail (29. 11. 2006 – 9. 9. 2011)** s převodovkou CVT; akce zahrnovala i Murano. Podle Nissanu může při provozu pod vysokým zatížením na kluzkém nebo špatném povrchu **tlačný řemen krátce prokluzovat**. Pokud se to opakuje, vzniká na řemenu otěr, který se může projevit **vibracemi, sníženým záběrem nebo rozsvícením kontrolky motoru**. Nápravou bylo zhruba 15minutové přeprogramování řídicí jednotky CVT. Akce se týkala 273 624 vozů celosvětově.",
+      "basis": "oficialni",
+      "sources": [
+        "autobild-2013",
+        "asp-2013"
+      ]
+    },
+    {
+      "title": "Opotřebení řemene a řemenic",
+      "area": "mechanika",
+      "text": "Pokud už k opotřebení řemene nebo povrchu řemenic došlo, samotná aktualizace softwaru stav neopraví. Projevuje se hlukem (hučení, vytí), vibracemi a prokluzem. Rozsah poškození lze spolehlivě posoudit až po demontáži převodovky.",
+      "basis": "obecne",
+      "sources": []
+    },
+    {
+      "title": "Přehřátí a ochranný režim",
+      "area": "olej",
+      "text": "CVT je citlivá na teplotu a stav oleje. Při přehřátí (například při tažení, dlouhém stoupání nebo jízdě ve vysokých teplotách) řídicí jednotka omezí výkon. Opakované přehřívání urychluje stárnutí oleje. Používejte jen olej CVT předepsaný výrobcem vozu.",
+      "basis": "obecne",
+      "sources": []
+    },
+    {
+      "title": "Závady hydrauliky a snímačů",
+      "area": "hydraulika",
+      "text": "Chyby tlaku, ventilů nebo snímačů otáček řemenic se projevují nouzovým režimem, sníženým záběrem nebo rozsvícenou kontrolkou. Pro správné rozhodnutí o opravě je nutné načíst chyby a vyhodnotit živá data.",
+      "basis": "obecne",
+      "sources": []
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Vibrace při zrychlování",
+      "text": "Chvění, které se objevuje při rozjezdu nebo zrychlení pod zatížením.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Snížený záběr",
+      "text": "Vůz zrychluje hůř, otáčky rostou bez odpovídajícího zrychlení.",
+      "icon": "slip"
+    },
+    {
+      "title": "Kontrolka motoru",
+      "text": "Rozsvícená kontrolka motoru nebo převodovky, uložené chyby CVT.",
+      "icon": "warn"
+    },
+    {
+      "title": "Hučení nebo vytí",
+      "text": "Hluk z převodovky, který se mění s rychlostí nebo zatížením.",
+      "icon": "noise"
+    },
+    {
+      "title": "Omezený výkon",
+      "text": "Nouzový nebo ochranný režim, často po delší zátěži.",
+      "icon": "warn"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (otáčky řemenic, tlaky, teplota oleje) a jízdní zkouška."
+    },
+    {
+      "title": "Ověření servisní akce a softwaru",
+      "text": "U Qashqai a X-Trail ověříme podle VIN, zda byla provedena aktualizace řídicí jednotky CVT."
+    },
+    {
+      "title": "Výměna oleje CVT",
+      "text": "Výměna předepsaného oleje a filtrů podle údajů výrobce, kontrola hladiny při správné teplotě."
+    },
+    {
+      "title": "Oprava hydrauliky a snímačů",
+      "text": "Výměna vadných snímačů nebo ventilů, oprava hydraulického bloku."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při opotřebení řemene, řemenic nebo ložisek rozebrání a výměna dílů."
+    }
+  ],
+  "advice": [
+    "Pokud máte Qashqai nebo X-Trail s CVT z let 2006–2012, ověřte podle VIN, zda byla provedena servisní akce Nissanu.",
+    "Při vibracích nebo hluku nečekejte – opotřebení řemene a řemenic se časem zhoršuje.",
+    "Vyhněte se dlouhému prokluzování kol při rozjezdu na kluzkém povrchu.",
+    "Při tažení nebo dlouhém stoupání sledujte, zda převodovka nepřechází do ochranného režimu.",
+    "Do CVT patří jen olej předepsaný výrobcem vozu."
+  ],
+  "faq": [
+    {
+      "q": "Týká se servisní akce Nissanu i mého vozu?",
+      "a": "Akce z roku 2013 se týkala Qashqai a Qashqai+2 vyrobených od 1. 12. 2006 do 15. 5. 2012, X-Trail vyrobených od 29. 11. 2006 do 9. 9. 2011 a také modelu Murano. Zda byla u vašeho vozu provedena, ověří autorizovaný servis podle VIN."
+    },
+    {
+      "q": "Opraví aktualizace softwaru už opotřebovanou převodovku?",
+      "a": "Ne. Aktualizace má zabránit dalšímu prokluzu řemene. Pokud už řemen nebo řemenice opotřebované jsou, je nutná mechanická oprava."
+    },
+    {
+      "q": "Jak poznám, že mám JF011E?",
+      "a": "Typ převodovky je uveden na jejím štítku a lze ho dohledat podle VIN. Stejné modely vozů se vyráběly i s jinými CVT Jatco, proto jen podle modelu typ neurčujte."
+    },
+    {
+      "q": "Má JF011E měnič točivého momentu?",
+      "a": "Ano. K rozjezdu slouží hydrodynamický měnič s přemosťovací spojkou, plynulou změnu převodu zajišťuje ocelový tlačný řemen mezi kuželovými řemenicemi."
+    },
+    {
+      "q": "Lze CVT JF011E opravit, nebo jen vyměnit?",
+      "a": "Závady snímačů, hydrauliky nebo softwaru lze řešit opravou. Při opotřebení řemene a řemenic je nutná repase převodovky. Rozhoduje diagnostika a případná demontáž."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/jatco-jf011e.webp",
+      "alt": "Plynulá převodovka Jatco JF011E (CVT)",
+      "caption": "Převodovka Jatco JF011E.",
+      "kind": "celek",
+      "w": 1280,
+      "h": 1234,
+      "author": "TTTNIS",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jatco_JF011E.jpg",
+      "license": "Volné dílo (public domain)"
+    },
+    {
+      "src": "/img/prevodovky/jatco-jf011e-nissan-mr20de.webp",
+      "alt": "Motor Nissan MR20DE spojený s převodovkou Jatco JF011E",
+      "caption": "Motor Nissan MR20DE s převodovkou Jatco JF011E – typická kombinace v Nissan Qashqai a X-Trail.",
+      "kind": "vuz",
+      "w": 1280,
+      "h": 1064,
+      "author": "TTTNIS",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NISSAN_MR20DE_and_Jatco_JF011E.jpg",
+      "license": "Volné dílo (public domain)"
+    },
+    {
+      "src": "/img/prevodovky/schema-cvt-variator.svg",
+      "alt": "Schéma principu plynulé převodovky CVT s řemenicemi",
+      "caption": "Zjednodušené schéma principu plynulé převodovky CVT (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "autobild-2013",
+      "title": "Nissan Qashqai, Murano, X-Trail: Serviceaktion",
+      "publisher": "AUTO BILD, 14. 11. 2013",
+      "url": "https://www.autobild.de/artikel/nissan-qashqai-murano-x-trail-serviceaktion-4451923.html",
+      "type": "svolavaci",
+      "note": "Rozsah výroby dotčených vozů, popis příčiny podle Nissanu, náprava přeprogramováním."
+    },
+    {
+      "id": "asp-2013",
+      "title": "Rückruf November 2013 Nissan mit CVT: Murano (Z50)",
+      "publisher": "Autoservicepraxis.de",
+      "url": "https://www.autoservicepraxis.de/rueckrufe/eintrag/rueckruf-november-2013-nissan-mit-cvt-murano-z50-1306388",
+      "type": "svolavaci"
+    },
+    {
+      "id": "jatco-2010",
+      "title": "Tisková zpráva k výrobě 5 milionů převodovek JF011E",
+      "publisher": "Jatco Ltd, 27. 7. 2010",
+      "url": "https://www.jatco.co.jp/english/archive/news/2010/100727E.html",
+      "type": "oficialni",
+      "note": "Začátek výroby, určení, seznam vozů."
+    },
+    {
+      "id": "jatco-tr9",
+      "title": "JATCO Technical Review No. 9",
+      "publisher": "Jatco Ltd",
+      "type": "oficialni",
+      "note": "Aplikace JF011E pro Renault Mégane/Scénic a Suzuki Kizashi/SX4 včetně kapacit."
+    }
+  ],
+  "seo": {
+    "title": "Jatco JF011E (CVT) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "CVT převodovka Jatco JF011E v Nissan Qashqai, X-Trail, Mitsubishi Outlander a dalších: servisní akce kvůli prokluzu řemene, příznaky, ověřené zdroje a oprava.",
+    "h1": "Jatco JF011E (CVT) – závady, příznaky a oprava",
+    "keywords": [
+      "JF011E",
+      "Jatco CVT závady",
+      "Qashqai CVT problém",
+      "X-Trail CVT",
+      "oprava CVT Jatco",
+      "Outlander CVT",
+      "CVT vibrace"
+    ]
+  },
+  "cta": "Vibruje nebo hučí vaše CVT Jatco? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "audi-multitronic-01j",
+    "ford-powershift-dps6",
+    "zf-6hp"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/nissan-jatco/",
+      "label": "Opravy převodovek Nissan / Jatco"
+    },
+    {
+      "href": "/typy-prevodovek/cvt/",
+      "label": "Převodovky CVT"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}

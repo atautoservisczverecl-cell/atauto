@@ -1,0 +1,323 @@
+{
+  "status": "publikovano",
+  "name": "ZF 6HP",
+  "fullName": "ZF 6HP (6HP19, 6HP21, 6HP26, 6HP28, 6HP32) – šestistupňový automat s hydrodynamickým měničem",
+  "codes": [
+    "6HP19",
+    "6HP21",
+    "6HP26",
+    "6HP28",
+    "6HP32"
+  ],
+  "manufacturer": "ZF Friedrichshafen",
+  "group": "ZF",
+  "category": "zf",
+  "construction": "at",
+  "gears": "6 vpřed + zpátečka",
+  "clutch": "hydrodynamický měnič točivého momentu",
+  "years": "2000–2014",
+  "summary": "Rodina šestistupňových automatů ZF, kterou používalo BMW, Audi, Volkswagen, Porsche, Land Rover, Jaguar a další značky. Rozebíráme typické závady mechatroniky, tlakových regulačních ventilů a těsnění, jejich příznaky a možnosti opravy.",
+  "intro": "**ZF 6HP** je rodina šestistupňových automatických převodovek firmy ZF Friedrichshafen s hydrodynamickým měničem. Vyráběla se v letech **2000–2014**; do března 2014 jich v závodě Saarbrücken vzniklo přes 7 milionů. Číslo v označení vyjadřuje dimenzi převodovky: první generaci tvořily typy **6HP19, 6HP26 a 6HP32**, druhou generaci od roku 2007 **6HP21 a 6HP28**.\n\nPřevodovky se používaly hlavně ve vozech s podélně uloženým motorem – například BMW řady 3, 5 a 7, Audi A6, A8 a Q7, VW Touareg, Porsche Cayenne, Range Rover, Land Rover Discovery a Jaguar. Jednotlivé typy se liší kapacitou, díly i softwarem, proto je při opravě vždy nutné znát přesné označení převodovky.",
+  "principle": "6HP používá **Lepelletierovo uspořádání** planetových soukolí, které umožňuje šest stupňů s menším počtem dílů. Výkon z motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení ovládá **mechatronika** – řídicí elektronika spojená s hydraulickým blokem, umístěná ve spodní části převodovky pod olejovou vanou. Tlakové regulační ventily v mechatronice řídí sepnutí jednotlivých spojek a brzd. Olej se do mechatroniky přivádí přes vodicí pouzdra a adaptér s těsněními; elektrické propojení s vozem zajišťuje konektor s těsnicím pouzdrem.",
+  "specs": [
+    {
+      "label": "Typy 1. generace",
+      "value": "6HP19, 6HP26, 6HP32",
+      "source": "wiki-6hp"
+    },
+    {
+      "label": "Typy 2. generace",
+      "value": "6HP21, 6HP28 (od roku 2007)",
+      "source": "wiki-6hp"
+    },
+    {
+      "label": "Planetová soukolí",
+      "value": "Lepelletierovo uspořádání",
+      "source": "wiki-6hp"
+    },
+    {
+      "label": "Řízení",
+      "value": "mechatronika (elektronika + hydraulický blok) v olejové vaně",
+      "source": "zf-parts-sets"
+    },
+    {
+      "label": "Výroba",
+      "value": "2000–2014, Saarbrücken (přes 7 mil. kusů do 3/2014)",
+      "source": "wiki-6hp"
+    }
+  ],
+  "cars": [
+    {
+      "make": "BMW",
+      "model": "řada 3, 5, 7",
+      "gen": "E90, E60, E65",
+      "years": "podle modelu",
+      "engines": "vybrané motory s automatem",
+      "drive": "zadní / xDrive",
+      "source": "wiki-6hp"
+    },
+    {
+      "make": "Audi",
+      "model": "A6, A8, Q7",
+      "gen": "C6, D3, 4L",
+      "years": "podle modelu",
+      "engines": "vybrané motory s tiptronic",
+      "drive": "přední / quattro",
+      "source": "wiki-6hp"
+    },
+    {
+      "make": "Volkswagen / Porsche",
+      "model": "Touareg, Cayenne",
+      "gen": "7L, 955/957",
+      "years": "podle modelu",
+      "engines": "vybrané motory s automatem",
+      "drive": "všech kol",
+      "source": "wiki-6hp"
+    },
+    {
+      "make": "Land Rover / Jaguar",
+      "model": "Range Rover, Discovery 3/4 a modely Jaguar",
+      "gen": "podle modelu",
+      "years": "podle modelu",
+      "engines": "vybrané motory s automatem",
+      "drive": "podle modelu",
+      "source": "wiki-6hp"
+    }
+  ],
+  "carsNote": "Konkrétní typ 6HP (19, 21, 26, 28, 32) závisí na motoru a roku výroby a stejné modely se vyráběly i s jinými převodovkami (např. ZF 8HP, Aisin nebo manuál). Tabulka **není úplná**. Přesný typ převodovky ověříme podle štítku na skříni nebo VIN.",
+  "faults": [
+    {
+      "title": "Vadné tlakové regulační ventily v mechatronice",
+      "area": "mechatronika",
+      "text": "ZF Aftermarket popisuje, že při závadě tlakového regulátoru v mechatronice se projevy pohybují **od špatně zařazených stupňů až po úplné nezařazení některých stupňů**. ZF pro převodovky 6HP dodává sady originálních tlakových regulačních ventilů; ventily lze po vyjmutí změřit (odpor).",
+      "basis": "oficialni",
+      "sources": [
+        "zf-parts-sets"
+      ]
+    },
+    {
+      "title": "Netěsná vodicí pouzdra a adaptér mechatroniky",
+      "area": "tesneni",
+      "text": "ZF nabízí pro 6HP těsnicí sady s vodicími pouzdry mechatroniky, adaptérem a těsnicími trubkami, které se mají měnit při demontáži mechatroniky a mají zabránit netěsnostem. Servisní praxe popisuje, že netěsná pouzdra a adaptér způsobí **pokles hydraulického tlaku** a následně nepravidelné řazení, prokluz (často ve vyšších otáčkách) a nouzový režim.",
+      "basis": "servisni",
+      "sources": [
+        "zf-seal-kits",
+        "bmwrg-6hp"
+      ]
+    },
+    {
+      "title": "Průnik oleje do elektrického konektoru",
+      "area": "elektronika",
+      "text": "Těsnicí pouzdro elektrického konektoru mechatroniky může vlivem tepla a stáří netěsnit. Olej pak prosakuje kolem konektoru a může způsobit chybné signály a poruchy řízení. Kontrola vyžaduje demontáž olejové vany.",
+      "basis": "servisni",
+      "sources": [
+        "bmwrg-6hp"
+      ]
+    },
+    {
+      "title": "Stárnutí oleje",
+      "area": "olej",
+      "text": "ZF Aftermarket doporučuje výměnu oleje podle seznamů maziv ZF a uvádí, že vlastnosti oleje se zátěží mění – při vysokých provozních teplotách olej stárne rychleji. Kratší interval je vhodný například při tažení přívěsu, sportovní jízdě, častých krátkých jízdách nebo jízdě vysokou rychlostí. Přísady do oleje ZF nepřipouští.",
+      "basis": "oficialni",
+      "sources": [
+        "zf-oil-kits"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Tvrdé nebo nepravidelné řazení",
+      "text": "Rány při řazení, typicky mezi nižšími stupni, nebo nejisté přeřazení.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz",
+      "text": "Otáčky motoru vyskočí bez odpovídajícího zrychlení, často ve vyšších otáčkách.",
+      "icon": "slip"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka zůstane v jednom stupni a hlásí poruchu.",
+      "icon": "warn"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olej na konektoru převodovky, kolem olejové vany nebo pod vozem.",
+      "icon": "drop"
+    },
+    {
+      "title": "Některé stupně nejdou zařadit",
+      "text": "Převodovka vynechává stupně nebo je nezařadí vůbec.",
+      "icon": "gear"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, adaptační hodnoty, živá data a zkušební jízda; kontrola úniků a hladiny oleje."
+    },
+    {
+      "title": "Výměna těsnění mechatroniky",
+      "text": "Výměna vodicích pouzder, adaptéru a těsnicích trubek, těsnicího pouzdra konektoru a těsnění vany."
+    },
+    {
+      "title": "Výměna tlakových regulačních ventilů",
+      "text": "Při potvrzené závadě výměna ventilů za originální díly a adaptace."
+    },
+    {
+      "title": "Oprava nebo výměna mechatroniky",
+      "text": "Při závadě elektroniky nebo hydraulického bloku oprava, případně výměna a nakódování."
+    },
+    {
+      "title": "Výměna oleje a vany s filtrem",
+      "text": "Jen schváleným olejem podle seznamu maziv ZF a postupu ZF, s kontrolou hladiny při správné teplotě."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při opotřebení spojek, brzd, měniče nebo ložisek rozebrání a výměna dílů."
+    }
+  ],
+  "advice": [
+    "Znát přesný typ (6HP19, 21, 26, 28, 32) je nutné pro správné díly i olej.",
+    "Nepřidávejte do převodovky žádná aditiva – ZF je výslovně nepřipouští.",
+    "Při každé demontáži mechatroniky vyměňte i těsnění, vodicí pouzdra a adaptér.",
+    "Olej měňte schváleným olejem a postupem ZF. Při tažení, sportovní jízdě nebo častých krátkých jízdách zvažte kratší interval.",
+    "Úniky oleje u konektoru převodovky neodkládejte – olej může poškodit elektroniku."
+  ],
+  "faq": [
+    {
+      "q": "Je olej v ZF 6HP opravdu na celou životnost?",
+      "a": "Výrobci vozů často výměnu nepředepisují, ZF Aftermarket ale výměnu oleje doporučuje podle svých seznamů maziv a při náročném provozu i dříve. Interval pro konkrétní vůz konzultujte se servisem."
+    },
+    {
+      "q": "Jaký je rozdíl mezi 6HP19 a 6HP21?",
+      "a": "6HP19 patří do první generace, 6HP21 do druhé generace z roku 2007. Liší se konstrukčními detaily, díly a softwarem, proto díly a postupy nelze bez ověření zaměňovat."
+    },
+    {
+      "q": "Co způsobuje rány při řazení u ZF 6HP?",
+      "a": "Příčinou může být opotřebený nebo nevhodný olej, netěsná pouzdra mechatroniky, vadné tlakové regulační ventily, nesprávné adaptace i mechanické opotřebení. Bez diagnostiky nelze říct, která příčina platí."
+    },
+    {
+      "q": "Lze opravit jen mechatroniku?",
+      "a": "Ano, pokud je problém v mechatronice nebo jejím těsnění. Opravu nebo výměnu celé převodovky vyžaduje až poškození mechanických dílů, jako jsou spojky, brzdy nebo měnič."
+    },
+    {
+      "q": "Jak poznám, jakou převodovku mám?",
+      "a": "Přesné označení je na štítku převodovky. Lze ho dohledat i podle VIN. Stejný model vozu se vyráběl s různými typy 6HP i s jinými převodovkami."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/zf-6hp26-rez.webp",
+      "alt": "Řez šestistupňovou automatickou převodovkou ZF 6HP26",
+      "caption": "Řez převodovkou ZF 6HP26 (exponát Deutsches Museum München) – vlevo měnič, uprostřed planetová soukolí.",
+      "kind": "schema",
+      "w": 1280,
+      "h": 960,
+      "author": "Ralf Pfeifer (úprava Selit)",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZF_6HP26.PNG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "src": "/img/prevodovky/schema-hydrodynamicky-automat.svg",
+      "alt": "Schéma principu klasického automatu s hydrodynamickým měničem",
+      "caption": "Zjednodušené schéma principu automatu s měničem (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "zf-parts-sets",
+      "title": "In brief – ZF Parts Sets for ZF Automatic Transmissions",
+      "publisher": "ZF Aftermarket",
+      "url": "https://aftermarket.zf.com/en/aftermarket-portal/knowledge-hub/zf-parts-sets-for-automatic-transmissions/",
+      "type": "oficialni",
+      "note": "Funkce a projevy závad tlakových regulačních ventilů, těsnicí sady 6HP."
+    },
+    {
+      "id": "zf-seal-kits",
+      "title": "Quality Seal Kits for Mechatronics Exchange",
+      "publisher": "ZF Aftermarket (leták)",
+      "url": "https://aftermarket.zf.com/media/master/downloads/zfa_transmissions_seal_kits_flyer_en.pdf",
+      "type": "oficialni",
+      "note": "Těsnicí sady pro 6HP19/21 a 6HP26/28/32."
+    },
+    {
+      "id": "zf-oil-kits",
+      "title": "In brief – ZF Oil change kits",
+      "publisher": "ZF Aftermarket",
+      "url": "https://aftermarket.zf.com/en/aftermarket-portal/knowledge-hub/inbrief-zf-oil-change-kits/",
+      "type": "oficialni",
+      "note": "Doporučení k výměně oleje, kratší intervaly podle provozu, zákaz aditiv."
+    },
+    {
+      "id": "bmwrg-6hp",
+      "title": "BMW Mechatronics Sealing Sleeves and Adapter Repair – ZF 6HP-19X",
+      "publisher": "BMW Repair Guide, 13. 2. 2020",
+      "url": "https://bmwrepairguide.com/bmw-mechatronics-sealing-sleeve-and-adapter-replacement-zf-6hp19x/",
+      "type": "odborny",
+      "note": "Servisní postup a projevy netěsností pouzder a adaptéru."
+    },
+    {
+      "id": "wiki-6hp",
+      "title": "ZF 6HP transmission",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/ZF_6HP_transmission",
+      "type": "souhrnny",
+      "note": "Typy, generace, výroba a použití ve vozech."
+    }
+  ],
+  "seo": {
+    "title": "ZF 6HP (6HP19, 6HP26) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Šestistupňové automaty ZF 6HP19, 6HP21, 6HP26, 6HP28: závady mechatroniky, tlakových ventilů a těsnění podle ZF, příznaky, olej a možnosti opravy převodovky.",
+    "h1": "ZF 6HP – závady, příznaky a oprava",
+    "keywords": [
+      "ZF 6HP závady",
+      "ZF 6HP19",
+      "ZF 6HP26",
+      "oprava ZF 6HP",
+      "mechatronika ZF 6HP",
+      "BMW automat ZF rány",
+      "výměna oleje ZF 6HP"
+    ]
+  },
+  "cta": "Řadí vaše ZF 6HP tvrdě nebo prokluzuje? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "zf-8hp",
+    "mercedes-7g-tronic-722-9",
+    "audi-s-tronic-dl501"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/zf/",
+      "label": "Opravy převodovek ZF"
+    },
+    {
+      "href": "/typy-prevodovek/hydrodynamicke/",
+      "label": "Klasické automaty s měničem"
+    },
+    {
+      "href": "/oprava-mechatroniky/",
+      "label": "Oprava mechatroniky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v automatu"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}

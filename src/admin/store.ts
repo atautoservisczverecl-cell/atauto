@@ -6,7 +6,7 @@ import { mainNav } from '../data/nav';
 import { photos as sitePhotos, photoLabels } from '../data/photos';
 import seoPages from '../data/seo-pages.json';
 
-export type Table = 'menu_items' | 'pages' | 'services' | 'gallery_photos' | 'bookings' | 'blocked_days';
+export type Table = 'menu_items' | 'pages' | 'services' | 'gallery_photos' | 'bookings' | 'blocked_days' | 'prevodovky';
 export type Row = Record<string, any>;
 export interface Stats { daily: { day: string; views: number; visitors: number; calls: number; leads: number }[]; pages: [string, number][]; sources: [string, number][]; devices: [string, number][] }
 
@@ -16,10 +16,10 @@ const KEY: string | undefined = DEMO ? undefined : SUPABASE_KEY;
 export const live = !!(URL_ && KEY);
 export const sb: SupabaseClient | null = live ? createClient(URL_!, KEY!) : null;
 
-export const keyOf = (t: Table) => (t === 'pages' ? 'slug' : t === 'blocked_days' ? 'day' : 'id');
+export const keyOf = (t: Table) => (t === 'pages' || t === 'prevodovky' ? 'slug' : t === 'blocked_days' ? 'day' : 'id');
 const orderOf: Partial<Record<Table, [string, boolean]>> = {
   menu_items: ['position', true], services: ['position', true], gallery_photos: ['position', true],
-  pages: ['slug', true], bookings: ['date', false], blocked_days: ['day', true],
+  pages: ['slug', true], bookings: ['date', false], blocked_days: ['day', true], prevodovky: ['slug', true],
 };
 
 // ---------- výchozí obsah (stejný jako na webu) ----------
@@ -38,6 +38,9 @@ export const DEFAULTS: Partial<Record<Table, Row[]>> = {
   gallery_photos: Object.entries(sitePhotos).flatMap(([cat, list]) => list.map((p, i) => ({ id: `${cat}-${i}`, storage_path: p.src, alt: p.alt, category: cat, width: p.w, height: p.h }))).map((p, i) => ({ ...p, position: i })),
   pages: (seoPages as Row[]).map((p) => ({ ...p })),
   bookings: [], blocked_days: [],
+  // databáze převodovek: výchozí obsah z repozitáře (src/content/prevodovky/*.json)
+  prevodovky: Object.entries(import.meta.glob('../content/prevodovky/*.json', { eager: true, import: 'default' }) as Record<string, Row>)
+    .map(([file, data]) => ({ slug: file.split('/').pop()!.replace(/\.json$/, ''), status: data.status, data, _file: true })),
 };
 export const categories = photoLabels;
 
@@ -47,7 +50,7 @@ const ls = { get(k: string) { try { return JSON.parse(localStorage.getItem(k) ||
 let demo: Record<string, Row[]> = ls.get(LS) || {};
 const demoTable = (t: Table): Row[] => {
   if (t === 'bookings') return ls.get('at-demo-bookings') || [];
-  if (!demo[t]) demo[t] = structuredClone(DEFAULTS[t] || []);
+  if (!demo[t]) demo[t] = t === 'prevodovky' ? [] : structuredClone(DEFAULTS[t] || []);
   return demo[t];
 };
 const demoSave = (t: Table, rows: Row[]) => { if (t === 'bookings') ls.set('at-demo-bookings', rows); else { demo[t] = rows; ls.set(LS, demo); } };
@@ -66,6 +69,7 @@ export const photoUrl = (path: string) => {
 };
 
 export async function list(t: Table): Promise<Row[]> {
+  if (t === 'prevodovky') return listTransmissions();
   if (!live) return sortRows(t, demoTable(t));
   const [f, asc] = orderOf[t] || [keyOf(t), true];
   const { data, error } = await sb!.from(t).select('*').order(f, { ascending: asc });
@@ -86,6 +90,17 @@ export async function save(t: Table, row: Row): Promise<Row> {
   if (k === 'id' && (!clean.id || /^[a-z]+\d+$|^[a-z-]+-\d+$/.test(clean.id))) delete clean.id; // výchozí řádky dostanou skutečné UUID
   const { data, error } = await sb!.from(t).upsert(clean).select().single();
   if (error) throw error; return data;
+}
+
+// Převodovky: soubor z repozitáře + případná úprava v databázi (ta má přednost).
+async function listTransmissions(): Promise<Row[]> {
+  const files = new Map((DEFAULTS.prevodovky || []).map((r) => [r.slug, r]));
+  let db: Row[] = [];
+  if (!live) db = demo.prevodovky || [];
+  else { const { data, error } = await sb!.from('prevodovky').select('*'); if (error) throw error; db = data; }
+  const out = new Map<string, Row>(files);
+  for (const r of db) out.set(r.slug, { ...r, _db: true, _file: files.has(r.slug) });
+  return [...out.values()].sort((a, b) => String(a.data?.name || a.slug).localeCompare(String(b.data?.name || b.slug), 'cs'));
 }
 
 export async function remove(t: Table, key: string) {

@@ -1,0 +1,375 @@
+{
+  "status": "publikovano",
+  "name": "DSG DQ200",
+  "fullName": "Volkswagen DSG DQ200 – sedmistupňová dvouspojková převodovka se suchými spojkami",
+  "codes": [
+    "DQ200",
+    "0AM",
+    "0CW",
+    "DSG7 suchá"
+  ],
+  "manufacturer": "Volkswagen",
+  "group": "Volkswagen Group",
+  "category": "dsg",
+  "construction": "dct",
+  "gears": "7 vpřed + zpátečka",
+  "clutch": "suchá dvojspojka",
+  "years": "od roku 2008",
+  "summary": "Sedmistupňová DSG se dvěma suchými spojkami pro menší motory koncernu Volkswagen. U některých vozů ji výrobce řešil svolávacími akcemi kvůli mechatronice a tlakovému zásobníku. Rozebíráme, jak se závady projevují a jaké jsou možnosti opravy.",
+  "intro": "DQ200 je vnitřní označení koncernu Volkswagen pro **sedmistupňovou dvouspojkovou převodovku DSG se suchými spojkami**. Díly a převodovky se v katalozích označují prefixy **0AM** a **0CW**. Převodovka se začala vyrábět v roce 2008 a je určena pro příčně uložené motory s menším točivým momentem – výrobce uvádí hranici **do 250 Nm**. Používá se proto hlavně ve spojení s menšími benzinovými motory TSI a s menšími dieselovými motory ve vozech Volkswagen, Škoda, SEAT a Audi.\n\nOd šestistupňové DSG DQ250 se DQ200 zásadně liší: spojky nepracují v olejové lázni, ale nasucho, a převodovka má oddělený okruh oleje pro hydrauliku mechatroniky. Závady proto nelze automaticky přenášet mezi DQ200 a DQ250 ani DQ381.",
+  "principle": "Dvouspojková převodovka funguje jako dvě manuální převodovky v jedné skříni. Jedna spojka pohání liché stupně, druhá sudé stupně. Zatímco jeden stupeň přenáší výkon, řídicí jednotka už má předvolený další stupeň a řazení proběhne přepnutím z jedné spojky na druhou.\n\nU DQ200 jde o **dvě suché jednokotoučové spojky** (dodavatel spojkové jednotky LuK). Spojky i řadicí vidlice ovládá **mechatronika** – řídicí elektronika spojená s hydraulickým blokem, který si vlastní tlak oleje vytváří elektricky poháněným čerpadlem a uchovává ho v tlakovém zásobníku. Převodovka používá zhruba 1,7 litru převodového oleje a samostatně přibližně 1 litr speciální kapaliny pro hydrauliku mechatroniky.",
+  "specs": [
+    {
+      "label": "Max. točivý moment",
+      "value": "do 250 Nm",
+      "source": "vw-15let"
+    },
+    {
+      "label": "Uložení",
+      "value": "příčné, pohon předních kol",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Náplně",
+      "value": "cca 1,7 l převodového oleje + cca 1 l kapaliny hydrauliky (oddělené okruhy)",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Ovládání",
+      "value": "mechatronika s elektrickým čerpadlem a tlakovým zásobníkem"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "gen": "VI a novější",
+      "years": "od 2008",
+      "engines": "vybrané slabší motory TSI/TDI se 7st. DSG",
+      "drive": "přední",
+      "source": "wiki-dsg"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Polo",
+      "gen": "V (6R)",
+      "years": "od 2009",
+      "engines": "vybrané motory se 7st. DSG",
+      "drive": "přední",
+      "source": "wiki-dsg"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Jetta, Beetle, Passat, Caddy",
+      "gen": "vybrané generace",
+      "years": "2008–2015",
+      "engines": "vybrané motory se 7st. DSG",
+      "drive": "přední",
+      "source": "au-2019"
+    },
+    {
+      "make": "Škoda",
+      "model": "Fabia, Rapid, Octavia, Yeti, Superb",
+      "gen": "vybrané generace",
+      "years": "2009–2015",
+      "engines": "vybrané motory se 7st. DSG (např. Yeti 1.2 TSI)",
+      "drive": "přední",
+      "source": "drive-2019"
+    },
+    {
+      "make": "SEAT",
+      "model": "Ibiza",
+      "gen": "IV (6J)",
+      "years": "od 2008",
+      "engines": "vybrané motory se 7st. DSG",
+      "drive": "přední",
+      "source": "wiki-dsg"
+    },
+    {
+      "make": "Audi",
+      "model": "A1",
+      "gen": "8X",
+      "years": "2011–2016",
+      "engines": "vybrané motory s S tronic",
+      "drive": "přední",
+      "source": "drive-2019"
+    },
+    {
+      "make": "Audi",
+      "model": "A3, TT",
+      "gen": "vybrané generace",
+      "years": "2008–2016",
+      "engines": "vybrané motory s S tronic (7st.)",
+      "drive": "přední",
+      "source": "drive-2019"
+    }
+  ],
+  "carsNote": "Uvedené modely se vyráběly také s jinými převodovkami (manuální, DQ250, DQ381 nebo klasický automat), a to i při stejném objemu motoru. Seznam vychází ze svolávacích akcí a technických přehledů a **není úplný**. Převodovku ve vašem voze spolehlivě určíme podle VIN nebo kódu na skříni převodovky.",
+  "faults": [
+    {
+      "title": "Prasklý tlakový zásobník mechatroniky",
+      "area": "hydraulika",
+      "text": "Volkswagen u vybraných vozů z let 2008–2015 vyhlásil svolávací akci kvůli výrobní vadě, při které může časem prasknout **tlakový zásobník** v hydraulice převodovky. Únik oleje a ztráta tlaku vedou k přerušení přenosu výkonu – podle textu svolávací akce je to podobné, jako když řidič sešlápne spojku. Převodovka hlásí poruchu a přejde do nouzového režimu.",
+      "basis": "oficialni",
+      "sources": [
+        "au-2019",
+        "drive-2019"
+      ]
+    },
+    {
+      "title": "Elektronická závada řídicí jednotky mechatroniky",
+      "area": "mechatronika",
+      "text": "V roce 2013 Volkswagen v Číně svolal přes 384 tisíc vozů s převodovkami DSG. Výrobce tehdy uvedl, že v ojedinělých případech může **elektronická závada řídicí jednotky nebo nedostatečný tlak oleje v mechatronice** způsobit přerušení přenosu výkonu. V Austrálii byla podle dobových zpráv u stejné skupiny vozů s DQ200 v roce 2013 prováděna výměna mechatroniky.",
+      "basis": "oficialni",
+      "sources": [
+        "reuters-2013",
+        "drive-2019"
+      ]
+    },
+    {
+      "title": "Opotřebení a přehřívání suchých spojek",
+      "area": "spojky",
+      "text": "Suché spojky odvádějí teplo hůře než mokré spojky v olejové lázni. Odborný tisk popisuje, že časté popojíždění v kolonách a opakované rozjezdy je tepelně zatěžují a mohou urychlit jejich opotřebení. Typickým projevem je **cukání při rozjezdu**, hlavně za studena nebo při pomalém popojíždění. Příčinou mohou být i zastaralé adaptační hodnoty – rozhodne až měření v diagnostice.",
+      "basis": "servisni",
+      "sources": [
+        "ams-2026"
+      ]
+    },
+    {
+      "title": "Nouzový režim při nízkém napětí palubní sítě",
+      "area": "elektronika",
+      "text": "Mechatronika je citlivá na napájení. Odborný tisk uvádí, že slabá baterie nebo vadný alternátor (chyba nízkého napětí, např. P0562) mohou převodovku poslat do nouzového režimu, aniž by byla vadná samotná převodovka. Proto při diagnostice vždy kontrolujeme i napětí a nabíjení.",
+      "basis": "servisni",
+      "sources": [
+        "ams-2026"
+      ]
+    },
+    {
+      "title": "Ztráta adaptací po zásahu do převodovky",
+      "area": "software",
+      "text": "Po výměně spojky, mechatroniky nebo po odpojení některých dílů je nutné provést základní nastavení a adaptace diagnostickým přístrojem. Bez nich převodovka nemusí řadit plynule, i když jsou díly v pořádku.",
+      "basis": "obecne",
+      "sources": []
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Cukání a vibrace při rozjezdu",
+      "text": "Nejčastěji při pomalém popojíždění, couvání nebo za studena.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Ztráta pohonu za jízdy",
+      "text": "Vůz náhle jede „na neutrál“, jako by byla sešlápnutá spojka.",
+      "icon": "slip"
+    },
+    {
+      "title": "Blikající indikace převodovky",
+      "text": "Blikající ukazatel polohy voliče nebo hlášení poruchy převodovky na displeji.",
+      "icon": "warn"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka drží jen některé stupně, nejde zařadit sudé nebo liché stupně.",
+      "icon": "warn"
+    },
+    {
+      "title": "Rány a zpožděné řazení",
+      "text": "Tvrdé zařazení stupně nebo prodleva po sešlápnutí plynu.",
+      "icon": "delay"
+    },
+    {
+      "title": "Neobvyklý hluk",
+      "text": "Cvakání nebo hučení z prostoru převodovky, typicky při rozjezdu.",
+      "icon": "noise"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika převodovky",
+      "text": "Načtení chybových kódů, živých dat, teplot a opotřebení spojek, kontrola napětí a zkušební jízda."
+    },
+    {
+      "title": "Kontrola a aktualizace v rámci svolávacích akcí",
+      "text": "Ověříme, zda se vůz netýká otevřené svolávací akce výrobce. Tu provádí autorizovaný servis zdarma."
+    },
+    {
+      "title": "Oprava nebo výměna mechatroniky",
+      "text": "Podle nálezu oprava hydraulické části (např. tlakového zásobníku) nebo řídicí elektroniky, případně výměna celé mechatroniky."
+    },
+    {
+      "title": "Výměna dvojspojky",
+      "text": "Výměna spojkové jednotky a vypínacích ložisek včetně nastavení a adaptací diagnostickým přístrojem."
+    },
+    {
+      "title": "Oprava mechanických dílů",
+      "text": "Při hluku nebo poškození ložisek, vidlic či ozubení rozebrání převodovky a výměna vadných dílů."
+    },
+    {
+      "title": "Kompletní repase",
+      "text": "Rozebrání, změření a výměna opotřebených dílů, sestavení, adaptace a zkušební jízda – pokud je poškozeno více částí."
+    }
+  ],
+  "advice": [
+    "Při blikající indikaci převodovky nebo ztrátě pohonu zastavte na bezpečném místě a vůz nechte odtáhnout. Další jízda může poškodit spojky nebo mechatroniku.",
+    "Nezanedbávejte první příznaky, jako je cukání při rozjezdu. Včasná diagnostika bývá levnější než oprava rozvinuté závady.",
+    "Nechte si ověřit, zda se váš vůz netýká svolávací akce – podle VIN to zjistí autorizovaný servis.",
+    "Servis převodovky provádějte podle předpisu výrobce pro váš konkrétní vůz a se správnou kapalinou pro mechatroniku.",
+    "Při potížích nechte zkontrolovat i baterii a dobíjení – nízké napětí může vyvolat nouzový režim."
+  ],
+  "faq": [
+    {
+      "q": "Jak poznám, že mám ve voze DSG DQ200?",
+      "a": "DQ200 je sedmistupňová DSG se suchými spojkami pro motory do 250 Nm. Jistotu dá kód převodovky (0AM, 0CW) na štítku skříně nebo dohledání podle VIN. Stejný model vozu se často vyráběl i s jinou převodovkou, proto jen podle modelu převodovku neurčujte."
+    },
+    {
+      "q": "Kolik kilometrů vydrží DSG DQ200?",
+      "a": "Univerzální číslo neexistuje a výrobce ho neuvádí. Životnost spojek a mechatroniky výrazně ovlivňuje způsob jízdy (kolony, časté rozjezdy, tažení), stav vozu a servis. Skutečný stav převodovky ukáže diagnostika, která změří mimo jiné opotřebení spojek."
+    },
+    {
+      "q": "Lze opravit jen mechatroniku, nebo je nutná výměna celé převodovky?",
+      "a": "Pokud je vadná jen mechatronika (například tlakový zásobník nebo elektronika), lze ji opravit nebo vyměnit samostatně. Výměna nebo repase celé převodovky má smysl jen tehdy, když diagnostika a demontáž ukážou poškození dalších dílů."
+    },
+    {
+      "q": "Mohu jet dál, když převodovka přejde do nouzového režimu?",
+      "a": "Nedoporučujeme to. Nouzový režim chrání převodovku před dalším poškozením a u DQ200 může dojít i k úplné ztrátě pohonu. Zastavte na bezpečném místě a domluvte odtah nebo diagnostiku."
+    },
+    {
+      "q": "Proč DSG DQ200 cuká při rozjezdu?",
+      "a": "Příčin může být více: opotřebená spojka, nesprávné adaptační hodnoty, závada mechatroniky, ale i problém motoru nebo uložení agregátu. Bez měření není možné určit, která z nich to je, a výměna dílů „naslepo“ se nevyplácí."
+    },
+    {
+      "q": "Týká se mého vozu svolávací akce?",
+      "a": "Svolávací akce probíhaly v různých zemích pro konkrétní rozsahy VIN. Zda je u vašeho vozu nějaká akce otevřená, ověří podle VIN autorizovaný servis značky. Rádi vám s ověřením poradíme."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/dsg-dq200-prevodovka.webp",
+      "alt": "Převodovka Volkswagen DSG DQ200 – sedmistupňová dvouspojková převodovka",
+      "caption": "Sedmistupňová dvouspojková převodovka Volkswagen DQ200.",
+      "kind": "celek",
+      "w": 1400,
+      "h": 1221,
+      "author": "TTTNIS",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkswagen_DQ200.jpg",
+      "license": "Volné dílo (public domain)"
+    },
+    {
+      "src": "/img/prevodovky/dsg-dq200-ridici-jednotka.webp",
+      "alt": "Řídicí jednotka mechatroniky převodovky DSG DQ200",
+      "caption": "Řídicí elektronika mechatroniky DQ200 – část, která ovládá spojky a řazení.",
+      "kind": "detail",
+      "w": 1400,
+      "h": 1050,
+      "author": "Fatih ÇÖL",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DQ200_DSG_Control_ECU.jpg",
+      "license": "Volné dílo (public domain)"
+    },
+    {
+      "src": "/img/prevodovky/schema-dvouspojkova-prevodovka.svg",
+      "alt": "Schéma principu dvouspojkové převodovky DSG",
+      "caption": "Zjednodušené schéma principu dvouspojkové převodovky (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "au-2019",
+      "title": "REC-001377 – Volkswagen Golf, Jetta, Beetle, Passat, Polo, Caddy 2008–2015 (prasklý tlakový zásobník převodovky)",
+      "publisher": "Australian Government – Vehicle Recalls (Department of Infrastructure, Transport, Regional Development)",
+      "url": "https://www.vehiclerecalls.gov.au/recalls/rec-001377",
+      "type": "svolavaci",
+      "note": "Oficiální text svolávací akce z 15. 10. 2019."
+    },
+    {
+      "id": "drive-2019",
+      "title": "New recall of 80,000 Volkswagen, Audi and Skoda cars with DSG gearboxes",
+      "publisher": "Drive / CarAdvice (Austrálie), 15. 10. 2019",
+      "url": "https://www.caradvice.com.au/news/new-recall-of-80-000-volkswagen-audi-and-skoda-cars-with-dsg-gearboxes-some-for-the-second-time-in-six-years/",
+      "type": "odborny",
+      "note": "Uvádí označení DQ200, dotčené modely VW, Škoda a Audi a předchozí akci z roku 2013."
+    },
+    {
+      "id": "reuters-2013",
+      "title": "Volkswagen recalls over 384,000 cars in China: watchdog",
+      "publisher": "Reuters (Business Standard), 20. 3. 2013",
+      "url": "https://www.business-standard.com/article/reuters/volkswagen-recalls-over-384-000-cars-in-china-watchdog-113032000124_1.html",
+      "type": "odborny",
+      "note": "Obsahuje vyjádření Volkswagenu k příčině (elektronika řídicí jednotky, tlak oleje v mechatronice)."
+    },
+    {
+      "id": "vw-15let",
+      "title": "15 años de la transmisión DSG en Volkswagen (tisková zpráva, 6. 12. 2018)",
+      "publisher": "Volkswagen de México",
+      "url": "https://cdn.uc.assets.prezly.com/b67fb998-d21d-4a12-916f-d23a1433dd07/-/inline/no/Press%20Release%20VW%2015%20years%20of%20DSG.pdf",
+      "type": "oficialni",
+      "note": "Uvádí kapacitu typu „DQ200-7“ do 250 Nm."
+    },
+    {
+      "id": "wiki-dsg",
+      "title": "Direct-shift gearbox",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Direct-shift_gearbox",
+      "type": "souhrnny",
+      "note": "Souhrnný přehled variant DSG s odkazy na dokumentaci Volkswagenu (SSP 390)."
+    },
+    {
+      "id": "ams-2026",
+      "title": "Warum das DQ200 im VW Golf 7 besondere Pflege erfordert",
+      "publisher": "auto motor und sport, 14. 7. 2026",
+      "url": "https://www.auto-motor-und-sport.de/tech-zukunft/werkstatt/warum-das-dq200-im-vw-golf-7-besondere-pflege-erfordert/",
+      "type": "odborny"
+    }
+  ],
+  "seo": {
+    "title": "DSG DQ200 (0AM, 0CW) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Závady DSG DQ200 se suchou spojkou: mechatronika, tlakový zásobník, opotřebení spojek. Příznaky, vozy VW, Škoda, SEAT a Audi, možnosti opravy a ověřené zdroje.",
+    "h1": "DSG DQ200 – závady, příznaky a oprava",
+    "keywords": [
+      "závady DSG DQ200",
+      "oprava DSG DQ200",
+      "oprava mechatroniky DSG",
+      "DSG 0AM",
+      "DSG 0CW",
+      "DQ200 cuká",
+      "oprava DSG",
+      "Octavia DSG7 závady",
+      "Golf DSG DQ200"
+    ]
+  },
+  "cta": "Potřebujete opravit DSG DQ200? Objednejte si odbornou diagnostiku a posouzení stavu převodovky.",
+  "related": [
+    "dsg-dq250",
+    "dsg-dq381",
+    "audi-s-tronic-dl501"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/oprava-mechatroniky/",
+      "label": "Oprava mechatroniky"
+    },
+    {
+      "href": "/typy-prevodovek/dsg/",
+      "label": "Oprava DSG"
+    },
+    {
+      "href": "/blog/jak-poznat-problemy-s-dsg/",
+      "label": "Jak poznat problémy s DSG"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}

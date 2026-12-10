@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Figtree, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Zjednodušené schéma dvouspojkové převodovky (DSG/DCT)</title>
+<desc id="d">Motor pohání dvě spojky. Spojka K1 je spojena s vnitřním hřídelem lichých stupňů, spojka K2 s dutým hřídelem sudých stupňů. Řídicí jednotka (mechatronika) předvolí následující stupeň a řazení probíhá přepnutím spojek.</desc>
+<rect width="800" height="450" fill="#f4f5f6"/>
+<text x="30" y="40" font-size="22" font-weight="700" fill="#17191c">Princip dvouspojkové převodovky (DSG / DCT)</text>
+<text x="30" y="64" font-size="14" fill="#50565e">Zjednodušená ilustrace A.T. Autoservis – nezobrazuje konkrétní typ převodovky</text>
+<rect x="30" y="170" width="110" height="110" rx="8" fill="#272a2e"/><text x="85" y="230" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">MOTOR</text>
+<line x1="140" y1="225" x2="190" y2="225" stroke="#272a2e" stroke-width="10"/>
+<rect x="190" y="150" width="40" height="150" rx="6" fill="#d9271d"/><text x="210" y="320" font-size="14" text-anchor="middle" fill="#17191c" font-weight="700">K1</text>
+<rect x="245" y="175" width="34" height="100" rx="6" fill="#ff8a80"/><text x="262" y="295" font-size="14" text-anchor="middle" fill="#17191c" font-weight="700">K2</text>
+<line x1="230" y1="225" x2="720" y2="225" stroke="#50565e" stroke-width="8"/>
+<rect x="279" y="205" width="380" height="14" fill="#a6acb3"/>
+<text x="560" y="250" font-size="13" fill="#17191c">vnitřní hřídel – liché stupně 1, 3, 5, 7</text>
+<text x="300" y="198" font-size="13" fill="#17191c">dutý hřídel – sudé stupně 2, 4, 6 (a zpátečka podle typu)</text>
+<g fill="#fff" stroke="#272a2e" stroke-width="2">
+<rect x="330" y="120" width="22" height="70"/><rect x="400" y="130" width="22" height="60"/><rect x="470" y="140" width="22" height="50"/>
+<rect x="540" y="232" width="22" height="80"/><rect x="610" y="232" width="22" height="70"/><rect x="680" y="232" width="22" height="60"/>
+</g>
+<rect x="290" y="345" width="300" height="70" rx="8" fill="#131416"/>
+<text x="440" y="375" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Mechatronika / řídicí jednotka</text>
+<text x="440" y="397" font-size="12.5" fill="#a6acb3" text-anchor="middle">ovládá spojky, voliče a předvolbu stupně</text>
+<path d="M440 345 V 300" stroke="#d9271d" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/>
+<text x="30" y="110" font-size="13.5" fill="#17191c">Jedna spojka přenáší výkon, druhá má už předvolený další stupeň.</text>
+<text x="30" y="130" font-size="13.5" fill="#17191c">Řazení = rychlé přepnutí z jedné spojky na druhou. Spojky mohou být suché nebo mokré (v oleji).</text>
+</svg>

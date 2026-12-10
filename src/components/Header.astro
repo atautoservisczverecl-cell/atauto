@@ -62,6 +62,7 @@ const mobileNav = cmsMenu.filter((n) => n.in_mobile);
     </div>
     <ul class="mm-links">
       <li><a href="/poptavka/">Poptat opravu online <small>Odpovíme obvykle týž pracovní den</small></a></li>
+      <li><a href="/problematicke-automaticke-prevodovky/">Problematické převodovky <small>Závady, příznaky a opravy podle typu</small></a></li>
       {mobileNav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
     </ul>
     <p class="mm-addr"><strong>{site.street}, {site.city}</strong> ({site.region})</p>

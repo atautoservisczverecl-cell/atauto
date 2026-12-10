@@ -1,0 +1,28 @@
+---
+// Výzva k diagnostice: OBJEDNAT DIAGNOSTIKU → online rezervace diagnostiky, KONTAKTOVAT SERVIS → poptávkový formulář.
+import Icon from '../Icon.astro';
+import { site } from '../../data/site';
+interface Props { title?: string; text?: string; compact?: boolean; ctaId?: string }
+const { title = 'Máte problém s automatickou převodovkou?', text = 'Nechte si odborně diagnostikovat její stav. Podle výsledku diagnostiky doporučíme další postup.', compact = false, ctaId = 'tx' } = Astro.props;
+---
+<aside class="txcta" class:list={[{ compact }]} aria-label="Objednání diagnostiky">
+  <div class="txcta-t">
+    <p class="txcta-h">{title}</p>
+    <p>{text}</p>
+  </div>
+  <div class="txcta-b">
+    <a class="btn btn-red" href="/rezervace/#diagnostika" data-cta={`${ctaId}-diagnostika`}>Objednat diagnostiku <Icon name="arrow" /></a>
+    <a class="btn btn-ghost" href="/poptavka/" data-cta={`${ctaId}-kontakt`}>Kontaktovat servis</a>
+    {!compact && <a class="txcta-tel" href={site.phoneHref} data-track="phone"><Icon name="phone" /> {site.phone}</a>}
+  </div>
+</aside>
+<style>
+  .txcta { background: var(--ink); color: var(--on-dark); border-radius: 8px; padding: clamp(1.25rem, 1rem + 1.5vw, 2rem); display: grid; gap: 1.1rem; border-left: 4px solid var(--red); }
+  .txcta-h { font: 700 clamp(1.2rem, 1.05rem + .7vw, 1.55rem)/1.2 var(--font-display); color: #fff; }
+  .txcta-t p + p { margin-top: .4rem; color: var(--on-dark-soft); }
+  .txcta-b { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; }
+  .txcta-b .btn { text-transform: uppercase; letter-spacing: .04em; font-size: .95rem; }
+  .txcta-tel { display: inline-flex; gap: .45rem; align-items: center; color: #fff; text-decoration: none; font: 700 1.1rem var(--font-display); margin-left: .3rem; }
+  @media (min-width: 900px) { .txcta:not(.compact) { grid-template-columns: 1fr auto; align-items: center; gap: 2rem; } }
+  @media (max-width: 520px) { .txcta-b .btn { flex: 1 1 100%; } }
+</style>
