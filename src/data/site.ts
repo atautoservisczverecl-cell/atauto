@@ -8,6 +8,7 @@ export const site = {
   phone: '+420 721 004 440',
   phoneShort: '721 004 440',
   phoneHref: 'tel:+420721004440',
+  whatsapp: '420721004440', // číslo pro wa.me (bez +)
   email: 'info@atautoservis.cz',
   street: 'Nádražní 272',
   city: 'Hostivice',
