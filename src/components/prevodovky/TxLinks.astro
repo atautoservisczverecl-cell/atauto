@@ -1,0 +1,30 @@
+---
+// Odkazy z existujících stránek (typy převodovek, značky) do odborné databáze převodovek.
+import Icon from '../Icon.astro';
+import { publishedTransmissions, urlOf, HUB, makesOf } from '../../lib/prevodovky';
+interface Props { categories?: string[]; constructions?: string[]; slugs?: string[]; title?: string }
+const { categories = [], constructions = [], slugs = [], title = 'Podrobně v databázi převodovek' } = Astro.props;
+const list = (await publishedTransmissions()).filter((t) => slugs.includes(t.slug) || categories.includes(t.category) || constructions.includes(t.construction));
+---
+{list.length > 0 && (
+  <aside class="txl" aria-label={title}>
+    <p class="txl-h">{title}</p>
+    <ul>
+      {list.map((t) => (
+        <li><a href={urlOf(t.slug)}><strong>{t.name}</strong><small>{[t.codes.slice(0, 3).join(', '), makesOf(t).slice(0, 3).join(', ')].filter(Boolean).join(' · ')}</small><Icon name="chevron" size={16} /></a></li>
+      ))}
+    </ul>
+    <a class="txl-all" href={HUB}>Všechny problematické převodovky <Icon name="arrow" size={15} /></a>
+  </aside>
+)}
+<style>
+  .txl { margin: 2rem 0 0; border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: 8px; padding: 1.1rem 1.2rem; background: #fff; }
+  .txl-h { font: 700 1.05rem var(--font-display); margin: 0 0 .6rem; }
+  .txl ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .1rem; }
+  .txl li a { display: grid; grid-template-columns: 1fr auto; column-gap: .75rem; align-items: center; padding: .55rem 0; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .txl li a strong { grid-column: 1; }
+  .txl li a small { grid-column: 1; color: var(--text-soft); font-size: .84rem; }
+  .txl li a :global(svg) { grid-column: 2; grid-row: 1 / span 2; color: var(--red); }
+  .txl li a:hover strong { color: var(--red); }
+  .txl-all { display: inline-flex; gap: .35rem; align-items: center; margin-top: .8rem; font-weight: 600; color: var(--red); }
+</style>

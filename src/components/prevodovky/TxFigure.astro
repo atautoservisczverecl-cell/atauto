@@ -1,0 +1,30 @@
+---
+// Obrázek z databáze převodovek: responzivní WebP (-sm varianta pro mobil), lazy loading, popisek a licence.
+interface Props { img: { src: string; alt: string; caption: string; w: number; h: number; author?: string; source: string; sourceUrl?: string; license: string; licenseUrl?: string }; eager?: boolean; sizes?: string; showCredit?: boolean }
+const { img, eager = false, sizes = '(min-width: 1000px) 560px, 100vw', showCredit = true } = Astro.props;
+const isSvg = img.src.endsWith('.svg');
+const smW = img.src.includes('/realizace/') ? 480 : 700;
+const sm = !isSvg && img.src.startsWith('/img/') && img.src.endsWith('.webp') ? img.src.replace(/\.webp$/, '-sm.webp') : undefined;
+---
+<figure class="txf">
+  <img src={img.src} srcset={sm ? `${sm} ${smW}w, ${img.src} ${img.w}w` : undefined} sizes={sm ? sizes : undefined}
+    alt={img.alt} width={img.w} height={img.h} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : undefined} />
+  <figcaption>
+    <span>{img.caption}</span>
+    {showCredit && (
+      <small>
+        {img.author && <>Autor: {img.author} · </>}
+        {img.sourceUrl ? <a href={img.sourceUrl} rel="nofollow noopener" target="_blank">{img.source}</a> : img.source}
+        {' · '}
+        {img.licenseUrl ? <a href={img.licenseUrl} rel="license nofollow noopener" target="_blank">{img.license}</a> : img.license}
+      </small>
+    )}
+  </figcaption>
+</figure>
+<style>
+  .txf { margin: 0; display: grid; gap: .55rem; }
+  .txf img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); background: #fff; }
+  .txf figcaption { display: grid; gap: .15rem; font-size: .9rem; color: var(--text-soft); }
+  .txf small { font-size: .76rem; color: #6b7178; }
+  .txf small a { color: inherit; }
+</style>

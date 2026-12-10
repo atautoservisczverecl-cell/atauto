@@ -1,0 +1,311 @@
+{
+  "status": "publikovano",
+  "name": "Ford PowerShift DPS6",
+  "fullName": "Ford PowerShift DPS6 (Getrag 6DCT250) – šestistupňová dvouspojková převodovka se suchými spojkami",
+  "codes": [
+    "DPS6",
+    "6DCT250",
+    "PowerShift"
+  ],
+  "manufacturer": "Getrag / Ford",
+  "group": "Ford",
+  "category": "powershift",
+  "construction": "dct",
+  "gears": "6 vpřed + zpátečka",
+  "clutch": "suchá dvojspojka s elektromechanickým ovládáním",
+  "years": "od roku 2010",
+  "summary": "Šestistupňová dvouspojková převodovka Getrag se suchými spojkami, kterou Ford nabízel pod názvem PowerShift hlavně ve Focusu a Fiestě. Ford u ní řešil závady spojek a řídicí jednotky převodovky. Popisujeme příznaky, příčiny a možnosti opravy.",
+  "intro": "**PowerShift** je obchodní název, pod kterým Ford nabízel dvouspojkové převodovky. Tato stránka se týká šestistupňové převodovky se **suchými spojkami**, kterou vyvinul a vyráběl **Getrag** pod označením **6DCT250** a kterou Ford označuje **DPS6**. Sériová výroba začala v dubnu 2010 v závodech Getrag v italském Modugnu a mexickém Irapuatu.\n\nPodle výrobce byla převodovka určena pro malé a střední vozy. Kromě Fordu (Fiesta, Focus, EcoSport) ji Getrag uváděl i pro Renault Mégane a Scénic. Ford používal název PowerShift i pro jiné převodovky – například **MPS6 (6DCT450) s mokrými spojkami** pro silnější motory. Jde o odlišnou konstrukci, proto informace z této stránky na MPS6 nepřenášejte.",
+  "principle": "Převodovka pracuje jako dvě manuální převodovky v jedné skříni: jedna suchá spojka pohání liché stupně, druhá sudé. Spojky ani řazení **neovládá hydraulika**, ale **elektromotory** (elektromechanické ovládání), řízené samostatnou řídicí jednotkou převodovky (TCM).\n\nSuché spojky a elektromechanické ovládání snižují ztráty a spotřebu. Jízdní projev se ale liší od klasického automatu s měničem: při pomalém popojíždění může být cítit záběr spojky. Část hlášených potíží souvisela právě s běžnými vlastnostmi této konstrukce, část se skutečnými vadami spojek a řídicí jednotky.",
+  "specs": [
+    {
+      "label": "Výrobce",
+      "value": "Getrag (6DCT250), u Fordu označení DPS6",
+      "source": "getrag-2010"
+    },
+    {
+      "label": "Spojky",
+      "value": "dvě suché spojky",
+      "source": "getrag-2010"
+    },
+    {
+      "label": "Ovládání",
+      "value": "elektromechanické (bez hydraulické mechatroniky)",
+      "source": "getrag-2010"
+    },
+    {
+      "label": "Začátek výroby",
+      "value": "duben 2010 (Modugno, Itálie; Irapuato, Mexiko)",
+      "source": "getrag-2010"
+    },
+    {
+      "label": "Určení",
+      "value": "malé a střední vozy s pohonem předních kol",
+      "source": "getrag-2010"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Ford",
+      "model": "Fiesta",
+      "gen": "Mk7 (VI)",
+      "years": "2011–2016 (Austrálie), od 2010 (Severní Amerika)",
+      "engines": "vybrané benzinové motory s PowerShift",
+      "drive": "přední",
+      "source": "accc-2018"
+    },
+    {
+      "make": "Ford",
+      "model": "Focus",
+      "gen": "Mk3 (III)",
+      "years": "2011–2016 (Austrálie)",
+      "engines": "vybrané benzinové motory s PowerShift",
+      "drive": "přední",
+      "source": "accc-2018"
+    },
+    {
+      "make": "Ford",
+      "model": "EcoSport",
+      "gen": "vybrané ročníky",
+      "years": "2011–2016 (Austrálie)",
+      "engines": "vybrané motory s PowerShift",
+      "drive": "přední",
+      "source": "accc-2018"
+    },
+    {
+      "make": "Renault",
+      "model": "Mégane, Scénic",
+      "gen": "III",
+      "years": "od 2010",
+      "engines": "vybrané motory s dvouspojkovou převodovkou (Renault EDC)",
+      "drive": "přední",
+      "source": "getrag-2010"
+    }
+  ],
+  "carsNote": "Uvedené modely se vyráběly i s manuální převodovkou a Ford se silnějšími motory a ve větších modelech používal mokrou převodovku PowerShift MPS6, která je konstrukčně jiná. Údaje o letech pocházejí z australských a amerických materiálů a pro vozy prodané v ČR se mohou lišit. Tabulka **není úplná** – typ převodovky ověříme podle VIN.",
+  "faults": [
+    {
+      "title": "Vady spojek – drnčení a cukání",
+      "area": "spojky",
+      "text": "Australský federální soud v rozhodnutí z roku 2018 konstatoval, že Ford Austrálie si mezi lety 2013 a 2016 postupně uvědomoval **tři samostatné kvalitativní problémy** převodovky PowerShift, týkající se **spojky** a **řídicí jednotky převodovky**. Zákazníci si stěžovali na nadměrné drnčení spojky (shudder), hlučnost převodovky, zpožděnou akceleraci a cukání při rozjezdu. Do listopadu 2016 mělo zhruba **37 % dotčených vozů** vyměněnou spojku alespoň jednou.",
+      "basis": "oficialni",
+      "sources": [
+        "fca-2018",
+        "accc-2018"
+      ]
+    },
+    {
+      "title": "Závada řídicí jednotky převodovky (TCM)",
+      "area": "elektronika",
+      "text": "Podle stejného rozhodnutí mělo přibližně **10 % vozů** vyměněnou řídicí jednotku převodovky (TCM) alespoň jednou. Porucha TCM se může projevit ztrátou pohonu, nemožností zařadit stupeň nebo hlášením poruchy převodovky. Symptomy jednotlivých závad se podle soudu navzájem překrývaly a částečně se podobaly i běžnému chování převodovky.",
+      "basis": "oficialni",
+      "sources": [
+        "fca-2018"
+      ]
+    },
+    {
+      "title": "Únik oleje na spojky",
+      "area": "tesneni",
+      "text": "Ford podle souhrnných přehledů uváděl jako jednu z příčin drnčení spojek **netěsnost těsnění vstupní hřídele** převodovky, případně zadního těsnění klikové hřídele motoru, kdy olej znečistí suché spojky. V takovém případě nestačí vyměnit spojku – je nutné odstranit i zdroj úniku.",
+      "basis": "servisni",
+      "sources": [
+        "wiki-powershift"
+      ]
+    },
+    {
+      "title": "Ztráta adaptací",
+      "area": "software",
+      "text": "Po výměně spojky, TCM nebo po zásahu do převodovky je nutné provést učení (adaptace) spojek diagnostickým přístrojem. Bez správných adaptací převodovka nemusí řadit plynule ani s novými díly.",
+      "basis": "obecne",
+      "sources": []
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Drnčení a vibrace při rozjezdu",
+      "text": "Typicky při pomalém rozjezdu, popojíždění v koloně nebo do kopce.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Zpožděná akcelerace",
+      "text": "Prodleva po sešlápnutí plynu, vůz se rozjíždí váhavě.",
+      "icon": "delay"
+    },
+    {
+      "title": "Hlučnost převodovky",
+      "text": "Klepání, cvakání nebo hučení z prostoru převodovky.",
+      "icon": "noise"
+    },
+    {
+      "title": "Ztráta pohonu",
+      "text": "Převodovka náhle přestane přenášet výkon nebo nejde zařadit stupeň.",
+      "icon": "slip"
+    },
+    {
+      "title": "Hlášení poruchy převodovky",
+      "text": "Kontrolka nebo hlášení na displeji, převodovka přejde do omezeného režimu.",
+      "icon": "warn"
+    },
+    {
+      "title": "Stopy oleje",
+      "text": "Olej v prostoru spojky nebo pod spojem motoru a převodovky.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika převodovky a TCM",
+      "text": "Načtení chyb, kontrola napájení a softwaru řídicí jednotky, živá data spojek a zkušební jízda."
+    },
+    {
+      "title": "Aktualizace softwaru a adaptace",
+      "text": "Nahrání aktuálního softwaru (pokud je k dispozici) a učení spojek diagnostickým přístrojem."
+    },
+    {
+      "title": "Výměna dvojspojky",
+      "text": "Výměna spojkové jednotky a souvisejících dílů včetně adaptací po montáži."
+    },
+    {
+      "title": "Odstranění úniku oleje",
+      "text": "Výměna těsnění vstupní hřídele, případně zadního těsnění klikové hřídele, aby se nová spojka znovu neznečistila."
+    },
+    {
+      "title": "Oprava nebo výměna TCM",
+      "text": "Při potvrzené závadě řídicí jednotky její oprava nebo výměna a naprogramování."
+    },
+    {
+      "title": "Oprava aktuátorů a mechaniky",
+      "text": "Kontrola a výměna elektromotorů ovládání spojek a řazení, případně oprava mechanických dílů."
+    }
+  ],
+  "advice": [
+    "Ověřte, zda máte suchou DPS6, nebo mokrou MPS6 – postup opravy se zásadně liší.",
+    "Při drnčení spojky nechte zkontrolovat i úniky oleje. Bez jejich odstranění nová spojka nevydrží.",
+    "Po každé opravě trvejte na provedení adaptací spojek.",
+    "Mírné záběry spojky při popojíždění mohou být běžnou vlastností převodovky. Rozhodnout pomůže diagnostika a srovnávací jízda.",
+    "Nechte si podle VIN ověřit, zda pro vůz neexistuje aktualizace softwaru nebo servisní akce."
+  ],
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi PowerShift DPS6 a MPS6?",
+      "a": "DPS6 (Getrag 6DCT250) má suché spojky s elektromechanickým ovládáním a používala se v menších vozech, jako je Fiesta a Focus. MPS6 (6DCT450) má mokré spojky a hydraulické ovládání a používala se se silnějšími motory a ve větších vozech. Závady a opravy se liší."
+    },
+    {
+      "q": "Proč PowerShift drnčí při rozjezdu?",
+      "a": "Častou příčinou je opotřebená nebo olejem znečištěná suchá spojka, ale také nesprávné adaptace nebo závada řídicí jednotky. Stejný projev mohou mít i vadné silentbloky motoru. Příčinu určí diagnostika."
+    },
+    {
+      "q": "Stačí vyměnit spojku?",
+      "a": "Jen pokud je spojka jedinou příčinou. Pokud spojku znečistil olej z netěsného těsnění, je nutné opravit i to. Po výměně je vždy nutné provést adaptace spojek."
+    },
+    {
+      "q": "Má DPS6 mechatroniku jako DSG?",
+      "a": "Nemá hydraulickou mechatroniku. Spojky a řazení ovládají elektromotory, které řídí samostatná řídicí jednotka převodovky (TCM)."
+    },
+    {
+      "q": "Týká se to i Renaultu s převodovkou EDC?",
+      "a": "Getrag uváděl převodovku 6DCT250 i pro Renault Mégane a Scénic. Řízení, software a aplikace se ale u jednotlivých značek liší, proto zkušenosti z Fordu nelze na Renault přenášet automaticky."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/ford-focus-3-generace.webp",
+      "alt": "Ford Focus třetí generace – vůz, ve kterém se nabízela převodovka PowerShift",
+      "caption": "Ford Focus třetí generace. S převodovkou PowerShift se nabízel s vybranými benzinovými motory (ilustrační foto vozu).",
+      "kind": "vuz",
+      "w": 1280,
+      "h": 809,
+      "author": "Elise240SX",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Ford_Focus_SEL_Sedan_in_White_Platinum_Metallic_Tri-coat,_front_left,_2020-10-13.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "src": "/img/prevodovky/schema-dvouspojkova-prevodovka.svg",
+      "alt": "Schéma principu dvouspojkové převodovky",
+      "caption": "Zjednodušené schéma principu dvouspojkové převodovky (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fca-2018",
+      "title": "ACCC v Ford Motor Company of Australia Limited [2018] FCA 703",
+      "publisher": "Federal Court of Australia, 2018",
+      "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2018/2018fca0703",
+      "type": "oficialni",
+      "note": "Rozhodnutí soudu: tři kvalitativní problémy (spojka, TCM), podíly výměn spojek a TCM."
+    },
+    {
+      "id": "accc-2018",
+      "title": "Court orders Ford to pay $10 million penalty for unconscionable conduct",
+      "publisher": "ACCC (australský úřad pro ochranu spotřebitele), 26. 4. 2018",
+      "url": "https://www.accc.gov.au/media-release/court-orders-ford-to-pay-10-million-penalty-for-unconscionable-conduct",
+      "type": "oficialni",
+      "note": "Dotčené modely Fiesta, Focus a EcoSport."
+    },
+    {
+      "id": "getrag-2010",
+      "title": "Start of Production of the Dry Getrag Powershift Transmission 6DCT250",
+      "publisher": "Getrag (PR Newswire), 16. 4. 2010",
+      "url": "https://www.prnewswire.com/news-releases/start-of-production-of-the-dry-getrag-powershift-transmission-6dct250-91018454.html",
+      "type": "oficialni",
+      "note": "Suché spojky, elektromechanické ovládání, první vozy Renault Mégane/Scénic a Ford Fiesta (NAFTA)."
+    },
+    {
+      "id": "wiki-powershift",
+      "title": "Ford PowerShift transmission",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Ford_PowerShift_transmission",
+      "type": "souhrnny",
+      "note": "Přehled variant DPS6/MPS6 a příčin uváděných Fordem."
+    }
+  ],
+  "seo": {
+    "title": "Ford PowerShift DPS6 – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Dvouspojková převodovka Ford PowerShift DPS6 (Getrag 6DCT250) se suchými spojkami: drnčení spojky, závady TCM, úniky oleje. Příznaky, ověřené zdroje a oprava.",
+    "h1": "Ford PowerShift DPS6 – závady, příznaky a oprava",
+    "keywords": [
+      "Ford PowerShift závady",
+      "PowerShift DPS6",
+      "6DCT250",
+      "oprava PowerShift",
+      "Focus PowerShift drnčí",
+      "Fiesta PowerShift",
+      "TCM PowerShift"
+    ]
+  },
+  "cta": "Drnčí nebo cuká vaše převodovka PowerShift? Objednejte si diagnostiku spojek a řídicí jednotky.",
+  "related": [
+    "dsg-dq200",
+    "dsg-dq250",
+    "jatco-jf011e"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/ford-powershift/",
+      "label": "Oprava Ford PowerShift"
+    },
+    {
+      "href": "/typy-prevodovek/powershift/",
+      "label": "Převodovky PowerShift"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}

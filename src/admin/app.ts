@@ -1,4 +1,5 @@
 // Administrace A.T. Autoservis – logika obrazovek (bez frameworku).
+import { CATEGORIES, CONSTRUCTIONS, FAULT_AREAS, SOURCE_TYPES, transmissionSchema } from '../data/prevodovky-schema';
 import { live, sb, list, save, remove, uploadPhoto, deletePhotoFile, photoUrl, stats, publish, demoReset, categories, keyOf, type Row, type Table } from './store';
 
 const $ = <T extends HTMLElement = HTMLElement>(s: string, el: ParentNode = document) => el.querySelector(s) as T;
@@ -80,7 +81,7 @@ function start(who: string) {
   refreshBadge();
 }
 
-const screens: Record<string, () => Promise<void>> = { prehled: overview, rezervace: bookings, realizace: gallery, sluzby: services, menu: menu, stranky: pages };
+const screens: Record<string, () => Promise<void>> = { prehled: overview, rezervace: bookings, realizace: gallery, sluzby: services, menu: menu, stranky: pages, prevodovky: transmissions };
 async function go(tab: string) {
   current = tab;
   $$('.tabs button').forEach((b) => (b.dataset.tab === tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
@@ -366,4 +367,124 @@ function pageEdit(p: Row, isNew: boolean) {
   form.addEventListener('input', upd); upd();
   const title = form.elements.namedItem('title') as HTMLInputElement | null, slug = form.elements.namedItem('slug') as HTMLInputElement | null;
   if (isNew && title && slug) title.addEventListener('input', () => { slug.value = title.value.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''); upd(); });
+}
+
+
+// ---------- PŘEVODOVKY (odborná databáze /problematicke-automaticke-prevodovky/) ----------
+// Seznamy se zapisují po řádcích, jednotlivé údaje v řádku se oddělují svislou čarou „|“.
+const TX_LISTS: { key: string; label: string; cols: string[]; hint?: string }[] = [
+  { key: 'specs', label: 'Technické parametry', cols: ['label', 'value', 'source'], hint: 'Parametr | hodnota | id zdroje (volitelné)' },
+  { key: 'cars', label: 'Vozy', cols: ['make', 'model', 'gen', 'years', 'engines', 'drive', 'source'], hint: 'Značka | model | generace | roky | motory | pohon | id zdroje' },
+  { key: 'faults', label: 'Typické závady', cols: ['title', 'area', 'basis', 'sources', 'text'], hint: `Název | oblast (${Object.keys(FAULT_AREAS).join(', ')}) | doložení (oficialni, servisni, obecne) | id zdrojů oddělená čárkou | text` },
+  { key: 'symptoms', label: 'Příznaky', cols: ['title', 'icon', 'text'], hint: 'Název | ikona (jerk, slip, warn, noise, delay, drop, gear, scan) | text' },
+  { key: 'repairs', label: 'Možnosti opravy', cols: ['title', 'text'], hint: 'Název | text' },
+  { key: 'faq', label: 'Časté dotazy (FAQ)', cols: ['q', 'a'], hint: 'Otázka | odpověď' },
+  { key: 'images', label: 'Fotografie (první = hlavní obrázek)', cols: ['src', 'alt', 'caption', 'kind', 'w', 'h', 'author', 'source', 'sourceUrl', 'license', 'licenseUrl'], hint: 'Adresa | ALT | popisek | typ (celek, detail, schema, vuz, dilna, priznak) | šířka | výška | autor | zdroj | URL zdroje | licence | URL licence' },
+  { key: 'sources', label: 'Odborné zdroje', cols: ['id', 'title', 'publisher', 'url', 'type', 'note'], hint: `id | název | vydavatel a datum | URL | typ (${Object.keys(SOURCE_TYPES).join(', ')}) | poznámka` },
+  { key: 'serviceLinks', label: 'Odkazy na služby', cols: ['href', 'label'], hint: '/adresa-stranky/ | text odkazu' },
+];
+const toLines = (arr: Row[] | undefined, cols: string[]) => (arr || []).map((o) => cols.map((c) => (Array.isArray(o[c]) ? o[c].join(', ') : o[c] ?? '')).join(' | ').replace(/( \| )+$/, '')).join('\n');
+const fromLines = (txt: string, cols: string[]) => txt.split('\n').map((l) => l.trim()).filter(Boolean).map((l) => {
+  const parts = l.split('|').map((x) => x.trim()); const o: Row = {};
+  cols.forEach((c, i) => { const v = i === cols.length - 1 ? parts.slice(i).join(' | ') : parts[i]; if (v !== undefined && v !== '') o[c] = v; });
+  return o;
+});
+const csv = (v: FormDataEntryValue | null) => String(v || '').split(',').map((x) => x.trim()).filter(Boolean);
+const today = () => new Date().toISOString().slice(0, 10);
+
+let txQuery = '';
+async function transmissions() {
+  const rows = await list('prevodovky');
+  const shown = rows.filter((r) => !txQuery || JSON.stringify([r.slug, r.data?.name, r.data?.codes]).toLowerCase().includes(txQuery.toLowerCase()));
+  view().innerHTML = `
+    <div class="vh"><div><h1>Převodovky</h1><p>Odborná databáze na stránce <a href="/problematicke-automaticke-prevodovky/" target="_blank" rel="noopener">Problematické automatické převodovky ↗</a>. Uvádějte jen ověřené informace se zdrojem.</p></div><button class="b b-red" id="addtx">Přidat převodovku</button></div>
+    ${live ? '' : '<p class="card" style="margin-bottom:1rem;font-size:.9rem">Ukázka: změny se ukládají jen v tomto prohlížeči.</p>'}
+    <input type="search" id="txq" placeholder="Hledat podle názvu nebo kódu…" value="${esc(txQuery)}" style="margin-bottom:1rem;max-width:360px">
+    <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Převodovka</th><th>Kategorie</th><th>Stav</th><th>Upraveno</th><th></th></tr></thead><tbody>
+    ${shown.map((r) => `<tr><td><strong>${esc(r.data?.name)}</strong><br><small>/${esc(r.slug)}/ · ${esc((r.data?.codes || []).join(', '))}</small></td>
+      <td>${esc((CATEGORIES as Record<string, string>)[r.data?.category] || '')}</td>
+      <td>${r.status === 'publikovano' ? '<span class="st st-potvrzena">publikováno</span>' : '<span class="st st-nova">koncept</span>'}${r._db && r._file ? '<br><small>upraveno v administraci</small>' : r._db ? '<br><small>přidáno v administraci</small>' : ''}</td>
+      <td><small>${esc(r.data?.updated || '')}</small></td>
+      <td><button class="b b-sm" data-tx="${esc(r.slug)}">Upravit</button></td></tr>`).join('')}
+    </tbody></table></div>`;
+  const q = $<HTMLInputElement>('#txq'); q.oninput = () => { txQuery = q.value; const pos = q.selectionStart; transmissions().then(() => { const n = $<HTMLInputElement>('#txq'); n.focus(); n.setSelectionRange(pos, pos); }); };
+  $('#addtx').onclick = () => txEdit({ slug: '', status: 'koncept', data: { status: 'koncept', author: 'Redakce A.T. Autoservis', created: today(), updated: today(), seo: {} } }, true);
+  $$('[data-tx]').forEach((b) => (b.onclick = () => txEdit(rows.find((r) => r.slug === b.dataset.tx)!, false)));
+}
+
+function txEdit(r: Row, isNew: boolean) {
+  const d: Row = r.data || {};
+  const sel = (name: string, opts: Record<string, string>, v: string) => `<select name="${name}" required>${Object.entries(opts).map(([k, l]) => `<option value="${k}" ${v === k ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>`;
+  const ta = (name: string, v: string, rows_ = 4) => `<textarea name="${name}" rows="${rows_}">${esc(v)}</textarea>`;
+  const form = dialog(`<h2>${isNew ? 'Nová převodovka' : esc(d.name)}</h2>
+    <p class="cnt">Nevyplňujte nic, co nelze doložit zdrojem. Odstavce oddělte prázdným řádkem, **tučně** pro zvýraznění.</p>
+    <div class="f2"><label>Název <input name="name" value="${esc(d.name)}" required placeholder="např. DSG DQ200"></label>
+      <label>Adresa (slug) <input name="slug" value="${esc(r.slug)}" ${isNew ? '' : 'readonly'} required pattern="[a-z0-9-]+" placeholder="dsg-dq200"></label></div>
+    <label>Plný název <input name="fullName" value="${esc(d.fullName)}" required></label>
+    <div class="f2"><label>Kódy a označení (oddělené čárkou) <input name="codes" value="${esc((d.codes || []).join(', '))}"></label>
+      <label>Výrobce <input name="manufacturer" value="${esc(d.manufacturer)}" required></label></div>
+    <div class="f2"><label>Kategorie ${sel('category', CATEGORIES, d.category)}</label><label>Konstrukce ${sel('construction', CONSTRUCTIONS, d.construction)}</label></div>
+    <div class="f2"><label>Koncern / skupina <input name="group" value="${esc(d.group)}"></label><label>Roky výroby <input name="years" value="${esc(d.years)}" required placeholder="od roku 2008"></label></div>
+    <div class="f2"><label>Počet stupňů <input name="gears" value="${esc(d.gears)}" required></label><label>Spojka / měnič <input name="clutch" value="${esc(d.clutch)}"></label></div>
+    <label>Krátké shrnutí (karta a úvod) ${ta('summary', d.summary, 3)}</label>
+    <label>Identifikace a úvod ${ta('intro', d.intro, 6)}</label>
+    <label>Princip fungování ${ta('principle', d.principle, 5)}</label>
+    ${TX_LISTS.slice(0, 2).map((l) => `<label>${l.label} <small class="cnt">${esc(l.hint)}</small>${ta(l.key, toLines(d[l.key], l.cols), l.key === 'cars' ? 6 : 4)}</label>`).join('')}
+    <label>Poznámka k vozům ${ta('carsNote', d.carsNote, 3)}</label>
+    ${TX_LISTS.slice(2).map((l) => `<label>${l.label} <small class="cnt">${esc(l.hint)}</small>${ta(l.key, toLines(d[l.key], l.cols), l.key === 'faults' || l.key === 'images' || l.key === 'sources' ? 7 : 5)}</label>`).join('')}
+    <button type="button" class="b b-sm" id="txphoto" style="justify-self:start">Nahrát vlastní fotku…</button><input type="file" id="txfile" accept="image/*" hidden>
+    <label>Rady pro majitele (jedna na řádek) ${ta('advice', (d.advice || []).join('\n'), 5)}</label>
+    <div class="f2"><label>Související převodovky (slugy, čárkou) <input name="related" value="${esc((d.related || []).join(', '))}"></label>
+      <label>Text výzvy (CTA) <input name="cta" value="${esc(d.cta)}"></label></div>
+    <h3 style="margin-top:.5rem">SEO</h3>
+    <label>Titulek v Googlu <span class="cnt" data-cnt="seo_title"></span><input name="seo_title" value="${esc(d.seo?.title)}" required maxlength="90"></label>
+    <label>Popis v Googlu <span class="cnt" data-cnt="seo_description"></span>${ta('seo_description', d.seo?.description || '', 3)}</label>
+    <div class="f2"><label>Nadpis H1 <input name="seo_h1" value="${esc(d.seo?.h1)}" required></label><label>Klíčová slova (čárkou) <input name="seo_keywords" value="${esc((d.seo?.keywords || []).join(', '))}"></label></div>
+    <div class="f2"><label>Autor <input name="author" value="${esc(d.author || 'Redakce A.T. Autoservis')}"></label><label>Odborná kontrola (jméno technika) <input name="reviewer" value="${esc(d.reviewer)}"></label></div>
+    <div class="f2"><label>Vytvořeno <input name="created" type="date" value="${esc(d.created || today())}"></label><label>Aktualizováno <input name="updated" type="date" value="${esc(today())}"></label></div>
+    <label>Stav <select name="status"><option value="koncept" ${r.status !== 'publikovano' ? 'selected' : ''}>Koncept (není na webu)</option><option value="publikovano" ${r.status === 'publikovano' ? 'selected' : ''}>Publikovat na web</option></select></label>
+    <div class="dlg-acts">${r._db ? `<button class="b b-danger" value="delete" formnovalidate>${r._file ? 'Vrátit původní verzi' : 'Smazat'}</button>` : ''}<span style="flex:1"></span><button class="b" value="cancel" formnovalidate>Zrušit</button><button class="b b-red" value="ok">Uložit</button></div>`,
+    async (fd, _f, action) => {
+      if (action === 'delete') {
+        if (!(await confirmDlg(r._file ? 'Zahodit úpravy z administrace a vrátit verzi z webu?' : 'Opravdu smazat tuto převodovku?'))) return;
+        await remove('prevodovky', r.slug); toast(r._file ? 'Vráceno na původní verzi' : 'Smazáno'); return transmissions();
+      }
+      const lists = Object.fromEntries(TX_LISTS.map((l) => [l.key, fromLines(String(fd.get(l.key) || ''), l.cols)]));
+      lists.faults.forEach((f: Row) => (f.sources = csv(f.sources || '')));
+      lists.images.forEach((i: Row) => { i.w = Number(i.w) || 0; i.h = Number(i.h) || 0; });
+      const g = (k: string) => String(fd.get(k) || '').trim();
+      const data: Row = {
+        status: g('status'), name: g('name'), fullName: g('fullName'), codes: csv(fd.get('codes')), manufacturer: g('manufacturer'),
+        group: g('group') || undefined, category: g('category'), construction: g('construction'), gears: g('gears'), clutch: g('clutch') || undefined,
+        years: g('years'), summary: g('summary'), intro: g('intro'), principle: g('principle'), carsNote: g('carsNote'),
+        ...lists, advice: g('advice').split('\n').map((x) => x.trim()).filter(Boolean), related: csv(fd.get('related')), cta: g('cta') || undefined,
+        seo: { title: g('seo_title'), description: g('seo_description'), h1: g('seo_h1'), keywords: csv(fd.get('seo_keywords')) },
+        author: g('author') || 'Redakce A.T. Autoservis', reviewer: g('reviewer'), created: g('created') || today(), updated: g('updated') || today(),
+      };
+      const parsed = transmissionSchema.safeParse(data);
+      if (!parsed.success) { const i = parsed.error.issues[0]; throw new Error(`Zkontrolujte pole „${i.path.join(' › ')}“: ${i.message}`); }
+      if (data.status === 'publikovano' && (!data.faults.length || !data.sources.length)) throw new Error('Před publikováním doplňte aspoň jednu závadu a jeden ověřitelný zdroj.');
+      const unknown = data.faults.flatMap((f: Row) => f.sources).filter((id: string) => !data.sources.some((s: Row) => s.id === id));
+      if (unknown.length) throw new Error(`Závady odkazují na neexistující zdroj: ${unknown.join(', ')}`);
+      const slug = g('slug');
+      if (isNew && (await list('prevodovky')).some((x) => x.slug === slug)) throw new Error('Převodovka s touto adresou už existuje.');
+      await save('prevodovky', { slug, status: data.status, data: parsed.data, updated_at: new Date().toISOString() });
+      toast('Uloženo. Na web se dostane po publikování.'); transmissions();
+    }, true);
+  const lim: Record<string, [number, number]> = { seo_title: [25, 65], seo_description: [70, 165] };
+  const upd = () => { for (const k of Object.keys(lim)) { const v = (form.elements.namedItem(k) as HTMLInputElement).value; const [lo, hi] = lim[k]; const c = $(`[data-cnt=${k}]`, form); c.textContent = `${v.length} znaků (ideálně ${lo}–${hi})`; c.classList.toggle('bad', v.length < lo || v.length > hi); } };
+  form.addEventListener('input', upd); upd();
+  const name = form.elements.namedItem('name') as HTMLInputElement, slug = form.elements.namedItem('slug') as HTMLInputElement;
+  if (isNew) name.addEventListener('input', () => { slug.value = name.value.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''); });
+  const file = $<HTMLInputElement>('#txfile', form);
+  $('#txphoto', form).onclick = () => file.click();
+  file.onchange = async () => {
+    const f = file.files?.[0]; if (!f) return;
+    try {
+      const up = await uploadPhoto(f); const imgs = form.elements.namedItem('images') as HTMLTextAreaElement;
+      const src = up.path.startsWith('data:') ? up.path : photoUrl(up.path);
+      imgs.value = (imgs.value.trim() ? imgs.value.trim() + '\n' : '') + [src, 'POPIS FOTKY PRO NEVIDOMÉ', 'Popisek pod fotkou', 'dilna', up.width, up.height, 'A.T. Autoservis', 'Vlastní fotografie A.T. Autoservis', '', '© A.T. Autoservis'].join(' | ');
+      toast('Fotka nahrána – doplňte popis a popisek v seznamu fotografií.');
+    } catch (e) { fail(e); }
+  };
 }

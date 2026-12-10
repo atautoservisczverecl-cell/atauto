@@ -1,0 +1,116 @@
+{
+  "status": "publikovano",
+  "name": "DSG DQ381",
+  "fullName": "Volkswagen DSG DQ381 – sedmistupňová dvouspojková převodovka s mokrými spojkami",
+  "codes": ["DQ381", "0GC", "DQ381-7F", "DQ381-7A"],
+  "manufacturer": "Volkswagen",
+  "group": "Volkswagen Group",
+  "category": "dsg",
+  "construction": "dct",
+  "gears": "7 vpřed + zpátečka",
+  "clutch": "mokrá dvojspojka (lamelové spojky v olejové lázni)",
+  "years": "od roku 2017",
+  "summary": "Sedmistupňová DSG s mokrými spojkami, která od roku 2017 nahradila šestistupňovou DQ250. Popisujeme, jak se liší od starších DSG, jaké závady se u ní řeší a jak probíhá diagnostika a oprava mechatroniky, čerpadla a spojek.",
+  "intro": "DQ381 je interní označení koncernu Volkswagen pro **sedmistupňovou dvouspojkovou převodovku s mokrými spojkami**. Díly se označují prefixem **0GC**. Převodovka vychází z typu DQ380 určeného pro čínský trh, byla upravena pro evropské požadavky a od roku **2017** postupně nahradila šestistupňovou DQ250. Zvládá točivý moment zhruba **420 Nm** a existuje ve verzi DQ381-7F pro pohon předních kol a DQ381-7A pro pohon všech kol.\n\nV dílně A.T. Autoservis převodovky DQ381 pravidelně opravujeme, proto na této stránce najdete i fotografie z naší dílny. Přesto platí, že stejný příznak může mít u DQ381 několik různých příčin a o opravě rozhoduje až diagnostika.",
+  "principle": "Stejně jako ostatní DSG obsahuje DQ381 dvě spojky: jedna pohání liché stupně, druhá sudé. Spojky pracují v olejové lázni, což jim umožňuje přenášet vyšší točivý moment a lépe odvádět teplo než suché spojky DQ200.\n\nSpojky a řazení ovládá **mechatronika** s hydraulickým blokem, elektromagnetickými ventily a snímači tlaku. Oproti předchůdcům má DQ381 nový koncept hydrauliky a **elektrohydraulické olejové čerpadlo**, které pomáhá udržet tlak v systému. Výrobce kladl důraz na nižší tření a delší převodové stupně kvůli spotřebě a emisím.",
+  "specs": [
+    { "label": "Max. točivý moment", "value": "420 Nm (podle verze 420–430 Nm)", "source": "vw-15let" },
+    { "label": "Uložení", "value": "příčné; pohon předních kol (-7F) nebo všech kol (-7A, Haldex)", "source": "wiki-dsg" },
+    { "label": "Předchůdce", "value": "DQ250 (6 stupňů), vývojově vychází z DQ380 pro Čínu", "source": "wiki-dsg" },
+    { "label": "Hydraulika", "value": "mechatronika + elektrohydraulické olejové čerpadlo", "source": "vaico-2022" }
+  ],
+  "cars": [
+    { "make": "Volkswagen, Škoda, SEAT / Cupra, Audi", "model": "vozy s příčně uloženým motorem, kde DQ381 nahradila DQ250", "gen": "modely uvedené či modernizované od roku 2017", "years": "od 2017", "engines": "silnější motory TSI a TDI (podle verze vozu)", "drive": "přední i všech kol", "source": "wiki-dsg" }
+  ],
+  "carsNote": "Přesné přiřazení DQ381 ke konkrétnímu modelu a motoru se liší podle roku výroby a trhu – stejné vozy se prodávaly i s DQ200 nebo DQ500. Proto zde neuvádíme seznam modelů bez ověření. Převodovku ve vašem voze určíme podle VIN nebo podle kódu 0GC na skříni.",
+  "faults": [
+    {
+      "title": "Únik oleje a porucha elektrohydraulického čerpadla",
+      "area": "hydraulika",
+      "text": "Výrobce náhradních dílů VAICO (Vierol) uvádí jako slabé místo DQ381 **únik oleje v oblasti olejového čerpadla** a poruchy elektrohydraulického čerpadla převodovky (V475). Převodovka pak často přejde do nouzového režimu a v paměti bývají chyby jako P0C29, P175E, P176E, P176F nebo P1899. Řešením je výměna čerpadla spojená s výměnou oleje.",
+      "basis": "servisni",
+      "sources": ["vaico-2022"]
+    },
+    {
+      "title": "Závady snímačů tlaku a ventilů mechatroniky",
+      "area": "mechatronika",
+      "text": "V naší dílně u DQ381 řešíme mimo jiné závady snímačů tlaku (G193, G194), elektromagnetických a regulačních ventilů a hydraulického bloku mechatroniky. Projevují se nouzovým režimem, výpadkem stupňů nebo nemožností dokončit adaptace. Ne každá chyba ale znamená výměnu celé mechatroniky.",
+      "basis": "servisni",
+      "sources": ["at-dq381"]
+    },
+    {
+      "title": "Opotřebení spojkového paketu",
+      "area": "spojky",
+      "text": "Mokré spojky se postupně opotřebovávají. Opotřebení se může projevit prokluzem, cukáním při rozjezdu nebo zhoršeným řazením. Stav spojek lze posoudit z hodnot v diagnostice a jízdní zkoušky.",
+      "basis": "obecne",
+      "sources": []
+    },
+    {
+      "title": "Stav a výměna oleje",
+      "area": "olej",
+      "text": "Olej v DQ381 slouží pro spojky, hydrauliku i mazání. VAICO uvádí, že výrobce prodloužil interval výměny oleje oproti DQ250 (u DQ381 120 000 km / 5 let podle tohoto zdroje). Rozhodující je ale servisní předpis pro konkrétní vůz – ověřte jej podle VIN.",
+      "basis": "servisni",
+      "sources": ["vaico-2022"]
+    }
+  ],
+  "symptoms": [
+    { "title": "Nouzový režim", "text": "Převodovka drží jen některé stupně nebo jen jeden převod.", "icon": "warn" },
+    { "title": "Hlášení poruchy převodovky", "text": "Svítí nebo bliká indikace převodovky, na displeji se objeví hlášení o závadě.", "icon": "warn" },
+    { "title": "Cukání a škubání", "text": "Cukání při rozjezdu, škubání při řazení nebo nerovnoměrný záběr spojky.", "icon": "jerk" },
+    { "title": "Zpožděné řazení", "text": "Prodleva po zařazení D/R nebo při změně stupně.", "icon": "delay" },
+    { "title": "Únik oleje", "text": "Olej pod vozem nebo na skříni převodovky, typicky v oblasti čerpadla.", "icon": "drop" },
+    { "title": "Potíže po zahřátí", "text": "Převodovka funguje správně za studena, ale po zahřátí začne řadit špatně.", "icon": "gear" }
+  ],
+  "repairs": [
+    { "title": "Diagnostika", "text": "Chybové kódy, živá data (tlaky, teploty, otáčky, prokluz spojek), stav adaptací a zkušební jízda." },
+    { "title": "Výměna elektrohydraulického čerpadla", "text": "Při jeho poruše nebo úniku oleje výměna čerpadla, výměna oleje a vymazání chyb s kontrolou funkce." },
+    { "title": "Oprava mechatroniky", "text": "Výměna vadných snímačů nebo ventilů, oprava hydraulického bloku nebo elektroniky; výměna celku jen tam, kde oprava nedává smysl." },
+    { "title": "Výměna oleje a filtru", "text": "Podle předpisu výrobce a vždy po zásahu do hydrauliky, s kontrolou hladiny při předepsané teplotě." },
+    { "title": "Výměna spojkového paketu", "text": "Při prokázaném opotřebení výměna spojek, základní nastavení a adaptace." },
+    { "title": "Oprava mechanické části", "text": "Při hluku nebo poškození ložisek a ozubení rozebrání převodovky a výměna vadných dílů." }
+  ],
+  "advice": [
+    "Při nouzovém režimu nebo hlášení poruchy převodovky jezděte jen nezbytně nutnou dobu a co nejdříve nechte načíst chyby.",
+    "Kontrolujte, zda pod vozem nekape olej – únik v oblasti čerpadla je u DQ381 známým problémem.",
+    "Olej a filtr měňte podle servisního plánu vozu a jen předepsaným olejem.",
+    "Po opravě mechatroniky nebo spojky musí následovat základní nastavení a adaptace diagnostickým přístrojem.",
+    "Neměňte díly naslepo podle chybového kódu. Stejný kód může mít více příčin."
+  ],
+  "faq": [
+    { "q": "Jaký je rozdíl mezi DQ381 a DQ250?", "a": "DQ381 má sedm stupňů místo šesti, novou koncepci hydrauliky s elektrohydraulickým čerpadlem a nižší tření. Obě mají mokré spojky. DQ381 od roku 2017 postupně nahradila DQ250 ve vozech koncernu VW." },
+    { "q": "Jak poznám, že mám DSG DQ381?", "a": "Převodovka nese kód začínající 0GC. Nejspolehlivější je určení podle VIN, protože stejné modely vozů se vyráběly i s převodovkami DQ200 nebo DQ500." },
+    { "q": "Co znamená chyba P0C29 u DQ381?", "a": "Kód se podle výrobce náhradních dílů VAICO objevuje mimo jiné při poruše elektrohydraulického čerpadla převodovky. Samotný kód ale nestačí – je nutné ověřit napájení, kabeláž, tlaky a stav oleje, než se rozhodne o výměně dílu." },
+    { "q": "Je nutné měnit celou mechatroniku?", "a": "Často ne. U DQ381 lze podle nálezu vyměnit jednotlivé snímače, ventily nebo čerpadlo. Výměna celé mechatroniky je na místě tehdy, když je poškozená elektronika nebo hydraulický blok a oprava by nebyla spolehlivá." },
+    { "q": "Jak často měnit olej v DQ381?", "a": "Interval stanovuje výrobce vozu a najdete ho v servisním plánu. Pokud vůz často jezdí v náročném provozu nebo táhne přívěs, doporučujeme stav oleje kontrolovat i mezi servisy." }
+  ],
+  "images": [
+    { "src": "/img/realizace/vw-dq381-01.webp", "alt": "Rozebraná převodovka DSG DQ381 (0GC) s hřídelemi, ozubenými koly a řadicími vidlicemi", "caption": "Převodovka DQ381 (0GC) během opravy v dílně A.T. Autoservis – hřídele s ozubenými koly a řadicí vidlice.", "kind": "dilna", "w": 1000, "h": 1337, "author": "A.T. Autoservis", "source": "Vlastní fotografie A.T. Autoservis", "license": "© A.T. Autoservis" },
+    { "src": "/img/realizace/vw-dq381-05.webp", "alt": "Díly dvojspojky převodovky DSG DQ381 vyjmuté při opravě", "caption": "Díly spojkového paketu DQ381 vyjmuté při opravě.", "kind": "detail", "w": 1000, "h": 748, "author": "A.T. Autoservis", "source": "Vlastní fotografie A.T. Autoservis", "license": "© A.T. Autoservis" },
+    { "src": "/img/realizace/vw-dq381-03.webp", "alt": "Skříň převodovky DSG DQ381 po vyjmutí vnitřních dílů", "caption": "Skříň převodovky DQ381 po vyjmutí hřídelí – kontrola uložení a těsnicích ploch.", "kind": "detail", "w": 1000, "h": 748, "author": "A.T. Autoservis", "source": "Vlastní fotografie A.T. Autoservis", "license": "© A.T. Autoservis" },
+    { "src": "/img/prevodovky/schema-dvouspojkova-prevodovka.svg", "alt": "Schéma principu dvouspojkové převodovky DSG", "caption": "Zjednodušené schéma principu dvouspojkové převodovky (ilustrace, nejde o konkrétní typ).", "kind": "schema", "w": 800, "h": 450, "source": "Vlastní ilustrace A.T. Autoservis", "license": "© A.T. Autoservis" }
+  ],
+  "sources": [
+    { "id": "wiki-dsg", "title": "Direct-shift gearbox – DQ380 and DQ381", "publisher": "Wikipedia (anglicky)", "url": "https://en.wikipedia.org/wiki/Direct-shift_gearbox", "type": "souhrnny", "note": "Vývoj DQ380 → DQ381, rok uvedení, varianty -7F/-7A." },
+    { "id": "vw-15let", "title": "15 años de la transmisión DSG en Volkswagen (tisková zpráva, 6. 12. 2018)", "publisher": "Volkswagen de México", "url": "https://cdn.uc.assets.prezly.com/b67fb998-d21d-4a12-916f-d23a1433dd07/-/inline/no/Press%20Release%20VW%2015%20years%20of%20DSG.pdf", "type": "oficialni", "note": "Uvádí typ DQ381-7 s kapacitou 420 Nm." },
+    { "id": "vaico-2022", "title": "VW 7-speed dual-clutch transmission DSG (0GC, DQ381)", "publisher": "VIEROL / VAICO (výrobce náhradních dílů), 12. 12. 2022", "url": "https://blog.vierol-shop.de/en/vw-7-speed-dual-clutch-transmission-dsg-0gc-dq381/", "type": "technicky", "note": "Únik oleje u čerpadla, porucha čerpadla V475, chybové kódy, interval výměny oleje." },
+    { "id": "at-dq381", "title": "Oprava mechatroniky DSG DQ381 (0GC)", "publisher": "A.T. Autoservis – vlastní servisní praxe", "url": "https://www.atautoservis.cz/znacky/dsg-dq381/", "type": "odborny", "note": "Zkušenosti z oprav v naší dílně." }
+  ],
+  "seo": {
+    "title": "DSG DQ381 (0GC) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Sedmistupňová DSG DQ381 (0GC) s mokrými spojkami: únik oleje a porucha čerpadla, mechatronika, spojky. Příznaky, diagnostika a oprava v dílně u Prahy.",
+    "h1": "DSG DQ381 (0GC) – závady, příznaky a oprava",
+    "keywords": ["DSG DQ381", "DSG 0GC závady", "oprava DQ381", "mechatronika DQ381", "P0C29 DSG", "čerpadlo DSG DQ381"]
+  },
+  "cta": "Hlásí vaše DSG DQ381 poruchu nebo nouzový režim? Objednejte si diagnostiku – převodovky 0GC opravujeme ve vlastní dílně.",
+  "related": ["dsg-dq250", "dsg-dq200", "audi-s-tronic-dl501"],
+  "serviceLinks": [
+    { "href": "/znacky/dsg-dq381/", "label": "Oprava mechatroniky DQ381" },
+    { "href": "/diagnostika-automaticke-prevodovky/", "label": "Diagnostika převodovky" },
+    { "href": "/oprava-mechatroniky/", "label": "Oprava mechatroniky" },
+    { "href": "/typy-prevodovek/dsg/", "label": "Oprava DSG" }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}

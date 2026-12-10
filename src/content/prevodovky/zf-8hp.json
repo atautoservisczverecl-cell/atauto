@@ -1,0 +1,339 @@
+{
+  "status": "publikovano",
+  "name": "ZF 8HP",
+  "fullName": "ZF 8HP – osmistupňový automat s hydrodynamickým měničem",
+  "codes": [
+    "8HP45",
+    "8HP50",
+    "8HP70",
+    "8HP",
+    "TorqueFlite 8 (licence)"
+  ],
+  "manufacturer": "ZF Friedrichshafen",
+  "group": "ZF",
+  "category": "zf",
+  "construction": "at",
+  "gears": "8 vpřed + zpátečka",
+  "clutch": "hydrodynamický měnič točivého momentu",
+  "years": "od roku 2008",
+  "summary": "Osmistupňový automat ZF, jedna z nejrozšířenějších převodovek pro podélně uložené motory – v BMW, Audi, Jaguar, Land Rover, Alfa Romeo, Maserati a dalších. Vysvětlujeme, co ZF říká o oleji „na celou životnost“, jaké závady se řeší a jak probíhá oprava.",
+  "intro": "**ZF 8HP** je rodina osmistupňových automatických převodovek firmy ZF Friedrichshafen s hydrodynamickým měničem pro podélně uložené motory. Prvním vozem byl **BMW 760Li (F01)** s převodovkou **8HP70** pro točivý moment do 700 Nm. Převodovka prošla několika generacemi (2010, 2014, 2018, 2022), do roku 2023 jich vzniklo přes 15 milionů a používá ji více než dvacet automobilových značek. Licenční verzi vyrábí Stellantis pod názvem TorqueFlite 8.\n\nČíslo v označení (např. 8HP45, 8HP50, 8HP70) vyjadřuje dimenzi převodovky. Jednotlivé typy a generace se liší díly i softwarem, proto je při opravě nutné znát přesné označení.",
+  "principle": "8HP je planetový automat: jednotlivé stupně vznikají sepnutím kombinací **lamelových spojek a brzd** v planetových soukolích. Výkon z motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení ovládá **mechatronika** s tlakovými regulačními ventily. Olejový filtr je u 8HP **integrovaný do plastové olejové vany**, takže se při výměně oleje mění celá vana. ZF pro 8HP předepisuje výhradně oleje **ZF LifeguardFluid 8 nebo 9** (případně stejný olej dodávaný jako originální díl výrobcem vozu).",
+  "specs": [
+    {
+      "label": "První vůz",
+      "value": "BMW 760Li (F01) s 8HP70, do 700 Nm",
+      "source": "wiki-8hp"
+    },
+    {
+      "label": "Generace",
+      "value": "2008/2010, 2014, 2018, 2022",
+      "source": "wiki-8hp"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "ZF LifeguardFluid 8 / 9 (dle seznamu maziv ZF TE-ML 11)",
+      "source": "zf-lg8"
+    },
+    {
+      "label": "Výměna oleje (doporučení ZF)",
+      "value": "po 150 000 km, při vysokém zatížení nebo neznámé historii dříve",
+      "source": "zf-lg8"
+    },
+    {
+      "label": "Filtr",
+      "value": "integrovaný v plastové olejové vaně",
+      "source": "jalopnik-2025"
+    }
+  ],
+  "cars": [
+    {
+      "make": "BMW",
+      "model": "většina modelů s automatem",
+      "gen": "od F01 (2008/2009)",
+      "years": "od 2008",
+      "engines": "benzinové i naftové, podle modelu",
+      "drive": "zadní / xDrive",
+      "source": "wiki-8hp"
+    },
+    {
+      "make": "Audi",
+      "model": "větší modely s tiptronic",
+      "gen": "podle modelu",
+      "years": "podle modelu",
+      "engines": "podle modelu",
+      "drive": "quattro",
+      "source": "rootes-2026"
+    },
+    {
+      "make": "Jaguar, Land Rover",
+      "model": "většina modelů",
+      "gen": "podle modelu",
+      "years": "podle modelu",
+      "engines": "podle modelu",
+      "drive": "zadní / všech kol",
+      "source": "rootes-2026"
+    },
+    {
+      "make": "Alfa Romeo, Maserati, Toyota",
+      "model": "Giulia, Stelvio, sedany a SUV Maserati, GR Supra",
+      "gen": "podle modelu",
+      "years": "podle modelu",
+      "engines": "podle modelu",
+      "drive": "zadní / všech kol",
+      "source": "rootes-2026"
+    },
+    {
+      "make": "Ram, Jeep, Dodge",
+      "model": "např. Ram 1500",
+      "gen": "podle modelu",
+      "years": "podle modelu",
+      "engines": "podle modelu",
+      "drive": "podle modelu",
+      "source": "jalopnik-2025"
+    }
+  ],
+  "carsNote": "Konkrétní typ 8HP závisí na motoru, pohonu a roce výroby. U vozů Stellantis jde o licenční výrobu (TorqueFlite 8). Tabulka **není úplná**. Přesný typ převodovky ověříme podle štítku na skříni nebo VIN.",
+  "faults": [
+    {
+      "title": "Nesprávný nebo zestárlý olej",
+      "area": "olej",
+      "text": "ZF v produktovém listu oleje LifeguardFluid 8 uvádí, že pro 8HP lze použít **pouze LifeguardFluid 8 nebo 9** a že jiné oleje mohou vést k **výraznému zhoršení řazení až k poruše převodovky**. Převodovky jsou plněny olejem „na celou životnost“, ZF přesto kvůli mnoha vlivům na životnost **doporučuje výměnu oleje po 150 000 km** a při vysokých teplotách, zatížení nebo neznámé historii vozu i dříve. Výrobci vozů přitom výměnu často nepředepisují.",
+      "basis": "oficialni",
+      "sources": [
+        "zf-lg8",
+        "jalopnik-2025"
+      ]
+    },
+    {
+      "title": "Vadné tlakové regulační ventily",
+      "area": "mechatronika",
+      "text": "ZF Aftermarket uvádí, že při závadě tlakového regulátoru v mechatronice se projevy pohybují **od špatně zařazených stupňů až po nezařazení některých stupňů**. Pro 8HP dodává ZF sady originálních tlakových regulačních ventilů.",
+      "basis": "oficialni",
+      "sources": [
+        "zf-parts-sets"
+      ]
+    },
+    {
+      "title": "Netěsnosti a těsnění mechatroniky",
+      "area": "tesneni",
+      "text": "ZF nabízí pro převodovky 6HP a 8HP těsnicí sady pro výměnu mechatroniky, které se mají použít při jejím rozebrání, výměně oleje nebo opravě a mají zabránit netěsnostem. Úniky oleje kolem vany nebo konektoru je vhodné řešit včas.",
+      "basis": "oficialni",
+      "sources": [
+        "zf-seal-kits"
+      ]
+    },
+    {
+      "title": "Opotřebení spojek a měniče",
+      "area": "menic",
+      "text": "Servisní praxe popisuje jako projevy opotřebeného oleje a vnitřních dílů tvrdé nebo pomalé řazení (hlavně za studena), ránu při zařazení D/R, hledání stupňů a chvění při přemosťování měniče. Tytéž projevy ale mají i mechanické a elektrické závady, proto rozhoduje diagnostika s jízdní zkouškou.",
+      "basis": "servisni",
+      "sources": [
+        "rootes-2026"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Tvrdé nebo pomalé řazení",
+      "text": "Hlavně za studena, případně rány mezi nižšími stupni.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Rána při zařazení D/R",
+      "text": "Citelný ráz po přesunutí voliče z P/N do D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Chvění při nízké rychlosti",
+      "text": "Vibrace při lehkém plynu, když se přemosťuje měnič.",
+      "icon": "noise"
+    },
+    {
+      "title": "Hledání stupňů",
+      "text": "Převodovka přeskakuje mezi stupni nebo váhá při nízké rychlosti.",
+      "icon": "gear"
+    },
+    {
+      "title": "Varování převodovky / nouzový režim",
+      "text": "Hlášení poruchy, omezení výkonu, převodovka drží jeden stupeň.",
+      "icon": "warn"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olej kolem plastové vany nebo konektoru převodovky.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, adaptační hodnoty, živá data a jízdní zkouška před i po servisu."
+    },
+    {
+      "title": "Výměna oleje a vany s filtrem",
+      "text": "Výměna celé vany s integrovaným filtrem, olej ZF LifeguardFluid podle čísla dílu pro váš typ, plnění a kontrola hladiny při předepsané teplotě a postupu ZF."
+    },
+    {
+      "title": "Výměna tlakových regulačních ventilů",
+      "text": "Při potvrzené závadě výměna originálních ventilů a adaptace."
+    },
+    {
+      "title": "Oprava nebo výměna mechatroniky",
+      "text": "Při závadě elektroniky nebo hydrauliky oprava, případně výměna, nakódování a adaptace."
+    },
+    {
+      "title": "Odstranění netěsností",
+      "text": "Výměna těsnění mechatroniky, konektoru a vany."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při opotřebení spojek, brzd nebo měniče rozebrání a výměna dílů."
+    }
+  ],
+  "advice": [
+    "Olej „na celou životnost“ neznamená, že olej nestárne. ZF doporučuje výměnu po 150 000 km, při náročném provozu dříve.",
+    "Do 8HP patří jen olej ZF LifeguardFluid 8 nebo 9 podle čísla dílu pro váš typ. Univerzální ATF nepoužívejte.",
+    "Výměna oleje u 8HP zahrnuje i výměnu plastové vany s filtrem.",
+    "Při koupi ojetého vozu s neznámou historií převodovky zvažte preventivní výměnu oleje po diagnostice.",
+    "Nepřidávejte do převodovky žádná aditiva."
+  ],
+  "faq": [
+    {
+      "q": "Má ZF 8HP opravdu olej na celou životnost?",
+      "a": "Převodovka je z výroby naplněna olejem s dlouhou životností a mnoho výrobců vozů výměnu nepředepisuje. ZF ale v produktovém listu oleje doporučuje výměnu po 150 000 km a při vysokých teplotách, zatížení nebo neznámé historii vozu i dříve."
+    },
+    {
+      "q": "Jaký olej patří do ZF 8HP?",
+      "a": "Podle ZF pouze ZF LifeguardFluid 8 nebo LifeguardFluid 9 podle schválení pro konkrétní převodovku (případně stejný olej jako originální díl výrobce vozu). Jiné oleje mohou zhoršit řazení až způsobit poruchu."
+    },
+    {
+      "q": "Proč se při výměně oleje mění celá vana?",
+      "a": "Olejový filtr je u 8HP součástí plastové olejové vany. Výměna filtru proto znamená výměnu vany."
+    },
+    {
+      "q": "Jaký je rozdíl mezi 8HP45, 8HP50 a 8HP70?",
+      "a": "Číslo vyjadřuje dimenzi převodovky a souvisí s točivým momentem motoru. Typy se liší díly i softwarem, proto je pro opravu nutné znát přesné označení ze štítku."
+    },
+    {
+      "q": "Vyplatí se oprava, nebo výměna převodovky?",
+      "a": "U závad oleje, těsnění, ventilů nebo mechatroniky je oprava výrazně menší zásah než výměna celé převodovky. O rozsahu rozhoduje diagnostika."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/zf-8hp70.webp",
+      "alt": "Osmistupňová automatická převodovka ZF 8HP70",
+      "caption": "Převodovka ZF 8HP70 – první typ z rodiny 8HP.",
+      "kind": "celek",
+      "w": 1280,
+      "h": 853,
+      "author": "Stefan Krause",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZF_Stufenautomatgetriebe_8HP70.jpg",
+      "license": "Free Art License 1.3",
+      "licenseUrl": "https://artlibre.org/licence/lal/en/"
+    },
+    {
+      "src": "/img/prevodovky/schema-hydrodynamicky-automat.svg",
+      "alt": "Schéma principu klasického automatu s hydrodynamickým měničem",
+      "caption": "Zjednodušené schéma principu automatu s měničem (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "zf-lg8",
+      "title": "ZF LifeguardFluid 8 – Product Data Sheet",
+      "publisher": "ZF Friedrichshafen AG (ZF Aftermarket)",
+      "url": "https://aftermarket.zf.com/lubricants-datasheets/lifeguardfluid-8/pds_zf_lifeguardfluid_8_en_20170920.pdf",
+      "type": "oficialni",
+      "note": "Povolené oleje, doporučení výměny po 150 000 km, kratší intervaly při zatížení."
+    },
+    {
+      "id": "zf-parts-sets",
+      "title": "In brief – ZF Parts Sets for ZF Automatic Transmissions",
+      "publisher": "ZF Aftermarket",
+      "url": "https://aftermarket.zf.com/en/aftermarket-portal/knowledge-hub/zf-parts-sets-for-automatic-transmissions/",
+      "type": "oficialni",
+      "note": "Tlakové regulační ventily pro 6HP, 8HP a 8P a projevy jejich závad."
+    },
+    {
+      "id": "zf-seal-kits",
+      "title": "Quality Seal Kits for Mechatronics Exchange",
+      "publisher": "ZF Aftermarket (leták)",
+      "url": "https://aftermarket.zf.com/media/master/downloads/zfa_transmissions_seal_kits_flyer_en.pdf",
+      "type": "oficialni"
+    },
+    {
+      "id": "jalopnik-2025",
+      "title": "Do You Need To Change Transmission Fluid On A Sealed Transmission?",
+      "publisher": "Jalopnik, 8. 6. 2025",
+      "url": "https://www.jalopnik.com/1876471/sealed-transmission-change-fluid/",
+      "type": "odborny",
+      "note": "Srovnání doporučení ZF, BMW a Ram; vana s integrovaným filtrem."
+    },
+    {
+      "id": "rootes-2026",
+      "title": "Is ZF 8HP gearbox oil really lifetime fill?",
+      "publisher": "Rootes Motors (specializovaný servis, UK), 21. 10. 2026",
+      "url": "https://rootesmotors.co.uk/journal/zf-8hp-lifetime-fill",
+      "type": "odborny",
+      "note": "Použití 8HP u značek, projevy zestárlého oleje."
+    },
+    {
+      "id": "wiki-8hp",
+      "title": "ZF 8HP transmission",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/ZF_8HP_transmission",
+      "type": "souhrnny",
+      "note": "Historie, generace, rozšíření."
+    }
+  ],
+  "seo": {
+    "title": "ZF 8HP – závady, olej, příznaky a oprava | A.T. Autoservis",
+    "description": "Osmistupňový automat ZF 8HP (8HP45, 8HP50, 8HP70): výměna oleje podle ZF, tlakové ventily, těsnění mechatroniky, příznaky závad a možnosti opravy převodovky.",
+    "h1": "ZF 8HP – závady, příznaky a oprava",
+    "keywords": [
+      "ZF 8HP závady",
+      "výměna oleje ZF 8HP",
+      "ZF 8HP olej na celou životnost",
+      "oprava ZF 8HP",
+      "8HP45",
+      "8HP70",
+      "BMW automat ZF 8HP"
+    ]
+  },
+  "cta": "Potřebujete výměnu oleje nebo opravu ZF 8HP? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "zf-6hp",
+    "mercedes-7g-tronic-722-9",
+    "audi-s-tronic-dl501"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/zf/",
+      "label": "Opravy převodovek ZF"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v automatu"
+    },
+    {
+      "href": "/typy-prevodovek/hydrodynamicke/",
+      "label": "Klasické automaty s měničem"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}

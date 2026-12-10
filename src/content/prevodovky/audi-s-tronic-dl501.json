@@ -1,0 +1,286 @@
+{
+  "status": "publikovano",
+  "name": "Audi S tronic DL501",
+  "fullName": "Audi S tronic DL501 (0B5) – sedmistupňová dvouspojková převodovka pro podélně uložené motory",
+  "codes": [
+    "DL501",
+    "0B5",
+    "S tronic 7st."
+  ],
+  "manufacturer": "Audi / Volkswagen",
+  "group": "Volkswagen Group",
+  "category": "dsg",
+  "construction": "dct",
+  "gears": "7 vpřed + zpátečka",
+  "clutch": "mokrá dvojspojka (lamelové spojky v olejové lázni)",
+  "years": "od roku 2008",
+  "summary": "Sedmistupňová dvouspojková převodovka Audi pro podélně uložené motory, především ve vozech quattro. Audi u ní řešilo technickými bulletiny vadný spojovací plošný spoj v mechatronice. Shrnujeme příznaky, příčiny a možnosti opravy.",
+  "intro": "DL501 je interní označení sedmistupňové dvouspojkové převodovky **S tronic** pro **podélně uložené motory** vozů Audi; díly se označují prefixem **0B5**. Sériová výroba začala koncem roku 2008 a od roku 2009 se převodovka používala ve vybraných vozech Audi, zpočátku hlavně s pohonem quattro. Je dimenzována na točivý moment až **600 Nm**.\n\nNázev S tronic Audi používá i pro jiné dvouspojkové převodovky (například příčné DQ200, DQ250, DQ381 nebo podélnou DL382). Jde o konstrukčně odlišné převodovky, proto informace na této stránce platí jen pro DL501 (0B5).",
+  "principle": "DL501 má dvě soustředné mokré lamelové spojky – větší vnější spojka (10 lamel) pohání liché stupně, menší vnitřní spojka (12 lamel) sudé stupně a zpátečku.\n\nNa rozdíl od příčných DSG má DL501 **dva oddělené olejové okruhy**: zhruba 7,5 l speciálního ATF pro spojky a mechatroniku a zhruba 4,3 l převodového oleje pro ozubená kola a diferenciály. Oddělení má zabránit přenosu otěru mezi okruhy. Spojky a řazení ovládá mechatronika (J743).",
+  "specs": [
+    {
+      "label": "Max. točivý moment",
+      "value": "do 600 Nm",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Uložení",
+      "value": "podélné; především pohon všech kol quattro",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Spojky",
+      "value": "vnější 10 lamel (liché stupně), vnitřní 12 lamel (sudé + zpátečka)",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Náplně",
+      "value": "cca 7,5 l ATF (spojky, mechatronika) + cca 4,3 l převodového oleje (oddělené okruhy)",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Hmotnost",
+      "value": "141,5 kg včetně náplní a dvouhmotového setrvačníku",
+      "source": "wiki-dsg"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Audi",
+      "model": "S4, S5",
+      "gen": "B8",
+      "years": "modelové roky 2010–2013 (USA)",
+      "engines": "motor dané verze se 7st. S tronic",
+      "drive": "quattro",
+      "source": "audi-tsb-2030477"
+    },
+    {
+      "make": "Audi",
+      "model": "RS 5",
+      "gen": "8T",
+      "years": "modelový rok 2013 (USA)",
+      "engines": "motor dané verze se 7st. S tronic",
+      "drive": "quattro",
+      "source": "audi-tsb-2030477"
+    },
+    {
+      "make": "Audi",
+      "model": "S6, S7",
+      "gen": "C7",
+      "years": "modelový rok 2013 (USA)",
+      "engines": "motor dané verze se 7st. S tronic",
+      "drive": "quattro",
+      "source": "audi-tsb-2030477"
+    },
+    {
+      "make": "Audi",
+      "model": "A4, A5, Q5 a další",
+      "gen": "B8 a novější",
+      "years": "od 2009",
+      "engines": "vybrané motory se 7st. S tronic",
+      "drive": "především quattro",
+      "source": "wiki-dsg"
+    }
+  ],
+  "carsNote": "Řada modelů Audi (např. A4, A5, A6, Q5) se vyráběla i s jinými převodovkami – multitronic, tiptronic nebo novější S tronic DL382. Tabulka **není úplná**. Převodovku ve vašem voze spolehlivě určíme podle VIN nebo kódu 0B5.",
+  "faults": [
+    {
+      "title": "Ztráta kontaktu na plošném spoji mechatroniky",
+      "area": "mechatronika",
+      "text": "Technický bulletin Audi of America 2030477 popisuje u S4, S5, RS 5, S6 a S7 se sedmistupňovou S tronic hlášení **„Gearbox malfunction: you can continue driving“** a chyby jako P17D8 (omezení momentu kvůli teplotě spojky), P179D (elektrická chyba ventilu chladicího oleje), P174A–P174F (elektrické chyby ventilů v dílčích převodovkách) nebo P179C (ventil hlavního tlaku). Jako příčina je uveden **špatný vnitřní kontakt na plošném spoji**; přísady v oleji mohou způsobit delaminaci plastových desek a ztrátu kontaktu. Výrobní řešení: vylepšený plošný spoj; servisní oprava: jeho výměna uvnitř mechatroniky.",
+      "basis": "oficialni",
+      "sources": [
+        "audi-tsb-2030477"
+      ]
+    },
+    {
+      "title": "Chyby ventilů a snímačů v dílčích převodovkách",
+      "area": "elektronika",
+      "text": "Stejný bulletin zdůrazňuje, že postup platí jen při přesné shodě chybových kódů a doplňkových údajů v řídicí jednotce. Podobné chyby ventilů a snímačů mohou mít i jinou příčinu (kabeláž, konektor, samotný ventil), proto je nezbytná podrobná diagnostika.",
+      "basis": "oficialni",
+      "sources": [
+        "audi-tsb-2030477"
+      ]
+    },
+    {
+      "title": "Stav olejů v obou okruzích",
+      "area": "olej",
+      "text": "DL501 má dva oddělené olejové okruhy se dvěma různými oleji. Při servisu je třeba měnit správný olej ve správném okruhu podle předpisu výrobce. Nevhodné přísady do oleje uvádí Audi jako jeden z faktorů poškození plošného spoje mechatroniky.",
+      "basis": "obecne",
+      "sources": [
+        "wiki-dsg",
+        "audi-tsb-2030477"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Hlášení poruchy převodovky",
+      "text": "Na displeji se objeví hlášení o poruše převodovky, často s možností pokračovat v jízdě.",
+      "icon": "warn"
+    },
+    {
+      "title": "Omezený výkon",
+      "text": "Převodovka omezí přenášený moment, vůz zrychluje znatelně hůř.",
+      "icon": "slip"
+    },
+    {
+      "title": "Výpadek stupňů",
+      "text": "Nejdou zařadit liché nebo sudé stupně, převodovka drží jen část převodů.",
+      "icon": "gear"
+    },
+    {
+      "title": "Škubání a rány",
+      "text": "Rázy při podřazování, hlavně při zastavování, nebo prodleva při zařazení D/R.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Zhasínání motoru při zastavení",
+      "text": "Motor může zhasnout, když spojka správně nerozpojí.",
+      "icon": "delay"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika a vyhodnocení chyb",
+      "text": "Načtení chybových kódů i doplňkových údajů, živá data obou dílčích převodovek, jízdní zkouška."
+    },
+    {
+      "title": "Výměna plošného spoje mechatroniky",
+      "text": "Pokud diagnostika potvrdí závadu plošného spoje, výměna dílu uvnitř mechatroniky, výměna oleje v okruhu spojek a adaptace."
+    },
+    {
+      "title": "Oprava nebo výměna mechatroniky",
+      "text": "Při poškození hydrauliky, ventilů nebo konektorů oprava, případně výměna mechatroniky a základní nastavení."
+    },
+    {
+      "title": "Výměna olejů",
+      "text": "Výměna ATF a převodového oleje ve správných okruzích podle předpisu výrobce."
+    },
+    {
+      "title": "Oprava spojek a mechanických dílů",
+      "text": "Při prokázaném opotřebení výměna spojek nebo poškozených dílů po rozebrání převodovky."
+    }
+  ],
+  "advice": [
+    "Hlášení „můžete pokračovat v jízdě“ neznamená, že je vše v pořádku – nechte co nejdříve načíst chyby.",
+    "Nepřidávejte do převodovky žádné přísady do oleje.",
+    "Při servisu ověřte, že dílna mění oba oleje a ví, který patří do kterého okruhu.",
+    "Mějte na paměti, že S tronic je obchodní název pro více různých převodovek. Pro správný postup je nutné znát přesný typ (0B5)."
+  ],
+  "faq": [
+    {
+      "q": "Je každá S tronic převodovka DL501?",
+      "a": "Ne. Audi používá název S tronic pro více dvouspojkových převodovek. DL501 (0B5) je sedmistupňová převodovka pro podélně uložené motory. Příčně uložené motory (např. A3, TT, Q3) mají jiné typy a podélné motory novějších vozů často DL382."
+    },
+    {
+      "q": "Co znamená hlášení „Gearbox malfunction: you can continue driving“?",
+      "a": "Řídicí jednotka zaznamenala chybu a převodovka pracuje v omezeném režimu. U DL501 bývá příčinou mimo jiné závada plošného spoje mechatroniky, kterou popisuje bulletin Audi. Bez načtení chyb ale nelze příčinu určit."
+    },
+    {
+      "q": "Musí se měnit celá mechatronika?",
+      "a": "Ne vždy. Pokud diagnostika potvrdí závadu plošného spoje, Audi předepisuje výměnu tohoto dílu uvnitř mechatroniky. Celá mechatronika se mění, když je poškozena i hydraulika nebo konektory."
+    },
+    {
+      "q": "Proč má DL501 dva oleje?",
+      "a": "Jeden okruh se speciálním ATF slouží spojkám a mechatronice, druhý s převodovým olejem maže ozubená kola a diferenciály. Oddělení zabraňuje přenosu otěru mezi okruhy."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/s-tronic-dl501-prevodovka.webp",
+      "alt": "Sedmistupňová převodovka Audi S tronic DL501 (0B5)",
+      "caption": "Převodovka S tronic DL501 (0B5) pro podélně uložené motory.",
+      "kind": "celek",
+      "w": 1280,
+      "h": 960,
+      "author": "Albogex",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSG_0B5_DL501.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "src": "/img/prevodovky/s-tronic-dl501-mechatronika.webp",
+      "alt": "Mechatronika převodovky S tronic DL501",
+      "caption": "Mechatronika DL501 – řídicí elektronika s hydraulickým blokem.",
+      "kind": "detail",
+      "w": 1280,
+      "h": 960,
+      "author": "Albogex",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mechatronics_DSG_DL_501.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "src": "/img/prevodovky/schema-dvouspojkova-prevodovka.svg",
+      "alt": "Schéma principu dvouspojkové převodovky",
+      "caption": "Zjednodušené schéma principu dvouspojkové převodovky (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "audi-tsb-2030477",
+      "title": "TSB 2030477/4 – Gearbox malfunction message in cluster (S tronic 7 speed)",
+      "publisher": "Audi of America (zveřejněno NHTSA), 12. 7. 2013",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10210635-9999.pdf",
+      "type": "oficialni",
+      "note": "S4/S5 2010–2013, RS 5, S6, S7 2013; technické pozadí: kontakt na plošném spoji, delaminace vlivem přísad v oleji."
+    },
+    {
+      "id": "wiki-dsg",
+      "title": "Direct-shift gearbox – Audi longitudinal DSG",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Direct-shift_gearbox",
+      "type": "souhrnny",
+      "note": "Parametry DL501 s odkazem na DCTfacts (Lubrizol), 2009."
+    }
+  ],
+  "seo": {
+    "title": "Audi S tronic DL501 (0B5) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Sedmistupňová S tronic DL501 (0B5) pro Audi s podélným motorem: závada plošného spoje mechatroniky podle bulletinu Audi, příznaky, oleje a možnosti opravy.",
+    "h1": "Audi S tronic DL501 (0B5) – závady, příznaky a oprava",
+    "keywords": [
+      "S tronic DL501",
+      "S tronic 0B5",
+      "oprava S tronic",
+      "mechatronika 0B5",
+      "Audi S tronic závady",
+      "P17D8"
+    ]
+  },
+  "cta": "Hlásí váš Audi poruchu převodovky S tronic? Objednejte si diagnostiku a zjistěte přesnou příčinu.",
+  "related": [
+    "dsg-dq250",
+    "dsg-dq381",
+    "audi-multitronic-01j"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/oprava-mechatroniky/",
+      "label": "Oprava mechatroniky"
+    },
+    {
+      "href": "/typy-prevodovek/dsg/",
+      "label": "Oprava DSG / S tronic"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v automatu"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}

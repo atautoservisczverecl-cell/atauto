@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Figtree, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Zjednodušené schéma klasické automatické převodovky s měničem</title>
+<desc id="d">Motor je s převodovkou spojen hydrodynamickým měničem točivého momentu s přemosťovací spojkou. Za ním jsou planetová soukolí, jejichž členy spínají lamelové spojky a brzdy ovládané hydraulickým blokem nebo mechatronikou.</desc>
+<rect width="800" height="450" fill="#f4f5f6"/>
+<text x="30" y="40" font-size="22" font-weight="700" fill="#17191c">Princip klasického automatu s měničem</text>
+<text x="30" y="64" font-size="14" fill="#50565e">Zjednodušená ilustrace A.T. Autoservis – nezobrazuje konkrétní typ převodovky</text>
+<rect x="30" y="175" width="100" height="100" rx="8" fill="#272a2e"/><text x="80" y="231" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">MOTOR</text>
+<line x1="130" y1="225" x2="740" y2="225" stroke="#50565e" stroke-width="8"/>
+<ellipse cx="200" cy="225" rx="42" ry="85" fill="#d9271d"/><text x="200" y="335" font-size="14" text-anchor="middle" fill="#17191c" font-weight="700">měnič točivého</text><text x="200" y="352" font-size="14" text-anchor="middle" fill="#17191c" font-weight="700">momentu</text>
+<g fill="#fff" stroke="#272a2e" stroke-width="3">
+<circle cx="330" cy="225" r="55"/><circle cx="330" cy="225" r="22" fill="#a6acb3"/>
+<circle cx="470" cy="225" r="55"/><circle cx="470" cy="225" r="22" fill="#a6acb3"/>
+<circle cx="610" cy="225" r="55"/><circle cx="610" cy="225" r="22" fill="#a6acb3"/>
+</g>
+<text x="470" y="310" font-size="14" text-anchor="middle" fill="#17191c" font-weight="700">planetová soukolí + lamelové spojky a brzdy</text>
+<rect x="320" y="350" width="300" height="60" rx="8" fill="#131416"/>
+<text x="470" y="377" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="700">hydraulický blok / mechatronika</text>
+<text x="470" y="397" font-size="12.5" fill="#a6acb3" text-anchor="middle">tlak oleje spíná jednotlivé spojky a brzdy</text>
+<text x="30" y="110" font-size="13.5" fill="#17191c">Měnič přenáší výkon přes olej a umožňuje plynulý rozjezd, přemosťovací spojka jej při jízdě zamyká.</text>
+<text x="30" y="130" font-size="13.5" fill="#17191c">Stupně vznikají spínáním členů planetových soukolí pomocí spojek a brzd.</text>
+</svg>

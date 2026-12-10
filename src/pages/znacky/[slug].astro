@@ -2,6 +2,7 @@
 import Content from '../../layouts/Content.astro';
 import brands from '../../data/brands.json';
 import { photos } from '../../data/photos';
+import TxLinks from '../../components/prevodovky/TxLinks.astro';
 
 export function getStaticPaths() {
   return brands.map((b) => ({ params: { slug: b.slug }, props: { b } }));
@@ -10,6 +11,7 @@ const { b } = Astro.props as { b: (typeof brands)[number] };
 const ph = photos[b.photos] ?? [];
 const hero = ph.length ? { src: ph[0].src.replace('-sm', ''), alt: ph[0].alt, w: 1000, h: Math.round(1000 * ph[0].h / ph[0].w) } : undefined;
 const others = brands.filter((x) => x.slug !== b.slug).map((x) => ({ href: `/znacky/${x.slug}/`, label: x.name }));
+const txMap: Record<string, string[]> = { zf: ['zf-6hp', 'zf-8hp'], 'ford-powershift': ['ford-powershift-dps6'], 'dsg-dq381': ['dsg-dq381', 'dsg-dq250', 'dsg-dq200'], 'nissan-jatco': ['jatco-jf011e'], mitsubishi: ['jatco-jf011e'] };
 const related = [
   { href: '/diagnostika-automaticke-prevodovky/', label: 'Diagnostika převodovky' },
   { href: '/chybove-kody-prevodovek/', label: 'Chybové kódy převodovek' },
@@ -22,4 +24,6 @@ const related = [
   crumbs={[{ href: '/znacky/', label: 'Značky a výrobci' }, { href: `/znacky/${b.slug}/`, label: b.name }]}
   markdown={b.body} faq={b.faq} photos={ph} photosTitle={`Fotografie z oprav: ${b.name}`} related={related} heroImage={hero}
   service={{ name: b.h1, serviceType: 'Oprava automatické převodovky' }}
-/>
+>
+  {txMap[b.slug] && <TxLinks slugs={txMap[b.slug]} />}
+</Content>

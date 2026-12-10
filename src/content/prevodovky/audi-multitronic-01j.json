@@ -1,0 +1,291 @@
+{
+  "status": "publikovano",
+  "name": "Audi Multitronic 01J",
+  "fullName": "Audi multitronic 01J – plynulá převodovka CVT s článkovým řetězem",
+  "codes": [
+    "01J",
+    "multitronic",
+    "CVT"
+  ],
+  "manufacturer": "Audi / LuK",
+  "group": "Volkswagen Group",
+  "category": "cvt",
+  "construction": "cvt",
+  "gears": "plynulá změna převodu (CVT), volitelně pevně nastavené stupně",
+  "clutch": "olejem chlazené lamelové spojky pro jízdu vpřed a vzad (bez měniče)",
+  "years": "od roku 1999",
+  "summary": "Plynulá převodovka Audi s ocelovým článkovým řetězem a lamelovými spojkami místo hydrodynamického měniče. Používala se ve vozech Audi s pohonem předních kol a podélným motorem. Popisujeme princip, příznaky závad a možnosti opravy.",
+  "intro": "**Multitronic** je obchodní název plynulé převodovky (CVT), kterou Audi uvedlo na trh koncem roku 1999 ve voze Audi A6 a vyvinulo a vyrábělo společně s firmou **LuK**. První provedení s označením **01J** zvládalo točivý moment do **310 Nm**; pozdější převodovka **0AW** byla upravena až na 400 Nm. Jde o dva odlišné typy – tato stránka se týká starší **01J**.\n\nMultitronic se používal jen ve vozech **s pohonem předních kol a podélně uloženým motorem** (Audi A4, A6, později A5). Nebyl kompatibilní s pohonem quattro ani s příčně uloženými motory. V roce 2014 Audi oznámilo ukončení multitronicu a jeho nahrazení dvouspojkovými převodovkami S tronic.",
+  "principle": "Na rozdíl od klasického automatu nemá multitronic pevné převodové stupně. Výkon přenáší **ocelový článkový řetěz** mezi dvěma páry kuželových řemenic. Změnou průměru, na kterém řetěz obíhá, se plynule mění převodový poměr. Řetěz multitronicu přenáší síly tahem, nikoli tlakem jako běžný ocelový tlačný řemen CVT.\n\nMísto hydrodynamického měniče se rozjíždí pomocí **olejem chlazené lamelové spojky**. Elektronika podle stylu jízdy a zatížení volí vhodný převod; řidič může přepnout i do režimu s pevně nastavenými „stupni“ (šest, později sedm a osm).",
+  "specs": [
+    {
+      "label": "Max. točivý moment (01J)",
+      "value": "310 Nm",
+      "source": "wiki-multitronic"
+    },
+    {
+      "label": "Převod výkonu",
+      "value": "ocelový článkový řetěz mezi kuželovými řemenicemi",
+      "source": "wiki-multitronic"
+    },
+    {
+      "label": "Rozjezdový prvek",
+      "value": "olejem chlazená lamelová spojka (místo měniče)",
+      "source": "wiki-multitronic"
+    },
+    {
+      "label": "Uložení / pohon",
+      "value": "podélný motor, jen pohon předních kol",
+      "source": "wiki-multitronic"
+    },
+    {
+      "label": "Nástupce",
+      "value": "0AW (do 400 Nm), od 2014 nahrazen převodovkami S tronic",
+      "source": "wiki-multitronic"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Audi",
+      "model": "A6",
+      "gen": "C5",
+      "years": "od 1999",
+      "engines": "vybrané motory s multitronic (první vůz s touto převodovkou)",
+      "drive": "přední",
+      "source": "wiki-multitronic"
+    },
+    {
+      "make": "Audi",
+      "model": "A4, A6",
+      "gen": "generace před nástupem převodovky 0AW",
+      "years": "do nástupu převodovky 0AW",
+      "engines": "vybrané benzinové a naftové motory do 310 Nm",
+      "drive": "přední",
+      "source": "wiki-multitronic"
+    }
+  ],
+  "carsNote": "Audi A4 a A6 se vyráběly také s manuální převodovkou, klasickým automatem tiptronic a s pohonem quattro – ty multitronic nemají. Od roku 2007/2008 nastupovala převodovka 0AW. Tabulka **není úplná**; typ převodovky ve vašem voze určíme podle VIN nebo kódu převodovky.",
+  "faults": [
+    {
+      "title": "Hromadné reklamace v USA",
+      "area": "mechanika",
+      "text": "V USA majitelé vozů Audi v roce 2013 uspěli s hromadnou žalobou, podle které měla převodovka multitronic **výrobní a konstrukční nedostatky** vedoucí k poruchám. Narovnání se podle dobových zpráv týkalo zhruba 64 000 vozů. Žaloba se týkala multitronicu obecně a nepopisuje, která součást selhává.",
+      "basis": "servisni",
+      "sources": [
+        "wiki-multitronic"
+      ]
+    },
+    {
+      "title": "Opotřebení rozjezdové lamelové spojky",
+      "area": "spojky",
+      "text": "Rozjezd obstarává lamelová spojka v olejové lázni. Její opotřebení nebo nesprávné adaptační hodnoty se obvykle projevují cukáním nebo vibracemi při rozjezdu a pomalém popojíždění. Zda jde o spojku, zjistí diagnostika a jízdní zkouška.",
+      "basis": "obecne",
+      "sources": []
+    },
+    {
+      "title": "Opotřebení řetězu a řemenic",
+      "area": "mechanika",
+      "text": "Řetěz a kuželové řemenice přenášejí celý výkon motoru. Jejich opotřebení nebo poškození se může projevit hlukem, prokluzem nebo nouzovým režimem. Posouzení vyžaduje rozebrání převodovky.",
+      "basis": "obecne",
+      "sources": []
+    },
+    {
+      "title": "Závady elektroniky a snímačů",
+      "area": "elektronika",
+      "text": "Při chybě řízení převodovka přejde do nouzového režimu a na přístrojovém štítu bliká indikace polohy voliče (PRNDS). Příčinou může být snímač, kabeláž nebo řídicí elektronika – určení vyžaduje načtení chyb a měření.",
+      "basis": "obecne",
+      "sources": []
+    },
+    {
+      "title": "Stav oleje",
+      "area": "olej",
+      "text": "CVT vyžaduje olej se specifickými třecími vlastnostmi. Nesprávný nebo zestárlý olej může ovlivnit chování spojky i přenos síly řetězem. Používejte výhradně olej předepsaný výrobcem pro multitronic.",
+      "basis": "obecne",
+      "sources": []
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Blikající PRNDS",
+      "text": "Bliká indikace polohy voliče na přístrojovém štítu – převodovka hlásí poruchu.",
+      "icon": "warn"
+    },
+    {
+      "title": "Cukání při rozjezdu",
+      "text": "Vibrace a škubání při rozjezdu, couvání nebo popojíždění.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Vůz se rozjíždí sám nebo zdráhavě",
+      "text": "Nepřirozené „plížení“ vozu nebo zpožděný záběr po zařazení D/R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Hluk z převodovky",
+      "text": "Hučení nebo kvílení, které se mění s rychlostí.",
+      "icon": "noise"
+    },
+    {
+      "title": "Prokluz",
+      "text": "Otáčky motoru rostou, ale vůz nezrychluje odpovídajícím způsobem.",
+      "icon": "slip"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Omezená rychlost a výkon, převodovka nereaguje na volič obvyklým způsobem.",
+      "icon": "warn"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Načtení chyb, živých dat (otáčky řemenic, tlaky, teplota oleje), stav adaptací a zkušební jízda."
+    },
+    {
+      "title": "Výměna oleje a filtrů",
+      "text": "Výměna předepsaného oleje CVT podle údajů výrobce a kontrola hladiny při správné teplotě."
+    },
+    {
+      "title": "Oprava elektroniky a snímačů",
+      "text": "Podle nálezu výměna snímače, oprava kabeláže nebo řídicí elektroniky a následné adaptace."
+    },
+    {
+      "title": "Výměna spojek",
+      "text": "Při opotřebení rozjezdové spojky její výměna po demontáži převodovky a nastavení."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při poškození řetězu, řemenic nebo ložisek rozebrání, výměna dílů a kompletní kontrola."
+    }
+  ],
+  "advice": [
+    "Při blikající indikaci PRNDS nepokračujte v dlouhé jízdě. Nechte co nejdříve načíst chyby.",
+    "Do multitronicu patří jen olej předepsaný výrobcem pro tuto převodovku.",
+    "Před koupí ojetého Audi s multitronicem si nechte převodovku diagnostikovat a ověřit, zda jde o typ 01J, nebo 0AW.",
+    "Multitronic se netýká vozů quattro – ty mají jinou převodovku a jiné závady."
+  ],
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi multitronicem 01J a 0AW?",
+      "a": "01J je starší typ s kapacitou do 310 Nm, 0AW je novější typ upravený až na 400 Nm a používaný ve vozech od roku 2007/2008 (např. Audi A4 B8). Konstrukčně a dílensky jde o odlišné převodovky, proto je při opravě nutné znát přesný typ."
+    },
+    {
+      "q": "Proč bliká PRNDS na přístrojovém štítu?",
+      "a": "Převodovka zaznamenala chybu a přešla do nouzového režimu. Příčin může být více – snímač, kabeláž, elektronika, ale i mechanická závada. Přesnou příčinu zjistí diagnostika."
+    },
+    {
+      "q": "Má multitronic měnič točivého momentu?",
+      "a": "Nemá. K rozjezdu slouží olejem chlazená lamelová spojka. Proto se opotřebení spojky projevuje cukáním při rozjezdu, podobně jako u dvouspojkových převodovek."
+    },
+    {
+      "q": "Lze multitronic opravit, nebo je nutná výměna?",
+      "a": "Záleží na nálezu. Závadu elektroniky, snímače nebo spojky lze řešit opravou. Při poškození řetězu nebo řemenic je nutná repase převodovky. Rozhoduje diagnostika a případná demontáž."
+    },
+    {
+      "q": "Mají multitronic i vozy Audi quattro?",
+      "a": "Ne. Multitronic se kombinoval jen s pohonem předních kol a podélně uloženým motorem. Vozy quattro měly klasický automat tiptronic nebo později S tronic."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/audi-multitronic-rozebrana.webp",
+      "alt": "Částečně rozebraná převodovka Audi multitronic s řemenicemi a řetězem",
+      "caption": "Částečně rozebraná převodovka multitronic – kuželové řemenice s řetězem (typ převodovky není na snímku blíže určen).",
+      "kind": "celek",
+      "w": 1280,
+      "h": 1231,
+      "author": "AutoStrong-M",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_Multitronic_partially_disassembled.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "src": "/img/prevodovky/audi-multitronic-retez.webp",
+      "alt": "Článkový řetěz převodovky Audi multitronic",
+      "caption": "Ocelový článkový řetěz multitronicu, který přenáší sílu tahem.",
+      "kind": "detail",
+      "w": 1280,
+      "h": 697,
+      "author": "AutoStrong-M",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_Multitronic_chain.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "src": "/img/prevodovky/audi-multitronic-blikajici-prnds.webp",
+      "alt": "Blikající indikace PRNDS na přístrojovém štítu Audi A4 při poruše převodovky",
+      "caption": "Blikající indikace polohy voliče PRNDS – typický projev poruchy převodovky.",
+      "kind": "priznak",
+      "w": 1280,
+      "h": 865,
+      "author": "Invisigoth",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flashing_gear_selector_on_the_dashboard_of_an_Audi_A4.png",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "src": "/img/prevodovky/schema-cvt-variator.svg",
+      "alt": "Schéma principu plynulé převodovky CVT s řemenicemi",
+      "caption": "Zjednodušené schéma principu plynulé převodovky CVT (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-multitronic",
+      "title": "Multitronic",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Multitronic",
+      "type": "souhrnny",
+      "note": "Historie, princip, kapacity 01J/0AW, hromadná žaloba v USA 2013 (s odkazy na Road & Track, Autoweek, New York Times)."
+    }
+  ],
+  "seo": {
+    "title": "Audi multitronic 01J – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Plynulá převodovka Audi multitronic 01J: princip s řetězem a lamelovou spojkou, blikající PRNDS, cukání při rozjezdu, rozdíl oproti 0AW a možnosti opravy.",
+    "h1": "Audi multitronic 01J – závady, příznaky a oprava",
+    "keywords": [
+      "multitronic 01J",
+      "oprava multitronic",
+      "multitronic závady",
+      "bliká PRNDS",
+      "Audi CVT převodovka",
+      "multitronic cuká"
+    ]
+  },
+  "cta": "Bliká vám PRNDS nebo multitronic cuká při rozjezdu? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "jatco-jf011e",
+    "audi-s-tronic-dl501",
+    "zf-6hp"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/typy-prevodovek/multitronic/",
+      "label": "Oprava multitronic"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v automatu"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}

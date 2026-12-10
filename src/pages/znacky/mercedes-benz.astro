@@ -1,6 +1,7 @@
 ---
 import Content from '../../layouts/Content.astro';
 import md from '../../texts/mercedes.md?raw';
+import TxLinks from '../../components/prevodovky/TxLinks.astro';
 const faq = [
   { q: 'Opravujete převodovky 7G-Tronic?', a: 'Ano. Řešíme diagnostiku, opravu řídicí jednotky a hydraulického bloku, měniče i kompletní repase převodovek 7G-Tronic.' },
   { q: 'Jaký olej používáte u Mercedesu?', a: 'Vždy olej podle specifikace Mercedes-Benz pro konkrétní převodovku. 5G, 7G a 9G-Tronic mají odlišné specifikace.' },
@@ -13,4 +14,6 @@ const faq = [
   crumbs={[{ href: '/znacky/', label: 'Značky a výrobci' }, { href: '/znacky/mercedes-benz/', label: 'Mercedes-Benz' }]}
   markdown={md} faq={faq}
   related={[{ href: '/typy-prevodovek/hydrodynamicke/', label: 'Klasické automaty' }, { href: '/znacky/zf/', label: 'Převodovky ZF' }, { href: '/vymena-oleje-automaticka-prevodovka/', label: 'Výměna oleje a ceník' }]}
-  service={{ name: 'Oprava automatické převodovky Mercedes-Benz', serviceType: 'Oprava automatické převodovky' }} />
+  service={{ name: 'Oprava automatické převodovky Mercedes-Benz', serviceType: 'Oprava automatické převodovky' }}>
+  <TxLinks categories={['mercedes']} />
+</Content>

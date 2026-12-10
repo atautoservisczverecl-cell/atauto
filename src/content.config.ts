@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { transmissionSchema } from './data/prevodovky-schema';
 const blog = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/blog' }),
   schema: z.object({
@@ -7,4 +8,9 @@ const blog = defineCollection({
     image: z.string(), imageAlt: z.string(), excerpt: z.string(), related: z.array(z.string()).default([]),
   }),
 });
-export const collections = { blog };
+// Odborná databáze převodovek – jeden JSON soubor = jedna převodovka (název souboru = URL slug)
+const prevodovky = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/prevodovky' }),
+  schema: transmissionSchema,
+});
+export const collections = { blog, prevodovky };

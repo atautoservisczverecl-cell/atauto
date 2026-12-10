@@ -1,0 +1,326 @@
+{
+  "status": "publikovano",
+  "name": "DSG DQ250",
+  "fullName": "Volkswagen DSG DQ250 – šestistupňová dvouspojková převodovka s mokrými spojkami",
+  "codes": [
+    "DQ250",
+    "02E",
+    "0D9",
+    "DSG6"
+  ],
+  "manufacturer": "Volkswagen",
+  "group": "Volkswagen Group",
+  "category": "dsg",
+  "construction": "dct",
+  "gears": "6 vpřed + zpátečka",
+  "clutch": "mokrá dvojspojka (lamelové spojky v olejové lázni)",
+  "years": "od roku 2003",
+  "summary": "První sériová DSG koncernu Volkswagen. Šest stupňů, dvě lamelové spojky v olejové lázni a mechatronika. U některých vozů ji výrobce řešil svolávacími akcemi kvůli chybnému vyhodnocení teploty. Popisujeme příznaky, příčiny a možnosti opravy.",
+  "intro": "DQ250 je interní označení koncernu Volkswagen pro **šestistupňovou dvouspojkovou převodovku DSG s mokrými spojkami**. Díly se označují prefixy **02E** a **0D9**. Převodovka se poprvé objevila v roce 2003 ve voze Volkswagen Golf R32 a krátce poté v Audi TT 3.2 – šlo o první dvouspojkovou převodovku v sériově vyráběném osobním voze. Vyráběla se v závodě Kassel a existovala ve verzi pro pohon předních kol i pro pohon všech kol (Haldex).\n\nOd roku 2017 ji v nových vozech postupně nahradila sedmistupňová DQ381. Od DQ200 se DQ250 liší hlavně tím, že její spojky pracují **v olejové lázni** a olej slouží zároveň pro hydrauliku i mazání. Závady DQ200 proto nelze na DQ250 automaticky přenášet.",
+  "principle": "Převodovka obsahuje dvě soustředné lamelové spojky. Vnější spojka pohání liché stupně a zpátečku, vnitřní spojka sudé stupně. Zatímco jedna spojka přenáší výkon, na druhé hřídeli je předvolený další stupeň a řazení proběhne přepnutím spojek.\n\nSpojky i řazení ovládá **mechatronika** – řídicí jednotka spojená s hydraulickým blokem. Mokré spojky lépe odvádějí teplo, převodovka ale potřebuje speciální olej DSG, jehož stav má přímý vliv na funkci spojek i mechatroniky. Mokré DSG mají podle souhrnných technických přehledů celkem zhruba 7 litrů náplně, při servisní výměně se mění přibližně 5,5 litru.",
+  "specs": [
+    {
+      "label": "Max. točivý moment",
+      "value": "350 Nm (původní údaj), u pozdějších verzí až 400 Nm",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Uložení",
+      "value": "příčné; pohon předních kol (-6F) nebo všech kol (-6A)",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Hmotnost",
+      "value": "93 kg (verze s pohonem předních kol)",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Náplň",
+      "value": "společný olej DSG pro spojky, hydrauliku i převody (cca 7 l, servisní výměna cca 5,5 l)",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Nástupce",
+      "value": "DQ381 (od roku 2017)",
+      "source": "wiki-dsg"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Volkswagen",
+      "model": "Golf R32",
+      "gen": "IV",
+      "years": "od 2003",
+      "engines": "3.2 VR6 – první vůz s DSG",
+      "drive": "všech kol",
+      "source": "wiki-dsg"
+    },
+    {
+      "make": "Audi",
+      "model": "TT 3.2",
+      "gen": "8N",
+      "years": "od 2003",
+      "engines": "3.2 VR6",
+      "drive": "všech kol",
+      "source": "wiki-dsg"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf, Jetta, Eos, Passat, Caddy",
+      "gen": "vybrané generace",
+      "years": "zejména 2008–2010",
+      "engines": "vybrané motory se 6st. DSG",
+      "drive": "přední",
+      "source": "au-2009"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf GTI, Jetta / SportWagen, Eos",
+      "gen": "modelové roky 2009–2010 (USA)",
+      "years": "2008–2010",
+      "engines": "vybrané motory s DSG",
+      "drive": "přední",
+      "source": "nhtsa-09v333"
+    }
+  ],
+  "carsNote": "DQ250 se používala v mnoha modelech Volkswagen, Škoda, SEAT a Audi se silnějšími motory TSI/TFSI a TDI, často souběžně s DQ200, DQ500 nebo manuální převodovkou. Tabulka uvádí jen vozy, u kterých je použití DQ250 doloženo konkrétním zdrojem, a **není úplná**. Převodovku ve vašem voze určíme podle VIN nebo kódu na skříni.",
+  "faults": [
+    {
+      "title": "Chybné vyhodnocení teploty spojek",
+      "area": "elektronika",
+      "text": "V listopadu 2009 Volkswagen v Austrálii svolal vozy Golf, Jetta, Eos, Passat a Caddy se šestistupňovou DSG, protože převodovka mohla **nesprávně vyhodnotit teplotu spojky**. Řídicí jednotka pak aktivuje ochranný režim spojek: řidič vidí blikající ukazatel zařazeného stupně, vůz může cukat a spojka se může rozpojit, takže se přeruší přenos výkonu.",
+      "basis": "oficialni",
+      "sources": [
+        "au-2009",
+        "wiki-dsg"
+      ]
+    },
+    {
+      "title": "Vadný konektor teplotního snímače",
+      "area": "elektronika",
+      "text": "Ve stejném roce probíhala svolávací akce v USA (09V333). Podle dopisu majitelům byl u části vozů s DSG **nedostatečně zalisovaný konektor snímače teploty**. Převodovka pak mohla mylně zjistit vysokou teplotu oleje, rozpojit spojky a vůz ztratil pohon; na přístrojovém štítu blikal ukazatel voliče. Náprava spočívala v přeprogramování řídicí jednotky převodovky.",
+      "basis": "oficialni",
+      "sources": [
+        "nhtsa-09v333"
+      ]
+    },
+    {
+      "title": "Opotřebení spojek a stav oleje DSG",
+      "area": "olej",
+      "text": "Mokré spojky pracují v oleji, který se postupně znečišťuje otěrem a stárne. Technické přehledy uvádějí, že dvouspojkové převodovky s mokrými spojkami potřebují speciální olej s přísadami a jeho pravidelnou výměnu. Opotřebené spojky nebo zestárlý olej se mohou projevit cukáním při rozjezdu a nepřesným řazením – které z toho platí, ukáže až diagnostika.",
+      "basis": "obecne",
+      "sources": [
+        "wiki-dsg"
+      ]
+    },
+    {
+      "title": "Závady mechatroniky",
+      "area": "mechatronika",
+      "text": "Mechatronika řídí tlaky pro spojky i řazení. Vadný snímač, elektromagnetický ventil, netěsnost v hydraulice nebo chyba elektroniky se mohou projevit nouzovým režimem, výpadkem lichých nebo sudých stupňů či tvrdým řazením. Rozsah závady a vhodnost opravy jednotlivých dílů určí diagnostika a kontrola mechatroniky.",
+      "basis": "obecne",
+      "sources": []
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Blikající ukazatel stupně",
+      "text": "Bliká ukazatel polohy voliče nebo zařazeného stupně, převodovka hlásí poruchu.",
+      "icon": "warn"
+    },
+    {
+      "title": "Ztráta pohonu",
+      "text": "Převodovka náhle rozpojí spojky a vůz jede setrvačností jako na neutrál.",
+      "icon": "slip"
+    },
+    {
+      "title": "Cukání při rozjezdu",
+      "text": "Vibrace nebo škubání při pomalém rozjezdu a popojíždění.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Tvrdé nebo opožděné řazení",
+      "text": "Rány při řazení, prodleva při zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka drží jen některé stupně, nejdou liché nebo sudé převody.",
+      "icon": "warn"
+    },
+    {
+      "title": "Úniky oleje",
+      "text": "Olejové skvrny pod převodovkou nebo zápach přehřátého oleje.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika převodovky",
+      "text": "Načtení chybových kódů a živých dat (teploty, tlaky, prokluz spojek), kontrola adaptací a zkušební jízda."
+    },
+    {
+      "title": "Ověření svolávacích akcí",
+      "text": "Podle VIN ověříme, zda se vůz netýká svolávací akce. Tu provádí autorizovaný servis značky bez poplatku."
+    },
+    {
+      "title": "Výměna oleje DSG a filtru",
+      "text": "Výměna speciálního oleje a filtru podle předpisu výrobce, kontrola hladiny při předepsané teplotě."
+    },
+    {
+      "title": "Oprava nebo výměna mechatroniky",
+      "text": "Podle nálezu výměna snímačů a ventilů, oprava elektroniky, nebo výměna celé mechatroniky včetně základního nastavení."
+    },
+    {
+      "title": "Výměna dvojspojky",
+      "text": "Výměna opotřebeného spojkového paketu, nastavení a adaptace diagnostickým přístrojem."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při poškození ložisek, ozubení nebo dalších dílů rozebrání, měření a výměna opotřebených dílů."
+    }
+  ],
+  "advice": [
+    "Při blikajícím ukazateli stupně a ztrátě pohonu zastavte na bezpečném místě a nepokračujte v jízdě do zjištění příčiny.",
+    "Olej DSG měňte podle předpisu výrobce pro váš konkrétní vůz a jen předepsaným olejem.",
+    "Nechte si podle VIN ověřit, zda vůz neměl otevřenou svolávací akci.",
+    "Při koupi ojetého vozu s DSG si nechte převodovku diagnostikovat – zjistíte stav spojek a historii chyb.",
+    "Cukání nebo rány při řazení neodkládejte. Včas zjištěná závada bývá řešitelná menším zásahem."
+  ],
+  "faq": [
+    {
+      "q": "Jak poznám, že mám DSG DQ250?",
+      "a": "DQ250 je šestistupňová DSG s mokrými spojkami. Na skříni převodovky bývá kód začínající 02E nebo 0D9. Spolehlivé je dohledání podle VIN – stejný model vozu se vyráběl i se sedmistupňovými převodovkami DQ200 a DQ381."
+    },
+    {
+      "q": "Jaký je rozdíl mezi DQ250 a DQ200?",
+      "a": "DQ250 má šest stupňů a mokré lamelové spojky v olejové lázni, DQ200 má sedm stupňů a suché spojky. Liší se konstrukce spojek, hydrauliky i náplní, proto se liší i typické závady a postup opravy."
+    },
+    {
+      "q": "Musí se u DSG DQ250 měnit olej?",
+      "a": "Ano, výměnu oleje předepisuje výrobce v servisním plánu vozu. Interval se může lišit podle vozu a roku výroby, proto se řiďte servisní knížkou nebo údaji výrobce pro váš VIN."
+    },
+    {
+      "q": "Co znamená blikající ukazatel převodovky na displeji?",
+      "a": "Převodovka zaznamenala poruchu nebo přešla do ochranného režimu. U DQ250 byla příčinou například chybná informace o teplotě spojky, ale stejný projev mají i jiné závady. Přesnou příčinu zjistí diagnostika."
+    },
+    {
+      "q": "Vyplatí se oprava, nebo je lepší vyměnit celou převodovku?",
+      "a": "Záleží na nálezu. Pokud je vadný snímač, mechatronika nebo spojka, oprava daného dílu bývá výrazně jednodušší než výměna celé převodovky. Výměna nebo repase celku má smysl při poškození mechanických částí."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/dsg-dq250-prevodovka.webp",
+      "alt": "Šestistupňová převodovka Volkswagen DSG DQ250",
+      "caption": "Šestistupňová převodovka DSG s mokrými spojkami (DQ250).",
+      "kind": "celek",
+      "w": 1280,
+      "h": 960,
+      "author": "Hatsukari715",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkswagen_6Speed_DSG.JPG",
+      "license": "Volné dílo (public domain)"
+    },
+    {
+      "src": "/img/prevodovky/dsg-dq250-rez.webp",
+      "alt": "Řez převodovkou DSG DQ250 se spojkami a mechatronikou",
+      "caption": "Řez šestistupňovou DSG: soustředné lamelové spojky, hřídele a mechatronika.",
+      "kind": "schema",
+      "w": 1400,
+      "h": 875,
+      "author": "Matti Blume",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VW_DSG_transmission_DTMB.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "src": "/img/prevodovky/dsg-dq250-spojka.webp",
+      "alt": "Dvojspojka DSG 02E s lamelami v olejové lázni",
+      "caption": "Mokrá dvojspojka převodovky DSG 02E (DQ250).",
+      "kind": "detail",
+      "w": 1400,
+      "h": 1050,
+      "author": "Albogex",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSG6_02E_clutch.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "au-2009",
+      "title": "Volkswagen Caddy, Eos, Golf, Jetta, Passat – DSG may incorrectly read clutch temperature (REC-001378)",
+      "publisher": "Australian Government – Vehicle Recalls",
+      "url": "https://www.vehiclerecalls.gov.au/recalls/rec-001378",
+      "type": "svolavaci",
+      "note": "Svolávací akce z 3. 11. 2009, 4 729 vozů."
+    },
+    {
+      "id": "nhtsa-09v333",
+      "title": "Recall 09V333 – owner notification letter (DSG temperature sensor connector)",
+      "publisher": "NHTSA / Volkswagen of America",
+      "url": "https://static.nhtsa.gov/odi/rcl/2009/RCONL-09V333-0124.pdf",
+      "type": "svolavaci",
+      "note": "Eos 2009, Jetta, Jetta SportWagen a GTI 2009–2010 s DSG; náprava přeprogramováním řídicí jednotky."
+    },
+    {
+      "id": "vw-15let",
+      "title": "15 años de la transmisión DSG en Volkswagen (tisková zpráva, 6. 12. 2018)",
+      "publisher": "Volkswagen de México",
+      "url": "https://cdn.uc.assets.prezly.com/b67fb998-d21d-4a12-916f-d23a1433dd07/-/inline/no/Press%20Release%20VW%2015%20years%20of%20DSG.pdf",
+      "type": "oficialni",
+      "note": "Uvádí DQ250/DQ400 s kapacitou do 400 Nm."
+    },
+    {
+      "id": "wiki-dsg",
+      "title": "Direct-shift gearbox",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Direct-shift_gearbox",
+      "type": "souhrnny",
+      "note": "Přehled variant DSG s odkazy na tiskové materiály Volkswagenu."
+    }
+  ],
+  "seo": {
+    "title": "DSG DQ250 (02E) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Šestistupňová DSG DQ250 (02E, 0D9) s mokrými spojkami: svolávací akce, typické příznaky, závady mechatroniky a spojek a možnosti opravy. Ověřené zdroje.",
+    "h1": "DSG DQ250 (02E) – závady, příznaky a oprava",
+    "keywords": [
+      "DSG DQ250",
+      "DSG 02E závady",
+      "oprava DSG 02E",
+      "šestistupňová DSG",
+      "mechatronika DSG 02E",
+      "výměna oleje DSG"
+    ]
+  },
+  "cta": "Řeší vaše DSG DQ250 cukání, rány nebo nouzový režim? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "dsg-dq200",
+    "dsg-dq381",
+    "audi-s-tronic-dl501"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/oprava-mechatroniky/",
+      "label": "Oprava mechatroniky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v automatu"
+    },
+    {
+      "href": "/typy-prevodovek/dsg/",
+      "label": "Oprava DSG"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "",
+  "created": "2026-12-10",
+  "updated": "2026-12-10"
+}
