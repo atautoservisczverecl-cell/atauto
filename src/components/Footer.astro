@@ -70,6 +70,9 @@ const year = new Date().getFullYear();
       <button type="button" class="linklike" data-open-consent>Nastavení cookies</button>
     </span>
   </div>
+  <div class="wrap f-partner">
+    <a href="https://www.cistis.cz" target="_blank" rel="noopener">ČiSTiS | Renovace exteriérů nemovitostí</a>
+  </div>
 </footer>
 <style>
   .f-makers { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2.5rem; padding-bottom: 2.5rem; margin-bottom: 3rem; border-bottom: 1px solid var(--line-dark); }
@@ -86,7 +89,7 @@ const year = new Date().getFullYear();
   @media (min-width: 900px) { .footer { padding-bottom: 2rem; } }
   .footer-grid { display: grid; gap: 2.5rem; }
   @media (min-width: 760px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1.1fr; } }
-  .f-logo { display: inline-block; background: var(--red); padding: .9rem 1.1rem; border-radius: 4px; }
+  .f-logo { display: inline-block; }
   .f-logo img { width: 150px; }
   .f-brand p { color: var(--on-dark-soft); margin-top: 1rem; max-width: 40ch; }
   .f-badges { display: flex; gap: 1rem; align-items: center; margin-top: 1.25rem; }
@@ -101,5 +104,6 @@ const year = new Date().getFullYear();
   .f-social { margin-top: 1.75rem; }
   .f-bottom { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; border-top: 1px solid var(--line-dark); margin-top: 3rem; padding-top: 1.5rem; color: var(--on-dark-soft); font-size: .85rem; }
   .f-legal { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
+  .f-partner { margin-top: 1rem; font-size: .8rem; text-align: center; }
   .linklike { background: none; border: 0; padding: 0; color: var(--on-dark-soft); font: inherit; cursor: pointer; text-decoration: underline; }
 </style>
