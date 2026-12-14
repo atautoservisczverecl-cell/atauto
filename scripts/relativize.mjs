@@ -8,7 +8,7 @@ cpSync(SRC, OUT, { recursive: true });
 // Hosting náhledu nepovoluje cesty začínající podtržítkem → _astro přejmenujeme na assets
 import { renameSync, existsSync } from 'node:fs';
 if (existsSync(join(OUT, '_astro'))) renameSync(join(OUT, '_astro'), join(OUT, 'assets'));
-for (const f of ['sitemap-index.xml', 'sitemap-0.xml', '_redirects', 'robots.txt']) rmSync(join(OUT, f), { force: true });
+for (const f of ['sitemap.xml', 'sitemap-index.xml', 'sitemap-0.xml', '_redirects', 'robots.txt']) rmSync(join(OUT, f), { force: true });
 
 const walk = (d) => readdirSync(d).flatMap((n) => { const p = join(d, n); return statSync(p).isDirectory() ? walk(p) : [p]; });
 

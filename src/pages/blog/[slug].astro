@@ -14,12 +14,19 @@ const titles = Object.fromEntries(all.map((p) => [`/blog/${p.id}/`, p.data.title
 const related = [...d.related.map((h) => ({ href: h, label: titles[h] ?? pageLabels[h] ?? h })), { href: '/blog/', label: 'Všechny články' }];
 const dateCz = d.date.toLocaleDateString('cs-CZ', { day: 'numeric', month: 'long', year: 'numeric' });
 const crumbs = [{ href: '/blog/', label: 'Rady a články' }, { href: `/blog/${post.id}/`, label: d.title }];
+const pageUrl = new URL(`/blog/${post.id}/`, site.url).href;
+const published = d.date.toISOString().slice(0, 10);
+const modified = (d.updated ?? d.date).toISOString().slice(0, 10);
+const updatedCz = d.updated ? d.updated.toLocaleDateString('cs-CZ', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+const org = { '@type': 'Organization', '@id': `${site.url}/#firma`, name: site.name, url: site.url + '/', logo: { '@type': 'ImageObject', url: `${site.url}/img/ui/logo-tagline.png` } };
 const article = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
-  datePublished: d.date.toISOString().slice(0, 10), image: new URL(d.image, site.url).href,
-  author: { '@id': `${site.url}/#firma` }, publisher: { '@id': `${site.url}/#firma` },
-  mainEntityOfPage: new URL(`/blog/${post.id}/`, site.url).href, inLanguage: 'cs-CZ',
+  '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': `${pageUrl}#clanek`, headline: d.title, description: d.description,
+  datePublished: published, dateModified: modified, image: [new URL(d.image, site.url).href],
+  author: org, publisher: org,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl }, url: pageUrl, inLanguage: 'cs-CZ',
 };
 ---
 <Content title={d.seoTitle} description={d.description} h1={d.title} lead={d.excerpt} eyebrow={`Rady a články · ${dateCz}`}
-  crumbs={crumbs} markdown={post.body} related={related} schema={[article]} type="article" />
+  crumbs={crumbs} markdown={post.body} related={related} schema={[article]} type="article" published={published} modified={modified}>
+  <p slot="before" class="post-date">Publikováno <time datetime={published}>{dateCz}</time>{d.updated && <> · Aktualizováno <time datetime={modified}>{updatedCz}</time></>}</p>
+</Content>

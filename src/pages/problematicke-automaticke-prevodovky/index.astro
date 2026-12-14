@@ -34,12 +34,12 @@ const areaText: Record<string, string> = {
 const schema = [
   {
     '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${site.url}${HUB}#stranka`, url: `${site.url}${HUB}`,
-    name: 'Problematické automatické převodovky – závady, příznaky a opravy', inLanguage: 'cs', isPartOf: { '@id': `${site.url}/#firma` },
+    name: 'Problematické automatické převodovky – závady, příznaky a opravy', inLanguage: 'cs', isPartOf: { '@type': 'WebSite', '@id': `${site.url}/#web`, name: 'A.T. Autoservis', url: site.url + '/' }, publisher: { '@id': `${site.url}/#firma` },
     mainEntity: { '@type': 'ItemList', itemListElement: list.map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}${urlOf(t.slug)}`, name: t.fullName })) },
   },
 ];
 ---
-<Base title="Problematické automatické převodovky – závady, příznaky a opravy | A.T. Autoservis" description="Odborná databáze automatických převodovek: DSG, S tronic, PowerShift, Multitronic, CVT, ZF, Aisin a Mercedes-Benz. Typické závady, příznaky, vozy a možnosti opravy se zdroji." breadcrumbs={crumbs} schema={schema}>
+<Base title="Problematické automatické převodovky | A.T. Autoservis" description="Odborná databáze převodovek DSG, S tronic, PowerShift, Multitronic, CVT, ZF, Aisin a Mercedes-Benz: typické závady, příznaky a možnosti opravy." breadcrumbs={crumbs} schema={schema}>
   <PageHero eyebrow="Odborná databáze" title="Problematické automatické převodovky – závady, příznaky a opravy"
     lead="Přehled automatických převodovek z vozů běžně jezdících v Česku. U každé najdete konstrukci, vozy, ve kterých se používala, doložené typické závady, jejich příznaky a možnosti opravy. Informace odkazují na ověřitelné zdroje."
     crumbs={crumbs} cutout ctaHref="/rezervace/#diagnostika" ctaLabel="Objednat diagnostiku"

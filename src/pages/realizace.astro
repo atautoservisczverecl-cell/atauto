@@ -18,7 +18,7 @@ const known = new Set(groups.map((g) => g.key));
 for (const k of Object.keys(photos)) if (!known.has(k)) groups.push({ key: k, title: photoLabels[k] || 'Další realizace', text: 'Další ukázky práce z naší dílny.', href: '/kontakt/' });
 const shown = groups.filter((g) => photos[g.key]?.length);
 ---
-<Base title="Realizace oprav automatických převodovek | Fotografie z dílny | A.T. Autoservis" description="Skutečné fotografie z oprav a repasí automatických převodovek ZF, DSG DQ381, Jatco CVT, Toyota, Mitsubishi, Ford PowerShift a Aisin v dílně A.T. Autoservis." breadcrumbs={[{ href: '/realizace/', label: 'Realizace' }]}>
+<Base title="Realizace oprav převodovek z dílny | A.T. Autoservis" description="Skutečné fotografie z oprav a repasí automatických převodovek ZF, DSG DQ381, Jatco CVT, Toyota, Mitsubishi, Ford PowerShift a Aisin v dílně A.T. Autoservis." breadcrumbs={[{ href: '/realizace/', label: 'Realizace' }]}>
   <PageHero eyebrow="Realizace" title="Ukázky oprav z naší dílny" lead="Žádné fotobanky. Toto jsou skutečné převodovky, které jsme opravovali a repasovali." crumbs={[{ href: '/realizace/', label: 'Realizace' }]} />
   {shown.map((g, i) => (
     <section class:list={['section-tight', { light: i % 2 === 0 }]}>

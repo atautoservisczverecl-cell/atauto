@@ -95,6 +95,26 @@
       "source": "/plneni-klimatizace-2:rest*",
       "destination": "/rezervace/#klimatizace",
       "permanent": true
+    },
+    {
+      "source": "/sitemap-index.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-0.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap_index.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/(page|post|category|post_tag|author)-sitemap(\\d*)\\.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
     }
   ],
   "headers": [
@@ -133,18 +153,6 @@
     }
   ],
   "rewrites": [
-    {
-      "source": "/sitemap.xml",
-      "destination": "/sitemap-0.xml"
-    },
-    {
-      "source": "/sitemap_index.xml",
-      "destination": "/sitemap-index.xml"
-    },
-    {
-      "source": "/(page|post|category|post_tag|author)-sitemap(\\d*)\\.xml",
-      "destination": "/sitemap-0.xml"
-    },
     {
       "source": "/stav-odesilani/",
       "destination": "/api/poptavka?check=1"

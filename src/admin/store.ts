@@ -75,6 +75,8 @@ export async function list(t: Table): Promise<Row[]> {
   const { data, error } = await sb!.from(t).select('*').order(f, { ascending: asc });
   if (error) throw error;
   if (!data.length && DEFAULTS[t]?.length && t !== 'gallery_photos') return sortRows(t, DEFAULTS[t]!.map((r) => ({ ...r, _unsaved: true })));
+  // Stránky: uložené řádky doplnit o výchozí (jinak by po první úpravě zmizely ostatní stránky ze seznamu).
+  if (t === 'pages') { const saved = new Set(data.map((r: Row) => r.slug)); return sortRows(t, [...data, ...DEFAULTS.pages!.filter((r) => !saved.has(r.slug)).map((r) => ({ ...r, _unsaved: true }))]); }
   return data;
 }
 

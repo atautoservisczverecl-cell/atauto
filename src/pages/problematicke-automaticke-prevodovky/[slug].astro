@@ -43,16 +43,21 @@ const pageUrl = new URL(url, site.url).href;
 const imgAbs = hero ? new URL(hero.src, site.url).href : undefined;
 const schema = [
   {
-    '@context': 'https://schema.org', '@type': 'TechArticle', '@id': `${pageUrl}#clanek`,
-    headline: t.seo.h1, description: t.seo.description, inLanguage: 'cs', url: pageUrl, mainEntityOfPage: pageUrl,
+    // Article + TechArticle: Google i SEO nástroje hledají typ Article; TechArticle zpřesňuje (odborný text).
+    '@context': 'https://schema.org', '@type': ['Article', 'TechArticle'], '@id': `${pageUrl}#clanek`,
+    headline: t.seo.h1, description: t.seo.description, inLanguage: 'cs-CZ', url: pageUrl, mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     image: imgAbs ? [imgAbs] : undefined, datePublished: t.created, dateModified: t.updated,
     author: { '@type': 'Organization', name: t.author, url: site.url + '/' },
-    ...(t.reviewer ? { reviewedBy: { '@type': 'Person', name: t.reviewer } } : {}),
-    publisher: { '@id': `${site.url}/#firma` },
+    publisher: { '@type': 'Organization', '@id': `${site.url}/#firma`, name: site.name, url: site.url + '/', logo: { '@type': 'ImageObject', url: `${site.url}/img/ui/logo-tagline.png` } },
     about: { '@type': 'Thing', name: t.fullName, alternateName: t.codes },
     keywords: t.seo.keywords.join(', '),
-    citation: t.sources.filter((s) => s.url).map((s) => ({ '@type': 'CreativeWork', name: s.title, publisher: s.publisher, url: s.url })),
+    citation: t.sources.filter((s) => s.url).map((s) => ({ '@type': 'CreativeWork', name: s.title, publisher: { '@type': 'Organization', name: s.publisher }, url: s.url })),
   },
+  // reviewedBy patří ke stránce (WebPage), ne k článku – jinak hlásí validátor schema.org chybu.
+  ...(t.reviewer ? [{
+    '@context': 'https://schema.org', '@type': 'WebPage', '@id': pageUrl, url: pageUrl, name: t.seo.h1, inLanguage: 'cs-CZ',
+    reviewedBy: { '@type': 'Person', name: t.reviewer }, lastReviewed: t.updated, mainEntity: { '@id': `${pageUrl}#clanek` },
+  }] : []),
   {
     '@context': 'https://schema.org', '@type': 'Service', name: `Diagnostika a oprava převodovky ${t.name}`, serviceType: 'Oprava automatické převodovky',
     provider: { '@id': `${site.url}/#firma` }, areaServed: { '@type': 'Country', name: 'Česká republika' }, url: pageUrl,
@@ -64,10 +69,8 @@ const nav = [
   ...(gallery.length ? [['fotografie', 'Fotografie']] : []), ['opravy', 'Opravy'], ['zdroje', 'Zdroje'], ['faq', 'FAQ'],
 ];
 ---
-<Base title={t.seo.title} description={t.seo.description} breadcrumbs={crumbs} schema={schema} type="article" image={hero?.src}>
+<Base title={t.seo.title} description={t.seo.description} breadcrumbs={crumbs} schema={schema} type="article" image={hero?.src} published={t.created} modified={t.updated}>
   <Fragment slot="head">
-    <meta property="article:modified_time" content={t.updated} />
-    <meta name="twitter:title" content={t.seo.title} />
     <meta name="twitter:description" content={t.seo.description} />
     {imgAbs && <meta name="twitter:image" content={imgAbs} />}
     {hero && <meta property="og:image:alt" content={hero.alt} />}
@@ -155,7 +158,7 @@ const nav = [
       </ul>
       <div class="faults">
         {t.faults.map((f) => (
-          <article class="fault">
+          <div class="fault">
             <header>
               <span class="fault-area"><Icon name={areaIcon[f.area] ?? 'warn'} size={18} /> {FAULT_AREAS[f.area]}</span>
               <span class={`basis basis-${f.basis}`}>{BASIS[f.basis].label}</span>
@@ -163,7 +166,7 @@ const nav = [
             <h3>{f.title}</h3>
             <div class="fault-text" set:html={md(f.text)} />
             {refs(f.sources).length > 0 && <p class="fault-src">Zdroj: {refs(f.sources).map((r, i) => <>{i > 0 && ', '}<a href={`#zdroj-${r.id}`}>[{r.n}] {t.sources[r.n - 1].publisher}</a></>)}</p>}
-          </article>
+          </div>
         ))}
       </div>
     </div>
@@ -224,7 +227,7 @@ const nav = [
           </li>
         ))}
       </ol>
-      <p class="meta">Zpracoval: {t.author}{t.reviewer && <> · Odborná kontrola: {t.reviewer}</>} · Vytvořeno {czDate(t.created)} · Aktualizováno <time datetime={t.updated}>{czDate(t.updated)}</time></p>
+      <p class="meta">Zpracoval: {t.author}{t.reviewer && <> · Odborná kontrola: {t.reviewer}</>} · Vytvořeno <time datetime={t.created}>{czDate(t.created)}</time> · Aktualizováno <time datetime={t.updated}>{czDate(t.updated)}</time></p>
     </div>
   </section>
 
