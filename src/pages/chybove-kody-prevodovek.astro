@@ -14,7 +14,7 @@ const faq = [
   { q: 'Proč má stejný kód různé významy?', a: 'Obecné OBD kódy (P07xx) jsou standardizované, ale výrobci je vykládají pro své převodovky různě. Výrobcové kódy (VAG pětimístné, BMW šestimístné) jsou specifické. Proto je u každého kódu uvedena převodovka.' },
 ];
 ---
-<Base title="Chybové kódy automatických převodovek | P0741, P0868, P17BF a další | A.T. Autoservis" description={`Databáze ${allCodes.length} chybových kódů převodovek DSG, ZF, Aisin, CVT Jatco, Multitronic a PowerShift. Co kód znamená, typické příčiny a závady. Vyhledejte svůj kód.`} breadcrumbs={[{ href: '/chybove-kody-prevodovek/', label: 'Chybové kódy převodovek' }]}
+<Base title="Chybové kódy automatických převodovek | A.T. Autoservis" description={`Databáze ${allCodes.length} chybových kódů převodovek DSG, ZF, Aisin, CVT Jatco, Multitronic a PowerShift. Co kód znamená, typické příčiny a závady. Vyhledejte svůj kód.`} breadcrumbs={[{ href: '/chybove-kody-prevodovek/', label: 'Chybové kódy převodovek' }]}
   schema={[{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]}>
   <PageHero eyebrow="Závady a chybové kódy" title="Chybové kódy automatických převodovek" lead="Nejčastější závady a chybové kódy převodovek DSG, ZF, Aisin, CVT a PowerShift. Zadejte kód z diagnostiky a zjistěte, co obvykle znamená." crumbs={[{ href: '/chybove-kody-prevodovek/', label: 'Chybové kódy' }]} cta={false}>
     <div class="search">
@@ -46,7 +46,7 @@ const faq = [
             <a href={f.link} class="fam-link">Opravy a repase <Icon name="arrow" size={16} /></a>
           </header>
           {f.units.map((u) => (
-            <article class="unit" id={u.id} data-unit data-text={`${u.name} ${u.aka ?? ''} ${u.cars}`.toLowerCase()}>
+            <div class="unit" id={u.id} data-unit data-text={`${u.name} ${u.aka ?? ''} ${u.cars}`.toLowerCase()}>
               <div class="unit-h">
                 <h3>{u.name}{u.aka && <span class="aka"> {u.aka}</span>}</h3>
                 <p class="spec">{u.spec}. {u.cars}.</p>
@@ -68,7 +68,7 @@ const faq = [
                   </dl>
                 </div>
               </div>
-            </article>
+            </div>
           ))}
         </section>
       ))}

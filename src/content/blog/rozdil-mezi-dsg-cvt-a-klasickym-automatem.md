@@ -1,6 +1,6 @@
 ---
 title: "Jaký je rozdíl mezi DSG, CVT a klasickým automatem?"
-seoTitle: "Rozdíl mezi DSG, CVT a klasickým automatem | Srovnání převodovek"
+seoTitle: "Rozdíl mezi DSG, CVT a klasickým automatem: srovnání"
 description: "Jak fungují a čím se liší klasický automat s měničem, dvouspojková DSG a bezstupňová CVT. Výhody, slabiny a na co si dát pozor při koupi auta."
 date: 2026-10-30
 image: /img/realizace/mitsubishi-04-sm.webp

@@ -1,6 +1,6 @@
 ---
 title: "Jak poznat vadnou automatickou převodovku?"
-seoTitle: "Jak poznat vadnou automatickou převodovku | 8 varovných příznaků"
+seoTitle: "Vadná automatická převodovka: 8 varovných příznaků"
 description: "Cukání, prokluz, zpožděný záběr, hučení nebo kontrolka. Osm příznaků vadné automatické převodovky, co znamenají a kdy jet do servisu."
 date: 2026-11-20
 image: /img/realizace/zf-01-sm.webp

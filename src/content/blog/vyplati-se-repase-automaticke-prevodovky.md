@@ -1,6 +1,6 @@
 ---
 title: "Vyplatí se repase automatické převodovky?"
-seoTitle: "Vyplatí se repase automatické převodovky? Repase vs. použitá vs. nová"
+seoTitle: "Vyplatí se repase automatické převodovky, nebo použitá?"
 description: "Repase, použitá převodovka z vrakoviště, nebo nová od výrobce? Srovnání výhod, rizik a nákladů a kdy repase dává smysl."
 date: 2026-11-08
 image: /img/realizace/jatco-05-sm.webp

@@ -1,6 +1,6 @@
 ---
 title: "Jak prodloužit životnost automatické převodovky?"
-seoTitle: "Jak prodloužit životnost automatické převodovky | 9 rad od specialistů"
+seoTitle: "Jak prodloužit životnost automatické převodovky: 9 rad"
 description: "Devět praktických rad, jak prodloužit životnost automatické převodovky, DSG i CVT. Olej, zahřátí, styl jízdy, tažení přívěsu a včasná diagnostika."
 date: 2026-11-04
 image: /img/realizace/toyota-03-sm.webp

@@ -2,7 +2,7 @@
  {
   "slug": "",
   "title": "Oprava a repase automatických převodovek",
-  "seo_title": "Oprava a repase automatických převodovek | A.T. Autoservis Praha-západ",
+  "seo_title": "Oprava a repase automatických převodovek | A.T. Autoservis",
   "seo_description": "Specialisté na automatické převodovky od roku 1991. Diagnostika, opravy a repase DSG, ZF, Aisin, CVT i PowerShift. Hostivice u Prahy, záruka až 24 měsíců.",
   "noindex": false,
   "custom": false
@@ -18,7 +18,7 @@
  {
   "slug": "blog/jak-poznat-problemy-s-dsg",
   "title": "Jak poznat problémy s DSG?",
-  "seo_title": "Jak poznat problémy s DSG | Příznaky závad DQ200, DQ250, DQ381",
+  "seo_title": "Jak poznat problémy s DSG: příznaky DQ200, DQ250, DQ381",
   "seo_description": "Typické příznaky závad převodovek DSG: cukání při rozjezdu, jízda jen na liché stupně, blikající kontrolka. Rozdíly mezi DQ200, DQ250 a DQ381.",
   "noindex": false,
   "custom": false
@@ -26,7 +26,7 @@
  {
   "slug": "blog/jak-poznat-vadnou-automatickou-prevodovku",
   "title": "Jak poznat vadnou automatickou převodovku?",
-  "seo_title": "Jak poznat vadnou automatickou převodovku | 8 varovných příznaků",
+  "seo_title": "Vadná automatická převodovka: 8 varovných příznaků",
   "seo_description": "Cukání, prokluz, zpožděný záběr, hučení nebo kontrolka. Osm příznaků vadné automatické převodovky, co znamenají a kdy jet do servisu.",
   "noindex": false,
   "custom": false
@@ -34,7 +34,7 @@
  {
   "slug": "blog/jak-prodlouzit-zivotnost-automaticke-prevodovky",
   "title": "Jak prodloužit životnost automatické převodovky?",
-  "seo_title": "Jak prodloužit životnost automatické převodovky | 9 rad od specialistů",
+  "seo_title": "Jak prodloužit životnost automatické převodovky: 9 rad",
   "seo_description": "Devět praktických rad, jak prodloužit životnost automatické převodovky, DSG i CVT. Olej, zahřátí, styl jízdy, tažení přívěsu a včasná diagnostika.",
   "noindex": false,
   "custom": false
@@ -42,7 +42,7 @@
  {
   "slug": "blog/kdy-vymenit-olej-v-automaticke-prevodovce",
   "title": "Kdy je potřeba vyměnit olej v automatu?",
-  "seo_title": "Kdy vyměnit olej v automatické převodovce | Intervaly podle typu",
+  "seo_title": "Kdy vyměnit olej v automatické převodovce: intervaly",
   "seo_description": "Jak často měnit olej v automatické převodovce, DSG a CVT. Doporučené intervaly, příznaky starého oleje a proč „doživotní náplň“ neexistuje.",
   "noindex": false,
   "custom": false
@@ -50,7 +50,7 @@
  {
   "slug": "blog/proc-automaticka-prevodovka-cuka",
   "title": "Proč automatická převodovka cuká?",
-  "seo_title": "Proč automatická převodovka cuká | Příčiny podle typu převodovky",
+  "seo_title": "Proč automatická převodovka cuká: nejčastější příčiny",
   "seo_description": "Cukání při rozjezdu, při řazení nebo za tepla. Nejčastější příčiny cukání automatické převodovky, DSG a CVT a co s tím dělat.",
   "noindex": false,
   "custom": false
@@ -58,7 +58,7 @@
  {
   "slug": "blog/rozdil-mezi-dsg-cvt-a-klasickym-automatem",
   "title": "Jaký je rozdíl mezi DSG, CVT a klasickým automatem?",
-  "seo_title": "Rozdíl mezi DSG, CVT a klasickým automatem | Srovnání převodovek",
+  "seo_title": "Rozdíl mezi DSG, CVT a klasickým automatem: srovnání",
   "seo_description": "Jak fungují a čím se liší klasický automat s měničem, dvouspojková DSG a bezstupňová CVT. Výhody, slabiny a na co si dát pozor při koupi auta.",
   "noindex": false,
   "custom": false
@@ -66,7 +66,7 @@
  {
   "slug": "blog/vyplati-se-repase-automaticke-prevodovky",
   "title": "Vyplatí se repase automatické převodovky?",
-  "seo_title": "Vyplatí se repase automatické převodovky? Repase vs. použitá vs. nová",
+  "seo_title": "Vyplatí se repase automatické převodovky, nebo použitá?",
   "seo_description": "Repase, použitá převodovka z vrakoviště, nebo nová od výrobce? Srovnání výhod, rizik a nákladů a kdy repase dává smysl.",
   "noindex": false,
   "custom": false
@@ -74,7 +74,7 @@
  {
   "slug": "chybove-kody-prevodovek",
   "title": "Chybové kódy automatických převodovek",
-  "seo_title": "Chybové kódy automatických převodovek | P0741, P0868, P17BF a další | A.T. Autoservis",
+  "seo_title": "Chybové kódy automatických převodovek | A.T. Autoservis",
   "seo_description": "Databáze 102 chybových kódů převodovek DSG, ZF, Aisin, CVT Jatco, Multitronic a PowerShift. Co kód znamená, typické příčiny a závady. Vyhledejte svůj kód.",
   "noindex": false,
   "custom": false
@@ -83,39 +83,39 @@
   "slug": "cookies",
   "title": "Zásady používání cookies",
   "seo_title": "Zásady cookies | A.T. Autoservis",
-  "seo_description": "Jaké cookies používá web A.T. Autoservis, k čemu slouží a jak můžete svůj souhlas změnit.",
+  "seo_description": "Jaké cookies používá web A.T. Autoservis, k čemu slouží jednotlivé kategorie cookies a jak můžete svůj souhlas kdykoli změnit nebo odvolat.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "diagnostika-automaticke-prevodovky",
   "title": "Diagnostika automatické převodovky",
-  "seo_title": "Diagnostika automatické převodovky | Chybové kódy a příčiny závad | A.T. Autoservis",
-  "seo_description": "Profesionální diagnostika automatických převodovek: chybové kódy, živá data, tlaky oleje, zkušební jízda. Cukání, prokluzování, vibrace, nouzový režim. Hostivice u Prahy.",
+  "seo_title": "Diagnostika automatické převodovky | A.T. Autoservis",
+  "seo_description": "Diagnostika automatických převodovek: chybové kódy, živá data, tlaky oleje a zkušební jízda. Cukání, prokluzování, vibrace, nouzový režim. Hostivice.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "kontakt",
   "title": "Kontakt a objednání",
-  "seo_title": "Kontakt | A.T. Autoservis Hostivice u Prahy | Oprava automatických převodovek",
-  "seo_description": "Kontakt na A.T. Autoservis: +420 721 004 440, info@atautoservis.cz, Nádražní 272, Hostivice (Praha-západ). Otevřeno Po–Pá 8:30–17:30. Pošlete nezávaznou poptávku opravy převodovky.",
+  "seo_title": "Kontakt | A.T. Autoservis Hostivice u Prahy",
+  "seo_description": "Kontakt na A.T. Autoservis: +420 721 004 440, info@atautoservis.cz, Nádražní 272, Hostivice u Prahy. Otevřeno Po–Pá 8:30–17:30. Pošlete nezávaznou poptávku.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "o-nas",
   "title": "Automatickým převodovkám se věnujeme od roku 1991",
-  "seo_title": "O nás | Specialisté na automatické převodovky od roku 1991 | A.T. Autoservis",
-  "seo_description": "A.T. Auto Service s.r.o. opravuje automatické převodovky od roku 1991. Začínali jsme u amerických vozů, dnes opravujeme převodovky všech značek. Hostivice u Prahy.",
+  "seo_title": "O nás | Převodovky od roku 1991 | A.T. Autoservis",
+  "seo_description": "A.T. Auto Service s.r.o. opravuje automatické převodovky od roku 1991. Začínali jsme u amerických vozů, dnes opravujeme všechny značky. Hostivice u Prahy.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "obchodni-podminky",
   "title": "Obchodní podmínky a reklamační řád",
-  "seo_title": "Obchodní podmínky a reklamační řád | A.T. Auto Service s.r.o.",
-  "seo_description": "Obchodní podmínky, reklamační řád, záruční podmínky a hodinové sazby společnosti A.T. Auto Service s.r.o.",
+  "seo_title": "Obchodní podmínky a reklamační řád | A.T. Autoservis",
+  "seo_description": "Obchodní podmínky, reklamační řád, záruční podmínky a hodinové sazby autoservisu A.T. Auto Service s.r.o. v Hostivicích u Prahy.",
   "noindex": false,
   "custom": false
  },
@@ -130,16 +130,32 @@
  {
   "slug": "oprava-automaticke-prevodovky",
   "title": "Oprava automatické převodovky",
-  "seo_title": "Oprava automatické převodovky | Specializovaný servis u Prahy | A.T. Autoservis",
-  "seo_description": "Oprava automatických převodovek všech značek: DSG, ZF, Aisin, CVT, PowerShift. Diagnostika, oprava mechatroniky, hydrauliky a měniče. Hostivice u Prahy, od roku 1991.",
+  "seo_title": "Oprava automatické převodovky u Prahy | A.T. Autoservis",
+  "seo_description": "Oprava automatických převodovek všech značek: DSG, ZF, Aisin, CVT, PowerShift. Diagnostika, mechatronika, hydraulika a měnič. Hostivice u Prahy, od roku 1991.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "oprava-mechatroniky",
   "title": "Oprava mechatroniky převodovky",
-  "seo_title": "Oprava mechatroniky převodovky | DSG, ZF, PowerShift | A.T. Autoservis",
-  "seo_description": "Diagnostika, oprava a repas mechatroniky automatických převodovek DSG, ZF 6HP/8HP, Ford PowerShift, Aisin a Multitronic. Solenoidy, snímače, TCM, hydraulický blok.",
+  "seo_title": "Oprava mechatroniky převodovky | A.T. Autoservis",
+  "seo_description": "Diagnostika, oprava a repase mechatroniky převodovek DSG, ZF 6HP/8HP, Ford PowerShift, Aisin a Multitronic. Solenoidy, snímače, TCM, hydraulický blok.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "plneni-klimatizace",
+  "title": "Plnění klimatizace",
+  "seo_title": "Plnění klimatizace R134a i R1234yf | A.T. Autoservis",
+  "seo_description": "Plnění klimatizace auta chladivem R134a i R1234yf na zařízení Ecotechnics ECK3900 PREMIUM-H. Hostivice u Prahy, rezervace online.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "pneuservis",
+  "title": "Pneuservis",
+  "seo_title": "Pneuservis: přezutí a vyvážení kol | A.T. Autoservis",
+  "seo_description": "Přezutí, vyvážení a přehození kol osobních, SUV a užitkových vozů s průměrem 13″ až 21″. Hostivice u Prahy, rezervace termínu online.",
   "noindex": false,
   "custom": false
  },
@@ -147,14 +163,102 @@
   "slug": "poptavka",
   "title": "Poptejte opravu převodovky",
   "seo_title": "Poptávka opravy automatické převodovky | A.T. Autoservis",
-  "seo_description": "Nezávazná poptávka opravy, repase nebo diagnostiky automatické převodovky. Vyplnění zabere dvě minuty, odpovíme obvykle týž pracovní den. Můžete přiložit fotky i protokol.",
+  "seo_description": "Nezávazná poptávka opravy, repase nebo diagnostiky automatické převodovky. Vyplnění zabere dvě minuty, odpovíme obvykle týž pracovní den.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky",
+  "title": "Problematické automatické převodovky – závady, příznaky a opravy",
+  "seo_title": "Problematické automatické převodovky | A.T. Autoservis",
+  "seo_description": "Odborná databáze převodovek DSG, S tronic, PowerShift, Multitronic, CVT, ZF, Aisin a Mercedes-Benz: typické závady, příznaky a možnosti opravy.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/audi-multitronic-01j",
+  "title": "Audi multitronic 01J – závady, příznaky a oprava",
+  "seo_title": "Audi multitronic 01J – závady, příznaky a oprava",
+  "seo_description": "Plynulá převodovka Audi multitronic 01J: princip s řetězem a lamelovou spojkou, blikající PRNDS, cukání při rozjezdu, rozdíl oproti 0AW a možnosti opravy.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/audi-s-tronic-dl501",
+  "title": "Audi S tronic DL501 (0B5) – závady, příznaky a oprava",
+  "seo_title": "Audi S tronic DL501 (0B5) – závady, příznaky a oprava",
+  "seo_description": "Sedmistupňová S tronic DL501 (0B5) pro Audi s podélným motorem: závada plošného spoje mechatroniky podle bulletinu Audi, příznaky, oleje a možnosti opravy.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/dsg-dq200",
+  "title": "DSG DQ200 – závady, příznaky a oprava",
+  "seo_title": "DSG DQ200 (0AM, 0CW) – závady, příznaky a oprava",
+  "seo_description": "Závady DSG DQ200 se suchou spojkou: mechatronika, tlakový zásobník, opotřebení spojek. Příznaky, vozy VW, Škoda, SEAT a Audi, možnosti opravy a ověřené zdroje.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/dsg-dq250",
+  "title": "DSG DQ250 (02E) – závady, příznaky a oprava",
+  "seo_title": "DSG DQ250 (02E) – závady, příznaky a oprava",
+  "seo_description": "Šestistupňová DSG DQ250 (02E, 0D9) s mokrými spojkami: svolávací akce, typické příznaky, závady mechatroniky a spojek a možnosti opravy. Ověřené zdroje.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/dsg-dq381",
+  "title": "DSG DQ381 (0GC) – závady, příznaky a oprava",
+  "seo_title": "DSG DQ381 (0GC) – závady, příznaky a oprava",
+  "seo_description": "Sedmistupňová DSG DQ381 (0GC) s mokrými spojkami: únik oleje a porucha čerpadla, mechatronika, spojky. Příznaky, diagnostika a oprava v dílně u Prahy.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/ford-powershift-dps6",
+  "title": "Ford PowerShift DPS6 – závady, příznaky a oprava",
+  "seo_title": "Ford PowerShift DPS6 – závady, příznaky a oprava",
+  "seo_description": "Dvouspojková převodovka Ford PowerShift DPS6 (Getrag 6DCT250) se suchými spojkami: drnčení spojky, závady TCM, úniky oleje. Příznaky, ověřené zdroje a oprava.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/jatco-jf011e",
+  "title": "Jatco JF011E (CVT) – závady, příznaky a oprava",
+  "seo_title": "Jatco JF011E (CVT) – závady, příznaky a oprava",
+  "seo_description": "CVT převodovka Jatco JF011E v Nissan Qashqai, X-Trail, Mitsubishi Outlander a dalších: servisní akce kvůli prokluzu řemene, příznaky, ověřené zdroje a oprava.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/mercedes-7g-tronic-722-9",
+  "title": "Mercedes-Benz 7G-Tronic (722.9) – závady, příznaky a oprava",
+  "seo_title": "7G-Tronic 722.9 – závady, nouzový režim a oprava",
+  "seo_description": "Mercedes-Benz 7G-Tronic (722.9): nouzový režim, snímače otáček a deska s vodiči podle servisních pokynů Mercedes, příznaky závad a možnosti opravy převodovky.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/zf-6hp",
+  "title": "ZF 6HP – závady, příznaky a oprava",
+  "seo_title": "ZF 6HP (6HP19, 6HP26) – závady, příznaky a oprava",
+  "seo_description": "Šestistupňové automaty ZF 6HP19, 6HP21, 6HP26, 6HP28: závady mechatroniky, tlakových ventilů a těsnění podle ZF, příznaky, olej a možnosti opravy převodovky.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "problematicke-automaticke-prevodovky/zf-8hp",
+  "title": "ZF 8HP – závady, příznaky a oprava",
+  "seo_title": "ZF 8HP – závady, olej, příznaky a oprava | A.T. Autoservis",
+  "seo_description": "Osmistupňový automat ZF 8HP (8HP45, 8HP50, 8HP70): výměna oleje podle ZF, tlakové ventily, těsnění mechatroniky, příznaky závad a možnosti opravy převodovky.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "realizace",
   "title": "Ukázky oprav z naší dílny",
-  "seo_title": "Realizace oprav automatických převodovek | Fotografie z dílny | A.T. Autoservis",
+  "seo_title": "Realizace oprav převodovek z dílny | A.T. Autoservis",
   "seo_description": "Skutečné fotografie z oprav a repasí automatických převodovek ZF, DSG DQ381, Jatco CVT, Toyota, Mitsubishi, Ford PowerShift a Aisin v dílně A.T. Autoservis.",
   "noindex": false,
   "custom": false
@@ -162,31 +266,31 @@
  {
   "slug": "repase-automaticke-prevodovky",
   "title": "Repase automatické převodovky",
-  "seo_title": "Repase automatické převodovky | Kompletní repase všech značek | A.T. Autoservis",
-  "seo_description": "Kompletní repase automatických převodovek: rozebrání, kontrola, výměna opotřebených dílů, měnič, mechatronika, adaptace. ZF, Aisin, Jatco, DSG, PowerShift. Záruka až 24 měsíců.",
+  "seo_title": "Repase automatické převodovky všech značek | A.T. Autoservis",
+  "seo_description": "Kompletní repase automatických převodovek: rozebrání, kontrola, výměna opotřebených dílů, měnič i mechatronika. ZF, Aisin, Jatco, DSG. Záruka až 24 měsíců.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "rezervace",
   "title": "Rezervujte si termín",
-  "seo_title": "Rezervace termínu: výměna oleje a diagnostika převodovky | A.T. Autoservis",
-  "seo_description": "Online rezervace termínu na výměnu oleje v automatické převodovce, výměnu oleje v motoru nebo diagnostiku převodovky. Nádražní 272, Hostivice. Termín potvrdíme obvykle týž pracovní den.",
+  "seo_title": "Rezervace termínu online | A.T. Autoservis Hostivice",
+  "seo_description": "Online rezervace: výměna oleje v převodovce i motoru, diagnostika, pneuservis a plnění klimatizace. Nádražní 272, Hostivice. Potvrzení obvykle týž den.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "typy-prevodovek",
   "title": "Typy automatických převodovek",
-  "seo_title": "Typy automatických převodovek | DSG, CVT, klasický automat | A.T. Autoservis",
-  "seo_description": "Přehled typů automatických převodovek a jejich typických závad: klasické hydrodynamické automaty, DSG/DCT, CVT, PowerShift, Multitronic a robotizované převodovky.",
+  "seo_title": "Typy automatických převodovek | A.T. Autoservis",
+  "seo_description": "Přehled typů automatických převodovek a jejich typických závad: klasické automaty s měničem, DSG/DCT, CVT, PowerShift, Multitronic a robotizované.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "typy-prevodovek/automatizovane-manualni",
   "title": "Oprava robotizované (automatizované manuální) převodovky",
-  "seo_title": "Oprava robotizované převodovky | Dualogic, ASG, Sensodrive | A.T. Autoservis",
+  "seo_title": "Oprava robotizované převodovky | A.T. Autoservis",
   "seo_description": "Servis a opravy automatizovaných manuálních převodovek: Dualogic, Selespeed, Sensodrive, ASG. Aktuátory, hydraulická jednotka, spojka a adaptace.",
   "noindex": false,
   "custom": false
@@ -194,7 +298,7 @@
  {
   "slug": "typy-prevodovek/cvt",
   "title": "Oprava CVT převodovky",
-  "seo_title": "Oprava CVT převodovky | Jatco, Toyota, Subaru | A.T. Autoservis",
+  "seo_title": "Oprava CVT převodovky Jatco, Toyota | A.T. Autoservis",
   "seo_description": "Opravy a repase bezstupňových převodovek CVT: Jatco JF011E, JF016E, JF017E, Toyota K310/K311, Subaru Lineartronic, Audi Multitronic. Pás, řemenice, čerpadlo.",
   "noindex": false,
   "custom": false
@@ -202,7 +306,7 @@
  {
   "slug": "typy-prevodovek/dsg",
   "title": "Oprava DSG převodovky",
-  "seo_title": "Oprava DSG převodovky | DQ200, DQ250, DQ381 | Repase DSG | A.T. Autoservis",
+  "seo_title": "Oprava a repase DSG převodovky | A.T. Autoservis",
   "seo_description": "Oprava a repase převodovek DSG: DQ200 (0AM), DQ250 (02E/0D9), DQ381 (0GC). Mechatronika, spojky, chybové kódy P17BF, P1735. VW, Škoda, Audi, Seat.",
   "noindex": false,
   "custom": false
@@ -210,7 +314,7 @@
  {
   "slug": "typy-prevodovek/hydrodynamicke",
   "title": "Oprava klasických automatických převodovek",
-  "seo_title": "Oprava klasické automatické převodovky s měničem | ZF, Aisin, Mercedes | A.T. Autoservis",
+  "seo_title": "Oprava klasického automatu s měničem | A.T. Autoservis",
   "seo_description": "Opravy a repase klasických hydrodynamických automatických převodovek ZF, Aisin, Mercedes-Benz, Jatco, GM a Toyota. Měnič, mechatronika, spojky, výměna oleje.",
   "noindex": false,
   "custom": false
@@ -226,7 +330,7 @@
  {
   "slug": "typy-prevodovek/powershift",
   "title": "Oprava převodovky PowerShift",
-  "seo_title": "Oprava převodovky PowerShift | 6DCT250, 6DCT450 | A.T. Autoservis",
+  "seo_title": "Oprava převodovky PowerShift | A.T. Autoservis",
   "seo_description": "Dvouspojkové převodovky Getrag PowerShift 6DCT250 (DPS6), 6DCT450 (MPS6) a 6DCT470 ve vozech Ford, Volvo a Mitsubishi. TCM, spojky, mechatronika.",
   "noindex": false,
   "custom": false
@@ -234,23 +338,31 @@
  {
   "slug": "vymena-oleje-automaticka-prevodovka",
   "title": "Výměna oleje v automatické převodovce",
-  "seo_title": "Výměna oleje v automatické převodovce | Dynamická výměna a ceník | A.T. Autoservis",
-  "seo_description": "Dynamická výměna oleje v automatické převodovce s proplachem: až 95–100 % oleje, oleje podle specifikace výrobce. DSG, ZF, Aisin, CVT. Orientační ceník podle značky vozu.",
+  "seo_title": "Výměna oleje v automatické převodovce | A.T. Autoservis",
+  "seo_description": "Dynamická výměna oleje v automatické převodovce s proplachem: až 95–100 % oleje podle specifikace výrobce. DSG, ZF, Aisin, CVT. Orientační ceník podle značky.",
+  "noindex": false,
+  "custom": false
+ },
+ {
+  "slug": "vymena-oleje-v-motoru",
+  "title": "Výměna oleje v motoru",
+  "seo_title": "Výměna oleje v motoru | Hostivice u Prahy | A.T. Autoservis",
+  "seo_description": "Výměna motorového oleje a olejového filtru podle předpisu výrobce v Hostivicích u Prahy. Rezervace termínu online, cenu víte předem.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "znacky",
   "title": "Opravy převodovek podle výrobce",
-  "seo_title": "Opravy převodovek podle značky a výrobce | ZF, Aisin, Jatco, DSG | A.T. Autoservis",
-  "seo_description": "Opravy a repase automatických převodovek ZF, Aisin Warner, Jatco, Mercedes-Benz, GM, DSG, Ford PowerShift, Toyota a Audi Multitronic. Vyberte výrobce převodovky.",
+  "seo_title": "Opravy převodovek podle značky | A.T. Autoservis",
+  "seo_description": "Opravy a repase automatických převodovek ZF, Aisin Warner, Jatco, Mercedes-Benz, GM, DSG, Ford PowerShift, Toyota a Audi Multitronic. Vyberte výrobce.",
   "noindex": false,
   "custom": false
  },
  {
   "slug": "znacky/aisin",
   "title": "Oprava a repase převodovek Aisin Warner",
-  "seo_title": "Oprava převodovek Aisin Warner | Repase Aisin | A.T. Autoservis",
+  "seo_title": "Oprava a repase převodovek Aisin | A.T. Autoservis",
   "seo_description": "Opravy a repase automatických převodovek Aisin Warner: TF-80SC, TF-60SN (09G), AWF8F35, AW55-50SN. Hydraulika, solenoidy, měniče. A.T. Autoservis u Prahy.",
   "noindex": false,
   "custom": false
@@ -274,7 +386,7 @@
  {
   "slug": "znacky/mercedes-benz",
   "title": "Oprava automatické převodovky Mercedes-Benz",
-  "seo_title": "Oprava automatické převodovky Mercedes-Benz | 7G-Tronic, 9G-Tronic | A.T. Autoservis",
+  "seo_title": "Oprava převodovky Mercedes-Benz | A.T. Autoservis",
   "seo_description": "Oprava a repase automatických převodovek Mercedes-Benz 5G-Tronic, 7G-Tronic a 9G-Tronic. Diagnostika, řídicí jednotka, měnič, výměna oleje. Hostivice u Prahy.",
   "noindex": false,
   "custom": false
@@ -282,7 +394,7 @@
  {
   "slug": "znacky/mitsubishi",
   "title": "Oprava a repase převodovek Mitsubishi",
-  "seo_title": "Oprava převodovek Mitsubishi | CVT Jatco, INVECS | A.T. Autoservis",
+  "seo_title": "Oprava převodovek Mitsubishi | A.T. Autoservis",
   "seo_description": "Repase a opravy automatických převodovek Mitsubishi: CVT Jatco JF011E, CVT-8, INVECS, hydraulika a mechatronika. Diagnostika u specialisty.",
   "noindex": false,
   "custom": false
@@ -290,7 +402,7 @@
  {
   "slug": "znacky/nissan-jatco",
   "title": "Oprava a repase převodovek Nissan Jatco",
-  "seo_title": "Oprava převodovek Nissan Jatco CVT | JF011E, JF016E | A.T. Autoservis",
+  "seo_title": "Oprava převodovek Nissan Jatco CVT | A.T. Autoservis",
   "seo_description": "Repase a opravy převodovek Nissan Jatco: CVT JF011E, JF015E, JF016E, JF017E a automaty RE5R05A, RE7R01A. Diagnostika, hydraulika, mechatronika a měniče.",
   "noindex": false,
   "custom": false
@@ -298,7 +410,7 @@
  {
   "slug": "znacky/toyota",
   "title": "Oprava a repase převodovek Toyota",
-  "seo_title": "Oprava převodovek Toyota | Aisin, CVT K310, e-CVT | A.T. Autoservis",
+  "seo_title": "Oprava převodovek Toyota | A.T. Autoservis",
   "seo_description": "Repase a opravy automatických převodovek Toyota: U340, U660, U760, A750, AB60, CVT K110, K310, K311 a diagnostika hybridních e-CVT.",
   "noindex": false,
   "custom": false

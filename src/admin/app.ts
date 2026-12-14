@@ -324,7 +324,7 @@ let pgQuery = '';
 async function pages() {
   const rows = await list('pages');
   const shown = rows.filter((p) => !pgQuery || (p.title + p.slug + p.seo_title).toLowerCase().includes(pgQuery.toLowerCase()));
-  const warn = (p: Row) => { const t = (p.seo_title || '').length, d = (p.seo_description || '').length; return t > 65 || t < 25 || d > 165 || d < 70; };
+  const warn = (p: Row) => { const t = (p.seo_title || '').length, d = (p.seo_description || '').length; return t > 60 || t < 25 || d > 160 || d < 110; };
   view().innerHTML = `
     <div class="vh"><div><h1>Stránky a SEO</h1><p>Titulky a popisy pro Google. Vlastní stránky můžete přidat a pak je dát do menu.</p></div><button class="b b-red" id="addpage">Nová stránka</button></div>
     <input type="search" id="pgq" placeholder="Hledat stránku…" value="${esc(pgQuery)}" style="margin-bottom:1rem;max-width:360px">
@@ -355,7 +355,7 @@ function pageEdit(p: Row, isNew: boolean) {
       if (isNew || p.custom) Object.assign(row, { title: fd.get('title'), slug: fd.get('slug'), lead: fd.get('lead'), body_md: fd.get('body_md'), custom: true });
       await save('pages', row); toast('Uloženo. Na web se dostane po publikování.'); pages();
     }, true);
-  const lim: Record<string, [number, number]> = { seo_title: [25, 65], seo_description: [70, 165] };
+  const lim: Record<string, [number, number]> = { seo_title: [25, 60], seo_description: [110, 160] };
   const upd = () => {
     for (const k of Object.keys(lim)) {
       const v = (form.elements.namedItem(k) as HTMLInputElement).value; const [lo, hi] = lim[k];

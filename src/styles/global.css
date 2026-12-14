@@ -112,3 +112,4 @@ p { margin: 0; }
 @media (max-width: 480px) { .btn-row .btn { white-space: normal; text-align: center; } }
 .wrap > *, .wrap-narrow > * { min-width: 0; }
 .wrap > div > *, .grid > * { min-width: 0; }
+.prose .post-date { font-size: .9rem; color: var(--text-soft); margin-bottom: 1.25rem; }
