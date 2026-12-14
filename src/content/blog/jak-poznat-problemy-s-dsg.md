@@ -1,6 +1,6 @@
 ---
 title: "Jak poznat problémy s DSG?"
-seoTitle: "Jak poznat problémy s DSG | Příznaky závad DQ200, DQ250, DQ381"
+seoTitle: "Jak poznat problémy s DSG: příznaky DQ200, DQ250, DQ381"
 description: "Typické příznaky závad převodovek DSG: cukání při rozjezdu, jízda jen na liché stupně, blikající kontrolka. Rozdíly mezi DQ200, DQ250 a DQ381."
 date: 2026-11-12
 image: /img/realizace/vw-dq381-01-sm.webp

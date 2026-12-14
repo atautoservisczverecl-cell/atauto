@@ -1,6 +1,6 @@
 ---
 title: "Kdy je potřeba vyměnit olej v automatu?"
-seoTitle: "Kdy vyměnit olej v automatické převodovce | Intervaly podle typu"
+seoTitle: "Kdy vyměnit olej v automatické převodovce: intervaly"
 description: "Jak často měnit olej v automatické převodovce, DSG a CVT. Doporučené intervaly, příznaky starého oleje a proč „doživotní náplň“ neexistuje."
 date: 2026-11-18
 image: /img/ui/olej.webp

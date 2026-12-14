@@ -1,6 +1,6 @@
 ---
 title: "Proč automatická převodovka cuká?"
-seoTitle: "Proč automatická převodovka cuká | Příčiny podle typu převodovky"
+seoTitle: "Proč automatická převodovka cuká: nejčastější příčiny"
 description: "Cukání při rozjezdu, při řazení nebo za tepla. Nejčastější příčiny cukání automatické převodovky, DSG a CVT a co s tím dělat."
 date: 2026-11-15
 image: /img/realizace/zf-03-sm.webp

@@ -19,10 +19,16 @@ interface Props {
   type?: 'website' | 'article';
   /** Hero fotka stránky (LCP prvek) – přednačte se hned v <head>. */
   heroImage?: string;
+  /** Článek: datum vydání a poslední úpravy (YYYY-MM-DD) → article:published_time / modified_time. */
+  published?: string;
+  modified?: string;
 }
 const props = Astro.props;
 const seo = cmsSeo.get(Astro.url.pathname.replace(/^\/|\/$/g, ''));
-const title = seo?.seo_title || props.title;
+// Titulek nad 60 znaků Google zkracuje / přepisuje → u dlouhých vynecháme koncovku se jménem firmy.
+const BRAND_SUFFIX = ' | A.T. Autoservis';
+const rawTitle = (seo?.seo_title || props.title).trim();
+const title = rawTitle.length > 60 && rawTitle.endsWith(BRAND_SUFFIX) ? rawTitle.slice(0, -BRAND_SUFFIX.length) : rawTitle;
 const description = seo?.seo_description || props.description;
 const noindex = seo?.noindex ?? props.noindex ?? false;
 const { schema = [], breadcrumbs, image = '/og-image.jpg', type = 'website' } = props;
@@ -37,10 +43,13 @@ const business = {
   name: site.name,
   legalName: site.legalName,
   url: site.url + '/',
-  logo: `${site.url}/img/ui/logo-white.png`,
+  description: `Specializovaný servis automatických převodovek v Hostivicích u Prahy od roku ${site.since}: diagnostika, opravy a repase DSG, ZF, Aisin, CVT a PowerShift.`,
+  logo: { '@type': 'ImageObject', url: `${site.url}/img/ui/logo-tagline.png`, width: 300, height: 65 },
   image: `${site.url}/og-image.jpg`,
   telephone: site.phone.replace(/\s/g, ''),
   email: site.email,
+  contactPoint: [{ '@type': 'ContactPoint', contactType: 'customer service', telephone: site.phone.replace(/\s/g, ''), email: site.email, areaServed: 'CZ', availableLanguage: ['cs'] }],
+  identifier: { '@type': 'PropertyValue', propertyID: 'IČO', value: site.ico },
   taxID: site.dic,
   vatID: site.dic,
   foundingDate: String(site.since),
@@ -59,7 +68,12 @@ const crumbSchema = breadcrumbs && breadcrumbs.length ? [{
   name: breadcrumbs[breadcrumbs.length - 1].label,
   itemListElement: [{ href: '/', label: 'Úvod' }, ...breadcrumbs].map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.label, item: new URL(b.href, site.url).href })),
 }] : [];
-const allSchema = [business, ...crumbSchema, ...schema];
+const isHome = Astro.url.pathname === '/';
+const websiteSchema = isHome ? [{
+  '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site.url}/#web`, name: 'A.T. Autoservis', url: site.url + '/',
+  inLanguage: 'cs-CZ', publisher: { '@id': `${site.url}/#firma` },
+}] : [];
+const allSchema = [business, ...websiteSchema, ...crumbSchema, ...schema];
 ---
 <!doctype html>
 <html lang="cs">
@@ -81,6 +95,8 @@ const allSchema = [business, ...crumbSchema, ...schema];
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogImage} />
   <meta name="twitter:card" content="summary_large_image" />
+  {type === 'article' && props.published && <meta property="article:published_time" content={props.published} />}
+  {type === 'article' && (props.modified || props.published) && <meta property="article:modified_time" content={props.modified || props.published} />}
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   {hero && hero.mobile && <link rel="preload" as="image" href={hero.mobile} media={hero.mobileMedia} fetchpriority="high" />}
