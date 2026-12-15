@@ -1,0 +1,46 @@
+# Udržuje bezplatný projekt Supabase (ehakqkhmoacbziwgjniz) aktivní.
+# Supabase Free pozastaví projekt po 7 dnech bez provozu, proto jednou denně
+# přečteme jeden řádek z veřejné tabulky (anon klíč je veřejný, data chrání RLS).
+name: Supabase keep-alive
+
+on:
+  schedule:
+    - cron: '17 4 * * *'   # denně 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  actions: write   # aby GitHub naplánovaný workflow po 60 dnech bez commitů nevypnul
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SUPABASE_URL: https://ehakqkhmoacbziwgjniz.supabase.co
+      SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVoYWtxa2htb2FjYnppd2dqbml6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU3OTA3NzUsImV4cCI6MjExMTM2Njc3NX0.MQ07p0H3Kso3aYPH5GK_9dg7X3mJ8pu-JOfmYcXUAaY
+    steps:
+      - name: Dotaz do databáze
+        run: |
+          for table in menu_items prevodovky pages; do
+            for attempt in 1 2 3; do
+              code=$(curl -sS -o body.json -w '%{http_code}' --max-time 30 \
+                "$SUPABASE_URL/rest/v1/$table?select=*&limit=1" \
+                -H "apikey: $SUPABASE_ANON_KEY" \
+                -H "Authorization: Bearer $SUPABASE_ANON_KEY") || code=000
+              echo "$table pokus $attempt: HTTP $code"
+              if [ "$code" = "200" ]; then
+                echo "OK, odpověď: $(head -c 200 body.json)"
+                exit 0
+              fi
+              sleep 20
+            done
+          done
+          echo "::error::Supabase neodpovídá – projekt může být pozastavený. Obnovit: https://supabase.com/dashboard/project/ehakqkhmoacbziwgjniz"
+          exit 1
+
+      - name: Ponechat workflow zapnutý
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/supabase-keepalive.yml/enable" || true
