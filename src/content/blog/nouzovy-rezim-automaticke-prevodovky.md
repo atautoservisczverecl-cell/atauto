@@ -36,7 +36,7 @@ Stejný projev tedy může mít úplně odlišnou příčinu, od konektoru za p�
 2. **Zkontrolujte varování na displeji.** Pokud výrobce doporučuje nepokračovat v jízdě, nejezděte dál.
 3. **Vypněte motor, chvíli počkejte a nastartujte znovu.** Pokud nouzový režim zmizí, závada nezmizela. Řídicí jednotka si ji pamatuje.
 4. **Dojeďte jen nejkratší cestou do servisu.** Dlouhá jízda v nouzovém režimu může převodovku poškodit víc.
-5. **Pod autem hledejte skvrny oleje.** Při úniku oleje nejezděte vůbec a zavolejte odtah.
+5. **Pod autem hledejte skvrny oleje.** Při úniku oleje nejezděte vůbec. Odtah k nám vám zajistíme.
 
 ## Co nedělat
 
@@ -48,4 +48,4 @@ Stejný projev tedy může mít úplně odlišnou příčinu, od konektoru za p�
 
 Přečteme chybové kódy z řídicí jednotky převodovky i motoru, prohlédneme živá data, zkontrolujeme napětí, konektory, stav a hladinu oleje a podle potřeby uděláme zkušební jízdu. Teprve pak navrhneme opravu. Postup popisujeme na stránce [diagnostika automatické převodovky](/diagnostika-automaticke-prevodovky/). Co znamená konkrétní kód, si můžete předem vyhledat v [databázi chybových kódů](/chybove-kody-prevodovek/).
 
-Pokud auto nejede, může ho k nám přivézt odtahová služba, například z asistence vašeho pojištění. Zavolejte nám předem a domluvíme převzetí. Víc o opravách najdete na stránce [oprava automatické převodovky](/oprava-automaticke-prevodovky/).
+Pokud auto nejede, zavolejte nám. Zajistíme odtah do naší dílny a po domluvě vám půjčíme náhradní vůz, abyste během opravy nezůstali bez auta. Víc o opravách najdete na stránce [oprava automatické převodovky](/oprava-automaticke-prevodovky/).

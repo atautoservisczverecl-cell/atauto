@@ -96,7 +96,7 @@ Cenu opravy nelze férově říct bez diagnostiky. Stejný příznak může znam
 
 Cenu a termín vám vždy řekneme po diagnostice a odsouhlasíme je předem. Ceny diagnostiky najdete na stránce [diagnostika automatické převodovky](/diagnostika-automaticke-prevodovky/), orientační ceny výměny oleje v [ceníku výměny oleje](/vymena-oleje-automaticka-prevodovka/#cenik).
 
-## Když auto nejede
+## Odtah a náhradní vůz
 
 Pokud převodovka nezařadí, auto se nerozjede nebo svítí varování převodovky a výrobce doporučuje nepokračovat v jízdě, nejezděte dál. Auto k nám může přivézt odtahová služba, například z asistence vašeho pojištění. Předem nám zavolejte, domluvíme převzetí a zjistíme podrobnosti o závadě. Co dělat v nouzovém režimu, popisujeme v článku [nouzový režim automatické převodovky](/blog/nouzovy-rezim-automaticke-prevodovky/).
 
@@ -112,4 +112,5 @@ Každou opravu zakončujeme kontrolou. Naplníme olej podle specifikace výrobce
 - **Diagnostika před opravou.** Neměníme díly „pro jistotu“. Jeden chybový kód automaticky neznamená výměnu dílu.
 - **Zkušenosti od roku 1991.** Opravujeme převodovky od nejstarších po nejmodernější.
 - **Správné oleje a postupy.** Každá převodovka má vlastní postup plnění a kontroly hladiny.
+- **Odtah a náhradní vůz.** Nepojízdné auto k nám odtáhneme a po domluvě vám na dobu opravy půjčíme náhradní vůz.
 - **Záruka.** Na nové díly poskytujeme záruku 24 měsíců, na repasované 6 měsíců. Záruční prohlídku po 1 000 km děláme zdarma.
