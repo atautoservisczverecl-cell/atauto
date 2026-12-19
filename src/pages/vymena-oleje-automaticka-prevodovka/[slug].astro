@@ -16,7 +16,22 @@ const hasWetDsg = names.some((n) => /DQ250|DQ381|DQ500|DL501|MPS6|6DCT450/.test(
 const hasDryDct = names.some((n) => /DQ200|DPS6|TCT|DDCT/.test(n));
 const hasCvt = names.some((n) => /CVT|Multitronic|IVT|Multidrive|722\.8/.test(n));
 
-const gbList = b.gearboxes.map((g) => `- **${g.href ? `[${g.name}](${g.href})` : g.name}**: ${g.note}`).join('\n');
+// Převodovka bez vlastní stránky v databázi závad odkáže na nejbližší stránku podle typu.
+const fallbackHref = (g: { name: string; note: string }) => {
+  const t = `${g.name} ${g.note}`;
+  if (/ZF/.test(t)) return '/znacky/zf/';
+  if (/Aisin/.test(t)) return '/znacky/aisin/';
+  if (/DSG|S tronic/.test(t)) return '/vymena-oleje-automaticka-prevodovka/dsg/';
+  if (/PowerShift|6DCT/.test(t)) return '/znacky/ford-powershift/';
+  if (/CVT|IVT|Multidrive|Multitronic|bezstupňov/.test(t)) return '/vymena-oleje-automaticka-prevodovka/cvt/';
+  if (/robotizovan/.test(t)) return '/typy-prevodovek/automatizovane-manualni/';
+  if (b.slug === 'mercedes-benz' && !/CVT|722\.8/.test(t)) return '/znacky/mercedes-benz/';
+  if (/dvouspojk/.test(t)) return '/typy-prevodovek/';
+  if (/Mercedes|Tronic|722\./.test(t) && b.slug === 'mercedes-benz') return '/znacky/mercedes-benz/';
+  if (/Toyota|e-CVT/.test(t) && b.slug === 'toyota') return '/znacky/toyota/';
+  return '/typy-prevodovek/hydrodynamicke/';
+};
+const gbList = b.gearboxes.map((g) => `- **[${g.name}](${g.href ?? fallbackHref(g)})**: ${g.note}`).join('\n');
 const intervalNotes = [
   hasZf && '- **ZF (6HP, 8HP, 9HP):** ZF převodovky plní olejem „na celou životnost“, přesto doporučuje výměnu po 150 000 km a při velké zátěži nebo neznámé historii vozu dřív. Z praxe doporučujeme 60 000–80 000 km.',
   hasWetDsg && '- **Dvouspojky s mokrými spojkami:** olej se zanáší otěrem ze spojek. Volkswagen například u DSG DQ250 předepisuje výměnu oleje a filtru po 60 000 km. Z praxe doporučujeme 40 000–60 000 km.',

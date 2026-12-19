@@ -3,13 +3,14 @@ import Content from '../layouts/Content.astro';
 import md from '../texts/olej.md?raw';
 import Icon from '../components/Icon.astro';
 import { oilBrands, oilBrandHref } from '../data/olej-znacky';
+import OilIntervalCalc from '../components/OilIntervalCalc.astro';
 // Orientační ceník dynamické výměny oleje podle značky (ceny vč. DPH) – jediný zdroj je src/data/olej-znacky.ts.
 const prices: [string, string, string][] = oilBrands.map((x) => [x.name, x.price, oilBrandHref(x.slug)]);
 const gearboxes = [
   { t: 'Klasické hydrodynamické', items: ['ZF 5HP, 6HP, 8HP, 9HP48', 'Mercedes 5G, 7G, 9G-Tronic', 'Aisin / AW (6–8 st.)', 'Ultradrive', 'Ford 6R80, 8F35'] },
-  { t: 'Dvouspojkové', items: ['DSG 6 (mokrá)', 'DSG 7 (mokrá i suchá)', 'DDCT (Fiat)', 'PowerShift'] },
+  { t: 'Dvouspojkové', href: '/vymena-oleje-automaticka-prevodovka/dsg/', items: ['DSG 6 (mokrá)', 'DSG 7 (mokrá i suchá)', 'DDCT (Fiat)', 'PowerShift'] },
   { t: 'Robotizované', items: ['Dualogic', 'Selespeed', 'Sensodrive', 'Citigo, Ford, Honda a další'] },
-  { t: 'CVT a další', items: ['CVT Honda, Audi, Nissan, Subaru, Toyota', 'Multitronic', 'AL4', 'Skyactiv-Drive'] },
+  { t: 'CVT a další', href: '/vymena-oleje-automaticka-prevodovka/cvt/', items: ['CVT Honda, Audi, Nissan, Subaru, Toyota', 'Multitronic', 'AL4', 'Skyactiv-Drive'] },
 ];
 const faq = [
   { q: 'Je výměna oleje v automatu opravdu nutná?', a: 'Ano. I když někteří výrobci aut uvádějí „doživotní náplň“, olej v převodovce stárne, ztrácí vlastnosti a zanáší vnitřní části. Například výrobce převodovek ZF doporučuje výměnu oleje po 150 000 km a při velké zátěži dřív. Pravidelná výměna výrazně prodlužuje životnost převodovky.' },
@@ -41,6 +42,7 @@ const offers = { '@type': 'AggregateOffer', priceCurrency: 'CZK', lowPrice: Math
   booking="olej-prevodovka"
   service={{ name: 'Dynamická výměna oleje v automatické převodovce', serviceType: 'Výměna převodového oleje', offers }}
 >
+  <OilIntervalCalc />
   <Fragment slot="after">
     <section class="section light" id="cenik">
       <div class="wrap">
@@ -57,7 +59,7 @@ const offers = { '@type': 'AggregateOffer', priceCurrency: 'CZK', lowPrice: Math
         </div>
         <h3 class="gb-h">Převodovky, se kterými pracujeme</h3>
         <div class="grid grid-4 gb">
-          {gearboxes.map((g) => <div class="card"><h4>{g.t}</h4><ul>{g.items.map((i) => <li>{i}</li>)}</ul></div>)}
+          {gearboxes.map((g) => <div class="card"><h4>{g.href ? <a href={g.href}>{g.t}</a> : g.t}</h4><ul>{g.items.map((i) => <li>{i}</li>)}</ul></div>)}
         </div>
         <figure class="machine">
           <img src="/img/ui/launch-cat.webp" width="344" height="528" alt="Zařízení pro dynamickou výměnu převodového oleje" loading="lazy" />

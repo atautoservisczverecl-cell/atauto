@@ -36,7 +36,7 @@ Hydrodynamické automaty (ZF, Aisin, Mercedes 7G a 9G-Tronic, Jatco, GM, Ford) m
 
 ### DSG s mokrými spojkami (DQ250, DQ381, DQ500)
 
-Spojky pracují v olejové lázni a stejný olej ovládá i mechatroniku. Olej se proto zanáší otěrem ze spojek rychleji. Koncern Volkswagen u těchto převodovek výměnu oleje předepisuje: u DQ250 (02E) olej a filtr po 60 000 km, u DQ381 (0GC) a DQ500 podle tabulky intervalů v servisní dokumentaci. Měníme olej i filtr a po výměně provedeme základní nastavení převodovky diagnostikou.
+Spojky pracují v olejové lázni a stejný olej ovládá i mechatroniku. Olej se proto zanáší otěrem ze spojek rychleji. Koncern Volkswagen u těchto převodovek výměnu oleje předepisuje: u DQ250 (02E) olej a filtr po 60 000 km, u DQ381 (0GC) a DQ500 podle tabulky intervalů v servisní dokumentaci. Měníme olej i filtr a po výměně provedeme základní nastavení převodovky diagnostikou. Podrobnosti a intervaly pro jednotlivé typy najdete na stránce [výměna oleje v DSG](/vymena-oleje-automaticka-prevodovka/dsg/).
 
 ### DSG se suchými spojkami (DQ200)
 
@@ -44,7 +44,7 @@ Sedmistupňová DSG DQ200 má dva oddělené okruhy: převodový olej pro ozuben
 
 ### CVT a Multitronic
 
-Bezstupňové převodovky (Jatco, Toyota, Honda, Subaru, Audi Multitronic) potřebují speciální kapalinu CVT. Běžný olej ATF do nich nepatří. Nesprávná kapalina mění tření mezi řemenem nebo řetězem a kužely a může převodovku poškodit. Víc na stránce [oprava CVT převodovky](/typy-prevodovek/cvt/).
+Bezstupňové převodovky (Jatco, Toyota, Honda, Subaru, Audi Multitronic) potřebují speciální kapalinu CVT. Běžný olej ATF do nich nepatří. Nesprávná kapalina mění tření mezi řemenem nebo řetězem a kužely a může převodovku poškodit. Víc na stránkách [výměna oleje v CVT](/vymena-oleje-automaticka-prevodovka/cvt/) a [oprava CVT převodovky](/typy-prevodovek/cvt/).
 
 ## Servisní intervaly
 
