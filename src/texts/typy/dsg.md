@@ -43,4 +43,4 @@ Cukání při rozjezdu, chvění při pomalé jízdě, blikající kontrolka př
 - výměnu oleje u mokrých DSG (DQ250, DQ381) s filtrem,
 - kompletní repase.
 
-U mokrých DSG doporučujeme výměnu oleje každých 40 000–60 000 km. Zanedbaný olej je nejčastější příčinou poruch mechatroniky.
+U mokrých DSG doporučujeme výměnu oleje každých 40 000–60 000 km. Zanedbaný olej je nejčastější příčinou poruch mechatroniky. Postup a orientační ceny najdete na stránce [výměna oleje v automatické převodovce](/vymena-oleje-automaticka-prevodovka/), konkrétně pro [Škoda](/vymena-oleje-automaticka-prevodovka/skoda/), [Volkswagen](/vymena-oleje-automaticka-prevodovka/volkswagen/) a [Audi](/vymena-oleje-automaticka-prevodovka/audi/).

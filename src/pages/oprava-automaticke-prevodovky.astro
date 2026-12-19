@@ -7,6 +7,10 @@ const faq = [
   { q: 'Kolik stojí oprava automatické převodovky?', a: 'Záleží na typu převodovky a rozsahu závady. Oprava úniku oleje stojí řádově jinak než oprava mechatroniky nebo kompletní repase. Přesnou cenu stanovíme po diagnostice a odsouhlasíme ji s vámi před zahájením práce.' },
   { q: 'Jak dlouho oprava trvá?', a: 'Výměna oleje trvá obvykle 2 až 4 hodiny. Oprava mechatroniky nebo kompletní repase zabere více času podle dostupnosti dílů. Termín vám sdělíme po diagnostice.' },
   { q: 'Můžu s vadnou převodovkou dál jezdit?', a: 'Nedoporučujeme to. Prokluzující nebo přehřátá převodovka se poškozuje dál a z levnější opravy se může stát kompletní repase. V nouzovém režimu dojeďte jen do servisu.' },
+  { q: 'Opravujete všechny typy automatických převodovek?', a: 'Ano. Opravujeme klasické automaty s měničem (ZF, Aisin, Mercedes, Jatco, GM, Ford), dvouspojkové převodovky DSG, S tronic a PowerShift, bezstupňové CVT a Multitronic i robotizované převodovky. Převodovkám se věnujeme od roku 1991.' },
+  { q: 'Je nutné převodovku vždy vyndat z auta?', a: 'Ne. Únik oleje, výměnu snímačů, opravu nebo výměnu mechatroniky a servis oleje často zvládneme na voze. Demontáž je nutná u opotřebených spojek, měniče nebo mechanických dílů uvnitř převodovky.' },
+  { q: 'Co když auto nejede?', a: 'Nejezděte dál. Auto k nám může přivézt odtahová služba, například z asistence vašeho pojištění. Zavolejte nám předem a domluvíme převzetí.' },
+  { q: 'Vyplatí se oprava, nebo je lepší jiná převodovka?', a: 'Rozhodne diagnostika. Když je vadný jeden díl, je oprava obvykle nejvýhodnější. Když je převodovka opotřebovaná celkově, doporučíme kompletní repasi. Použitá převodovka z vrakoviště má neznámou historii a stejné slabé místo jako ta vaše.' },
   { q: 'Dostanu na opravu záruku?', a: site.warrantyDetail },
 ];
 ---
@@ -19,6 +23,6 @@ const faq = [
   markdown={md} faq={faq}
   heroImage={{ src: '/img/realizace/zf-04.webp', alt: 'Oprava automatické převodovky ZF v dílně A.T. Autoservis', w: 1000, h: 1331 }}
   photos={[photos['zf'][4], photos['aisin'][0], photos['toyota'][3], photos['ford'][2]]}
-  related={[{ href: '/diagnostika-automaticke-prevodovky/', label: 'Diagnostika převodovky' }, { href: '/repase-automaticke-prevodovky/', label: 'Kompletní repase' }, { href: '/oprava-mechatroniky/', label: 'Oprava mechatroniky' }, { href: '/chybove-kody-prevodovek/', label: 'Chybové kódy' }, { href: '/typy-prevodovek/', label: 'Typy převodovek' }]}
+  related={[{ href: '/diagnostika-automaticke-prevodovky/', label: 'Diagnostika převodovky' }, { href: '/repase-automaticke-prevodovky/', label: 'Kompletní repase' }, { href: '/oprava-mechatroniky/', label: 'Oprava mechatroniky' }, { href: '/chybove-kody-prevodovek/', label: 'Chybové kódy' }, { href: '/problematicke-automaticke-prevodovky/', label: 'Problematické převodovky' }, { href: '/vymena-oleje-automaticka-prevodovka/', label: 'Výměna oleje' }, { href: '/blog/nouzovy-rezim-automaticke-prevodovky/', label: 'Nouzový režim převodovky' }, { href: '/typy-prevodovek/', label: 'Typy převodovek' }]}
   service={{ name: 'Oprava automatické převodovky', serviceType: 'Oprava automatické převodovky' }}
 />

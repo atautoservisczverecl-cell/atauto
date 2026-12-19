@@ -2,15 +2,9 @@
 import Content from '../layouts/Content.astro';
 import md from '../texts/olej.md?raw';
 import Icon from '../components/Icon.astro';
-// Orientační ceník dynamické výměny oleje převzatý ze stávajícího webu (ceny vč. DPH).
-const prices: [string, string][] = [
-  ['Alfa Romeo', '8 695–15 695'], ['Audi', '7 390–19 990'], ['BMW', '8 490–19 800'], ['Cadillac', '8 780–14 290'],
-  ['Citroën', '7 695–12 195'], ['Fiat', '6 695–12 240'], ['Ford', '9 495–12 995'], ['Honda', '12 000'],
-  ['Hyundai', '8 200–12 400'], ['Chevrolet', '8 200–14 550'], ['Chrysler', '12 000'], ['Jaguar', '7 590–21 990'],
-  ['Jeep', '9 490–12 190'], ['Kia', '8 195–13 500'], ['Land Rover', '11 130–18 240'], ['Mazda', '9 490–12 190'],
-  ['Mercedes-Benz', '7 390–16 490'], ['Suzuki', '8 690–11 030'], ['Škoda', '6 800–9 670'], ['Toyota', '7 695–14 500'],
-  ['Volkswagen', '4 090–13 390'], ['Volvo', '10 600–12 160'],
-];
+import { oilBrands, oilBrandHref } from '../data/olej-znacky';
+// Orientační ceník dynamické výměny oleje podle značky (ceny vč. DPH) – jediný zdroj je src/data/olej-znacky.ts.
+const prices: [string, string, string][] = oilBrands.map((x) => [x.name, x.price, oilBrandHref(x.slug)]);
 const gearboxes = [
   { t: 'Klasické hydrodynamické', items: ['ZF 5HP, 6HP, 8HP, 9HP48', 'Mercedes 5G, 7G, 9G-Tronic', 'Aisin / AW (6–8 st.)', 'Ultradrive', 'Ford 6R80, 8F35'] },
   { t: 'Dvouspojkové', items: ['DSG 6 (mokrá)', 'DSG 7 (mokrá i suchá)', 'DDCT (Fiat)', 'PowerShift'] },
@@ -18,13 +12,22 @@ const gearboxes = [
   { t: 'CVT a další', items: ['CVT Honda, Audi, Nissan, Subaru, Toyota', 'Multitronic', 'AL4', 'Skyactiv-Drive'] },
 ];
 const faq = [
-  { q: 'Je výměna oleje v automatu opravdu nutná?', a: 'Ano. I když někteří výrobci uvádějí „doživotní náplň“, olej v převodovce stárne, ztrácí vlastnosti a zanáší vnitřní části. Pravidelná výměna výrazně prodlužuje životnost převodovky.' },
+  { q: 'Je výměna oleje v automatu opravdu nutná?', a: 'Ano. I když někteří výrobci aut uvádějí „doživotní náplň“, olej v převodovce stárne, ztrácí vlastnosti a zanáší vnitřní části. Například výrobce převodovek ZF doporučuje výměnu oleje po 150 000 km a při velké zátěži dřív. Pravidelná výměna výrazně prodlužuje životnost převodovky.' },
+  { q: 'Jak často měnit olej v automatické převodovce?', a: 'Podle typu převodovky a provozu. U DSG DQ250 předepisuje Volkswagen výměnu oleje a filtru po 60 000 km, ZF u svých automatů doporučuje 150 000 km. Z praxe naší dílny doporučujeme u většiny automatů 50 000 až 80 000 km a u CVT a mokrých DSG 40 000 až 60 000 km. Konkrétní interval upřesníme podle vašeho vozu.' },
+  { q: 'Jaký je rozdíl mezi statickou a dynamickou výměnou?', a: 'Při statické výměně se vypustí jen olej z vany a část náplně zůstane v měniči, chladiči a hydraulice. Dynamická výměna napojí převodovku na přístroj, který starý olej odsává a nový doplňuje, a vymění až 95–100 % oleje včetně proplachu.' },
+  { q: 'Je dynamická výměna bezpečná i pro převodovku s vysokým nájezdem?', a: 'Většinou ano, ale ne automaticky. U převodovky s vysokým nájezdem, neznámou historií nebo už projevující se závadou nejdřív posoudíme stav oleje a podle toho zvolíme postup. Pokud olej obsahuje hodně kovových částic nebo spáleného obložení, doporučíme nejdřív diagnostiku.' },
+  { q: 'Vyřeší výměna oleje cukání převodovky?', a: 'Jen pokud je příčinou starý nebo nesprávný olej. Cukání, prokluz nebo rázy mohou mít také mechanickou, hydraulickou nebo elektronickou příčinu. Když převodovka už zlobí, doporučujeme před výměnou diagnostiku.' },
+  { q: 'Mění se při výměně oleje i filtr?', a: 'Ano, pokud to konstrukce převodovky dovoluje. U některých převodovek je filtr součástí olejové vany (například ZF 8HP), u jiných je samostatný a u některých je uvnitř skříně a čistí se proplachem.' },
+  { q: 'Měníte olej i v DSG a CVT?', a: 'Ano. U DSG s mokrými spojkami (DQ250, DQ381, DQ500) měníme olej i filtr a provedeme základní nastavení. U DSG DQ200 posoudíme převodový olej i kapalinu mechatroniky. U CVT používáme výhradně předepsanou kapalinu CVT.' },
+  { q: 'Jaký olej používáte?', a: 'Výhradně oleje se specifikací schválenou výrobcem převodovky, žádné univerzální náhrady. Nesprávný olej může převodovku poškodit víc než neprovedená výměna.' },
   { q: 'Jak dlouho výměna trvá?', a: 'Obvykle 2 až 4 hodiny podle typu převodovky a rozsahu práce. Přesný čas sdělíme při převzetí vozu.' },
   { q: 'Kolik výměna stojí?', a: 'Orientační ceny podle značky najdete v ceníku na této stránce. Přesnou cenu vždy potvrdíme před zahájením práce. Bez vašeho souhlasu nic navíc neúčtujeme.' },
   { q: 'Můžu přijet jen na kontrolu?', a: 'Ano. Převodovku zkontrolujeme a otevřeně řekneme, zda má výměna smysl, nebo jestli ještě počká.' },
   { q: 'Co když se při servisu zjistí další problém?', a: 'Nejdřív vás kontaktujeme, vše vysvětlíme a navrhneme řešení. Bez vašeho souhlasu žádné další práce neprovádíme.' },
-  { q: 'Dostanu na výměnu záruku?', a: 'Ano. Na provedenou výměnu poskytujeme záruku až 24 měsíců.' },
 ];
+// Cenové rozpětí z ceníku pro strukturovaná data (Offer u služby)
+const priceNums = prices.flatMap(([, p]) => p.split('–').map((x) => Number(x.replace(/\s/g, ''))));
+const offers = { '@type': 'AggregateOffer', priceCurrency: 'CZK', lowPrice: Math.min(...priceNums), highPrice: Math.max(...priceNums), offerCount: prices.length };
 ---
 <Content
   title="Výměna oleje v automatické převodovce | A.T. Autoservis"
@@ -34,9 +37,9 @@ const faq = [
   crumbs={[{ href: '/vymena-oleje-automaticka-prevodovka/', label: 'Výměna oleje v automatické převodovce' }]}
   markdown={md} faq={faq}
   heroImage={{ src: '/img/ui/olej.webp', alt: 'Doplňování převodového oleje', w: 1200, h: 800 }}
-  related={[{ href: '/blog/kdy-vymenit-olej-v-automaticke-prevodovce/', label: 'Kdy vyměnit olej v automatu' }, { href: '/blog/jak-prodlouzit-zivotnost-automaticke-prevodovky/', label: 'Jak prodloužit životnost převodovky' }, { href: '/diagnostika-automaticke-prevodovky/', label: 'Diagnostika' }]}
+  related={[{ href: '/blog/kdy-vymenit-olej-v-automaticke-prevodovce/', label: 'Kdy vyměnit olej v automatu' }, { href: '/blog/staticka-nebo-dynamicka-vymena-oleje/', label: 'Statická, nebo dynamická výměna' }, { href: '/blog/proplach-automaticke-prevodovky/', label: 'Proplach převodovky' }, { href: '/blog/jak-prodlouzit-zivotnost-automaticke-prevodovky/', label: 'Jak prodloužit životnost převodovky' }, { href: '/diagnostika-automaticke-prevodovky/', label: 'Diagnostika' }]}
   booking="olej-prevodovka"
-  service={{ name: 'Dynamická výměna oleje v automatické převodovce', serviceType: 'Výměna převodového oleje' }}
+  service={{ name: 'Dynamická výměna oleje v automatické převodovce', serviceType: 'Výměna převodového oleje', offers }}
 >
   <Fragment slot="after">
     <section class="section light" id="cenik">
@@ -46,7 +49,7 @@ const faq = [
           <p class="lead">Ceny jsou orientační včetně DPH a liší se podle typu převodovky, množství oleje a použitých dílů. Pro přesnou kalkulaci nám pošlete model, rok výroby a typ převodovky.</p>
         </div>
         <ul class="prices">
-          {prices.map(([b, p]) => <li><span>{b}</span><strong>{p} Kč</strong></li>)}
+          {prices.map(([b, p, h]) => <li><a href={h}>{b}</a><strong>{p} Kč</strong></li>)}
         </ul>
         <div class="price-cta">
           <a class="btn btn-red" href="/poptavka/">Chci přesnou cenu <Icon name="arrow" /></a>
@@ -69,6 +72,8 @@ const faq = [
   @media (min-width: 700px) { .prices { grid-template-columns: 1fr 1fr; } }
   @media (min-width: 1100px) { .prices { grid-template-columns: 1fr 1fr 1fr; } }
   .prices li { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+  .prices a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .prices a:hover { text-decoration-color: currentColor; }
   .prices strong { font-family: var(--font-display); font-weight: 600; white-space: nowrap; }
   .price-cta { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; margin-top: 1.75rem; color: var(--text-soft); font-size: .95rem; }
   .price-cta span { flex: 1 1 320px; }
