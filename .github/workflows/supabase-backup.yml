@@ -33,6 +33,21 @@ jobs:
             echo "::error::Chybí secret SUPABASE_DB_URL nebo BACKUP_PASSWORD (Settings → Secrets and variables → Actions)."
             exit 1
           fi
+          # Odstraní mezery, konce řádků a uvozovky, které se snadno vloží při kopírování z mobilu
+          url=$(printf '%s' "$DB_URL" | tr -d '\r\n' | sed -e 's/^[[:space:]"'"'"']*//' -e 's/[[:space:]"'"'"']*$//')
+          echo "::add-mask::$url"
+          case "$url" in
+            postgresql://*|postgres://*) ;;
+            *) echo "::error::SUPABASE_DB_URL musí začínat postgresql:// (Supabase → Connect → Direct → Session pooler)."; exit 1 ;;
+          esac
+          case "$url" in
+            *'[YOUR-PASSWORD]'*|*'YOUR-PASSWORD'*) echo "::error::V SUPABASE_DB_URL zůstalo [YOUR-PASSWORD], nahraďte ho heslem k databázi."; exit 1 ;;
+          esac
+          case "$url" in
+            *'@'*) ;;
+            *) echo "::error::V SUPABASE_DB_URL chybí část uživatel:heslo@server."; exit 1 ;;
+          esac
+          { echo "PGURL<<__EOF__"; echo "$url"; echo "__EOF__"; } >> "$GITHUB_ENV"
 
       - name: Instalace pg_dump 17
         run: |
@@ -48,13 +63,13 @@ jobs:
           PG=/usr/lib/postgresql/17/bin
           mkdir -p backup/files
           # Tabulky webu (struktura + data, včetně RLS pravidel a funkcí)
-          $PG/pg_dump "$DB_URL" --schema=public --no-owner --no-privileges -f backup/public.sql
+          $PG/pg_dump "$PGURL" --schema=public --no-owner --no-privileges -f backup/public.sql
           # Přihlašovací účty administrace a seznam souborů ve Storage (jen data)
-          $PG/pg_dump "$DB_URL" --data-only --no-owner \
+          $PG/pg_dump "$PGURL" --data-only --no-owner \
             -t auth.users -t auth.identities -t storage.buckets -t storage.objects \
             -f backup/auth-storage-data.sql
           # Fotky z veřejných bucketů Storage
-          $PG/psql "$DB_URL" -At -c "select o.bucket_id || '/' || o.name from storage.objects o join storage.buckets b on b.id = o.bucket_id where b.public and o.name not like '%.emptyFolderPlaceholder'" > backup/files.txt
+          $PG/psql "$PGURL" -At -c "select o.bucket_id || '/' || o.name from storage.objects o join storage.buckets b on b.id = o.bucket_id where b.public and o.name not like '%.emptyFolderPlaceholder'" > backup/files.txt
           while IFS= read -r path; do
             [ -z "$path" ] && continue
             mkdir -p "backup/files/$(dirname "$path")"
