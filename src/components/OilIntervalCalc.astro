@@ -1,0 +1,95 @@
+---
+// Kalkulačka „Kdy měnit olej v automatu“. Intervaly = doporučení dílny A.T. Autoservis
+// (stejná čísla jako tabulka na stránce výměny oleje), DQ200 bez intervalu výrobce → kontrola stavu.
+const types = [
+  { v: 'zf', label: 'Klasický automat ZF (6HP, 8HP, 9HP)', min: 60000, max: 80000 },
+  { v: 'auto', label: 'Jiný klasický automat s měničem', min: 50000, max: 80000 },
+  { v: 'dsg-mokra', label: 'DSG s mokrými spojkami (DQ250, DQ381, DQ500)', min: 40000, max: 60000 },
+  { v: 'dq200', label: 'DSG DQ200 se suchými spojkami', min: 0, max: 0 },
+  { v: 'cvt', label: 'CVT / Multitronic', min: 40000, max: 60000 },
+  { v: 'nevim', label: 'Nevím, jakou převodovku mám', min: 40000, max: 60000 },
+];
+---
+<section class="calc" id="kalkulacka" aria-labelledby="calc-h">
+  <h2 id="calc-h">Kdy měnit olej ve vaší převodovce?</h2>
+  <p class="calc-lead">Zadejte typ převodovky a kolik jste najeli od poslední výměny. Doporučení vychází z intervalů naší dílny a údajů výrobců uvedených výše.</p>
+  <form class="calc-form" novalidate>
+    <label>Typ převodovky
+      <select name="type">
+        {types.map((t) => <option value={t.v} data-min={t.min} data-max={t.max}>{t.label}</option>)}
+      </select>
+    </label>
+    <label>Najeto od poslední výměny oleje (km)
+      <input name="km" type="number" inputmode="numeric" min="0" step="1000" placeholder="např. 65000" />
+    </label>
+    <label class="calc-check"><input type="checkbox" name="unknown" /> Nevím, kdy byla výměna naposledy</label>
+    <label class="calc-check"><input type="checkbox" name="severe" /> Jezdím s přívěsem, hodně ve městě nebo sportovně</label>
+  </form>
+  <div class="calc-out" aria-live="polite" hidden>
+    <p class="calc-verdict"></p>
+    <p class="calc-text"></p>
+    <a class="btn btn-red" href="/rezervace/#olej-prevodovka">Rezervovat výměnu oleje</a>
+  </div>
+</section>
+<script>
+  const root = document.getElementById('kalkulacka');
+  const form = root?.querySelector('form');
+  const out = root?.querySelector<HTMLElement>('.calc-out');
+  const verdict = root?.querySelector<HTMLElement>('.calc-verdict');
+  const text = root?.querySelector<HTMLElement>('.calc-text');
+  const fmt = (n: number) => n.toLocaleString('cs-CZ') + '\u00a0km';
+  function update() {
+    if (!form || !out || !verdict || !text) return;
+    const sel = form.querySelector('select') as HTMLSelectElement;
+    const opt = sel.selectedOptions[0];
+    const min = Number(opt.dataset.min), max = Number(opt.dataset.max);
+    const kmRaw = (form.querySelector('[name=km]') as HTMLInputElement).value;
+    const unknown = (form.querySelector('[name=unknown]') as HTMLInputElement).checked;
+    const severe = (form.querySelector('[name=severe]') as HTMLInputElement).checked;
+    const km = Number(kmRaw);
+    let v = '', t = '', tone = '';
+    if (sel.value === 'dq200') {
+      v = 'Doporučujeme kontrolu stavu oleje'; tone = 'mid';
+      t = 'Volkswagen u DQ200 interval výměny neuvádí. Stav převodového oleje i kapaliny mechatroniky posoudíme při kontrole a výměnu doporučíme, jen pokud má smysl.';
+    } else if (unknown) {
+      v = 'Doporučujeme výměnu oleje'; tone = 'now';
+      t = 'Když neznáte servisní historii, je výměna nejlevnější pojistka. U převodovky s vysokým nájezdem nejdřív posoudíme stav oleje a zvolíme bezpečný postup.';
+    } else if (!kmRaw || km < 0) {
+      out.hidden = true; return;
+    } else {
+      const limit = severe ? min : max;
+      if (km >= limit) {
+        v = 'Výměna oleje je na řadě'; tone = 'now';
+        t = `Pro tento typ převodovky doporučujeme výměnu po ${fmt(min)} až ${fmt(max)}${severe ? ', při náročném provozu spíš dřív' : ''}. Máte najeto ${fmt(km)}.`;
+      } else if (km >= limit - 10000) {
+        v = 'Výměna se blíží'; tone = 'mid';
+        t = `Do doporučené výměny zbývá zhruba ${fmt(limit - km)}. Termín si můžete rezervovat dopředu.`;
+      } else {
+        v = 'Výměna zatím není nutná'; tone = 'ok';
+        t = `Další výměnu doporučujeme zhruba za ${fmt(limit - km)}. Pokud převodovka začne řadit jinak než obvykle, nečekejte a přijeďte na kontrolu.`;
+      }
+    }
+    verdict.textContent = v; text.textContent = t;
+    out.dataset.tone = tone; out.hidden = false;
+  }
+  form?.addEventListener('input', update);
+  form?.addEventListener('change', update);
+  form?.addEventListener('submit', (e) => e.preventDefault());
+</script>
+<style>
+  .calc { margin: 3rem 0 0; padding: clamp(1.25rem, 1rem + 1vw, 2rem); border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+  .calc h2 { margin: 0 0 .5rem; font-size: clamp(1.3rem, 1.1rem + .8vw, 1.6rem); }
+  .calc-lead { margin: 0 0 1.25rem; color: var(--text-soft); }
+  .calc-form { display: grid; gap: 1rem; }
+  .calc-form label { display: grid; gap: .4rem; font-weight: 600; font-size: .95rem; }
+  .calc-form select, .calc-form input[type=number] { font: inherit; font-weight: 400; padding: .75rem .85rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); color: var(--text); width: 100%; }
+  .calc-form .calc-check { display: flex; gap: .6rem; align-items: center; font-weight: 400; }
+  .calc-check input { width: 1.15rem; height: 1.15rem; accent-color: var(--red); }
+  .calc-out { margin-top: 1.5rem; padding: 1.1rem 1.25rem; border-left: 4px solid var(--steel); background: var(--white); border-radius: var(--radius); }
+  .calc-out[data-tone=now] { border-left-color: var(--red); }
+  .calc-out[data-tone=ok] { border-left-color: var(--ok); }
+  .calc-verdict { margin: 0 0 .35rem; font: 700 1.2rem var(--font-display); }
+  .calc-text { margin: 0 0 1rem; color: var(--text-soft); }
+  .calc-out .btn { color: #fff; text-decoration: none; }
+  @media (min-width: 700px) { .calc-form { grid-template-columns: 1fr 1fr; } .calc-check { grid-column: 1 / -1; } }
+</style>

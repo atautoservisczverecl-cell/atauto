@@ -20,7 +20,7 @@ V A.T. Autoservis se opravám automatických převodovek věnujeme od roku 1991.
 
 ### Únik oleje
 
-Úniky způsobují vadná těsnění, netěsný chladič oleje nebo poškozené hadice. Nedostatek oleje vede k přehřívání a špatnému mazání a může převodovku vážně poškodit. Červené nebo hnědé skvrny pod autem proto neodkládejte.
+Úniky způsobují vadná těsnění olejové vany, gufera hřídelí, průchodky konektorů, netěsný chladič oleje nebo poškozené hadice. U některých převodovek, například [ZF 8HP](/problematicke-automaticke-prevodovky/zf-8hp/) s plastovou vanou nebo [ZF 6HP](/problematicke-automaticke-prevodovky/zf-6hp/) s průnikem oleje do konektoru, jde o typickou slabinu. Nedostatek oleje vede k přehřívání a špatnému mazání a může převodovku vážně poškodit. Červené nebo hnědé skvrny pod autem proto neodkládejte. Opravu zpravidla zvládneme bez demontáže převodovky, pokud se olej ještě nestihl přehřát.
 
 ### Hluky a vibrace
 
@@ -39,10 +39,6 @@ Vadné snímače otáček nebo teploty oleje mohou způsobit nesprávné řazen�
 ### Znečištěný nebo nesprávný olej
 
 Starý olej ztrácí mazací schopnosti a obsahuje kovové částice, které opotřebovávají hydrauliku a solenoidy. Nesprávný typ oleje způsobuje špatné řazení a rychlejší opotřebení.
-
-## Únik oleje
-
-Únik oleje je závada, kterou vidíte dřív, než ji ucítíte v řazení. Typicky netěsní těsnění olejové vany, gufera hřídelí, průchodky konektorů nebo spoj s chladičem. U některých převodovek, například ZF 8HP s plastovou vanou, je únik typickou slabinou. Opravu zpravidla zvládneme bez demontáže převodovky, pokud se olej ještě nestihl přehřát.
 
 ## Příznaky poškozené převodovky
 
@@ -70,6 +66,42 @@ Ne každá závada vyžaduje rozebrání celé převodovky. Podle výsledku diag
 
 Pokud je převodovka opotřebovaná komplexně, doporučíme [kompletní repasi](/repase-automaticke-prevodovky/). Cílem je technicky správné a zároveň ekonomicky rozumné řešení.
 
+## Typické závady podle typu převodovky
+
+Každá převodovka má své slabé místo. Přehled vychází z naší [databáze problematických převodovek](/problematicke-automaticke-prevodovky/), kde u každé závady uvádíme zdroj.
+
+| Převodovka | Kde se používá | Typické závady |
+|---|---|---|
+| [DSG DQ200](/problematicke-automaticke-prevodovky/dsg-dq200/) (0AM, 0CW) | VW, Škoda, Seat, Audi s menšími motory | tlakový zásobník a řídicí jednotka mechatroniky, opotřebení suchých spojek |
+| [DSG DQ250](/problematicke-automaticke-prevodovky/dsg-dq250/) (02E) | VW, Škoda, Audi, Seat | teplotní snímač a konektor, opotřebení spojek, mechatronika |
+| [DSG DQ381](/problematicke-automaticke-prevodovky/dsg-dq381/) (0GC) | novější VW, Škoda, Audi | únik oleje a elektrohydraulické čerpadlo, snímače tlaku |
+| [Audi S tronic DL501](/problematicke-automaticke-prevodovky/audi-s-tronic-dl501/) (0B5) | Audi A4, A5, A6, Q5 | plošný spoj mechatroniky, ventily a snímače |
+| [Audi Multitronic 01J](/problematicke-automaticke-prevodovky/audi-multitronic-01j/) | Audi A4, A6 | rozjezdová spojka, řetěz a řemenice |
+| [ZF 6HP](/problematicke-automaticke-prevodovky/zf-6hp/) | BMW, Audi, Jaguar, Land Rover | tlakové regulační ventily, vodicí pouzdra, olej v konektoru |
+| [ZF 8HP](/problematicke-automaticke-prevodovky/zf-8hp/) | BMW, Audi, Jaguar, Land Rover, Jeep | zestárlý olej, regulační ventily, těsnění mechatroniky |
+| [Mercedes 7G-Tronic 722.9](/problematicke-automaticke-prevodovky/mercedes-7g-tronic-722-9/) | Mercedes-Benz | snímače otáček a deska s vodiči, hydraulický blok |
+| [Ford PowerShift DPS6](/problematicke-automaticke-prevodovky/ford-powershift-dps6/) | Ford Focus, Fiesta | spojky (drnčení, cukání), řídicí jednotka TCM |
+| [Jatco JF011E](/problematicke-automaticke-prevodovky/jatco-jf011e/) (CVT) | Nissan, Mitsubishi, Renault | prokluz řemene, přehřátí, hydraulika |
+
+Chybový kód z diagnostiky si můžete vyhledat v [databázi chybových kódů](/chybove-kody-prevodovek/). Opravy podle výrobce najdete v sekci [značky a výrobci](/znacky/).
+
+## Co ovlivní cenu opravy
+
+Cenu opravy nelze férově říct bez diagnostiky. Stejný příznak může znamenat výměnu jednoho snímače i opotřebené spojky. Cenu ovlivňuje hlavně:
+
+- **typ převodovky** a dostupnost dílů (originální díl, kvalitní druhovýroba, repasovaný díl),
+- **rozsah závady**: zda stačí oprava na voze, nebo je nutná demontáž převodovky,
+- **stav oleje a dalších dílů**, které závada mohla poškodit,
+- **potřeba programování a adaptací** po opravě.
+
+Cenu a termín vám vždy řekneme po diagnostice a odsouhlasíme je předem. Ceny diagnostiky najdete na stránce [diagnostika automatické převodovky](/diagnostika-automaticke-prevodovky/), orientační ceny výměny oleje v [ceníku výměny oleje](/vymena-oleje-automaticka-prevodovka/#cenik).
+
+## Odtah a náhradní vůz
+
+Pokud převodovka nezařadí, auto se nerozjede nebo svítí varování převodovky a výrobce doporučuje nepokračovat v jízdě, nejezděte dál. Auto k nám může přivézt odtahová služba, například z asistence vašeho pojištění. Předem nám zavolejte, domluvíme převzetí a zjistíme podrobnosti o závadě. Co dělat v nouzovém režimu, popisujeme v článku [nouzový režim automatické převodovky](/blog/nouzovy-rezim-automaticke-prevodovky/).
+
+Dílna je v Hostivici u Prahy, kousek od Pražského okruhu a dálnice D6. Jezdí k nám zákazníci z Prahy, Kladna, Berouna i z dalších částí Středočeského kraje.
+
 ## Kontrola a testování po opravě
 
 Každou opravu zakončujeme kontrolou. Naplníme olej podle specifikace výrobce převodovky, zkontrolujeme hladinu při předepsané teplotě, provedeme základní nastavení a adaptaci a ověříme funkci při zkušební jízdě. Při předání vám vysvětlíme, co jsme dělali, a doporučíme další servisní interval.
@@ -80,4 +112,5 @@ Každou opravu zakončujeme kontrolou. Naplníme olej podle specifikace výrobce
 - **Diagnostika před opravou.** Neměníme díly „pro jistotu“. Jeden chybový kód automaticky neznamená výměnu dílu.
 - **Zkušenosti od roku 1991.** Opravujeme převodovky od nejstarších po nejmodernější.
 - **Správné oleje a postupy.** Každá převodovka má vlastní postup plnění a kontroly hladiny.
+- **Odtah a náhradní vůz.** Nepojízdné auto k nám odtáhneme a po domluvě vám na dobu opravy půjčíme náhradní vůz.
 - **Záruka.** Na nové díly poskytujeme záruku 24 měsíců, na repasované 6 měsíců. Záruční prohlídku po 1 000 km děláme zdarma.

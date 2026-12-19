@@ -1,0 +1,24 @@
+---
+import Content from '../../layouts/Content.astro';
+import md from '../../texts/olej-dsg.md?raw';
+const base = '/vymena-oleje-automaticka-prevodovka/';
+const faq = [
+  { q: 'Musí se v DSG měnit olej?', a: 'U DSG s mokrými spojkami (DQ250, DQ381, DQ500, DL501) ano, Volkswagen výměnu předepisuje. U DQ200 se suchými spojkami interval neuvádí, stav oleje proto posoudíme při kontrole.' },
+  { q: 'Jak často měnit olej v DSG DQ250?', a: 'Volkswagen předepisuje výměnu oleje a filtru po 40 000 mil, tedy asi 60 000 km. Stejný interval doporučujeme i z praxe naší dílny.' },
+  { q: 'Jak zjistím, jakou DSG mám?', a: 'Podle kódu převodovky v servisní knížce nebo na štítku, případně podle VIN. Pošlete nám model, rok výroby a motor a typ převodovky ověříme.' },
+  { q: 'Vyřeší výměna oleje cukání DSG?', a: 'Jen pokud je příčinou starý olej. Cukání DSG často způsobují opotřebené spojky nebo závada mechatroniky. Doporučujeme nejdřív diagnostiku.' },
+  { q: 'Jak dlouho výměna oleje v DSG trvá?', a: 'Obvykle 2 až 3 hodiny včetně základního nastavení a zkušební jízdy.' },
+];
+---
+<Content
+  title="Výměna oleje v DSG: DQ200, DQ250, DQ381 | A.T. Autoservis"
+  description="Výměna oleje v DSG DQ250, DQ381, DQ500 a DL501 s filtrem a základním nastavením. Intervaly podle Volkswagenu, DQ200 se suchými spojkami. Hostivice u Prahy."
+  eyebrow="Výměna oleje v automatu" h1="Výměna oleje v DSG převodovce"
+  lead="Mokrá, nebo suchá DSG? Podle toho se liší olej, interval i postup. Měníme olej i filtr a převodovku po výměně základně nastavíme."
+  crumbs={[{ href: base, label: 'Výměna oleje v automatické převodovce' }, { href: `${base}dsg/`, label: 'DSG' }]}
+  markdown={md} faq={faq}
+  heroImage={{ src: '/img/realizace/vw-dq381-01.webp', alt: 'Převodovka DSG DQ381 v dílně A.T. Autoservis', w: 1000, h: 1331 }}
+  related={[{ href: base, label: 'Výměna oleje a ceník' }, { href: '/typy-prevodovek/dsg/', label: 'Oprava DSG' }, { href: '/znacky/dsg-dq381/', label: 'Mechatronika DQ381' }, { href: '/blog/jak-poznat-problemy-s-dsg/', label: 'Problémy s DSG' }]}
+  booking="olej-prevodovka" bookingFirst
+  service={{ name: 'Výměna oleje v DSG převodovce', serviceType: 'Výměna převodového oleje' }}
+/>

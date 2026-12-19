@@ -1,0 +1,23 @@
+---
+import Content from '../../layouts/Content.astro';
+import md from '../../texts/olej-cvt.md?raw';
+const base = '/vymena-oleje-automaticka-prevodovka/';
+const faq = [
+  { q: 'Můžu do CVT dát běžný olej ATF?', a: 'Ne. CVT potřebuje kapalinu s přesně danými třecími vlastnostmi podle specifikace výrobce. Nesprávná náplň může způsobit prokluz řemene a poškození převodovky.' },
+  { q: 'Jak často měnit olej v CVT?', a: 'Podle servisního plánu vozu. Z praxe naší dílny doporučujeme 40 000 až 60 000 km, při tahání přívěsu nebo městském provozu dřív.' },
+  { q: 'Pomůže výměna oleje, když CVT vyje?', a: 'Většinou ne. Vytí obvykle znamená opotřebení ložisek, řemene nebo řemenic. Doporučujeme diagnostiku dřív, než se závada zhorší.' },
+  { q: 'Měníte olej i v Audi Multitronic?', a: 'Ano. Multitronic má vlastní předepsaný olej a postup kontroly hladiny, který dodržujeme.' },
+];
+---
+<Content
+  title="Výměna oleje v CVT převodovce | A.T. Autoservis"
+  description="Výměna oleje v CVT převodovce s kapalinou podle specifikace výrobce: Jatco (Nissan), Toyota, Honda, Subaru, Audi Multitronic. Hostivice u Prahy."
+  eyebrow="Výměna oleje v automatu" h1="Výměna oleje v CVT převodovce"
+  lead="CVT stojí na tření mezi řemenem a kužely. Proto do ní patří jen kapalina CVT předepsaná výrobcem, žádný univerzální olej."
+  crumbs={[{ href: base, label: 'Výměna oleje v automatické převodovce' }, { href: `${base}cvt/`, label: 'CVT' }]}
+  markdown={md} faq={faq}
+  heroImage={{ src: '/img/realizace/jatco-02.webp', alt: 'Převodovka CVT Jatco v dílně A.T. Autoservis', w: 1000, h: 1331 }}
+  related={[{ href: base, label: 'Výměna oleje a ceník' }, { href: '/typy-prevodovek/cvt/', label: 'Oprava CVT' }, { href: '/znacky/nissan-jatco/', label: 'Nissan Jatco' }, { href: '/typy-prevodovek/multitronic/', label: 'Audi Multitronic' }]}
+  booking="olej-prevodovka" bookingFirst
+  service={{ name: 'Výměna oleje v CVT převodovce', serviceType: 'Výměna převodového oleje' }}
+/>

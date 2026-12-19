@@ -27,4 +27,4 @@ Pozor: hybridní Toyoty mají e-CVT, což je planetová převodovka s elektromot
 
 ## Co u CVT děláme
 
-Diagnostiku, opravu hydrauliky a ventilového tělesa, výměnu solenoidů, ložisek, pásu a řemenic podle typu převodovky, kompletní repase a výměnu oleje. Detaily najdete u značek [Nissan Jatco](/znacky/nissan-jatco/), [Mitsubishi](/znacky/mitsubishi/), [Toyota](/znacky/toyota/) a [Multitronic](/typy-prevodovek/multitronic/).
+Diagnostiku, opravu hydrauliky a ventilového tělesa, výměnu solenoidů, ložisek, pásu a řemenic podle typu převodovky, kompletní repase a [výměnu oleje](/vymena-oleje-automaticka-prevodovka/) s předepsanou kapalinou CVT. Detaily najdete u značek [Nissan Jatco](/znacky/nissan-jatco/), [Mitsubishi](/znacky/mitsubishi/), [Toyota](/znacky/toyota/) a [Multitronic](/typy-prevodovek/multitronic/).

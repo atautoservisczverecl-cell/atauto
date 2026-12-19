@@ -1,0 +1,122 @@
+---
+import Content from '../../layouts/Content.astro';
+import Icon from '../../components/Icon.astro';
+import { oilBrands, oilBrandHref, type OilBrand } from '../../data/olej-znacky';
+
+export function getStaticPaths() {
+  return oilBrands.map((b) => ({ params: { slug: b.slug }, props: { b } }));
+}
+const { b } = Astro.props as { b: OilBrand };
+const base = '/vymena-oleje-automaticka-prevodovka/';
+const nums = b.price.split('–').map((x) => Number(x.replace(/\s/g, '')));
+const priceText = `${b.price} Kč`.replace(/ /g, '\u00a0');
+const names = b.gearboxes.map((g) => g.name.split(' (')[0]);
+const hasZf = names.some((n) => /ZF/.test(n));
+const hasWetDsg = names.some((n) => /DQ250|DQ381|DQ500|DL501|MPS6|6DCT450/.test(n));
+const hasDryDct = names.some((n) => /DQ200|DPS6|TCT|DDCT/.test(n));
+const hasCvt = names.some((n) => /CVT|Multitronic|IVT|Multidrive|722\.8/.test(n));
+
+// Převodovka bez vlastní stránky v databázi závad odkáže na nejbližší stránku podle typu.
+const fallbackHref = (g: { name: string; note: string }) => {
+  const t = `${g.name} ${g.note}`;
+  if (/ZF/.test(t)) return '/znacky/zf/';
+  if (/Aisin/.test(t)) return '/znacky/aisin/';
+  if (/DSG|S tronic/.test(t)) return '/vymena-oleje-automaticka-prevodovka/dsg/';
+  if (/PowerShift|6DCT/.test(t)) return '/znacky/ford-powershift/';
+  if (/CVT|IVT|Multidrive|Multitronic|bezstupňov/.test(t)) return '/vymena-oleje-automaticka-prevodovka/cvt/';
+  if (/robotizovan/.test(t)) return '/typy-prevodovek/automatizovane-manualni/';
+  if (b.slug === 'mercedes-benz' && !/CVT|722\.8/.test(t)) return '/znacky/mercedes-benz/';
+  if (/dvouspojk/.test(t)) return '/typy-prevodovek/';
+  if (/Mercedes|Tronic|722\./.test(t) && b.slug === 'mercedes-benz') return '/znacky/mercedes-benz/';
+  if (/Toyota|e-CVT/.test(t) && b.slug === 'toyota') return '/znacky/toyota/';
+  return '/typy-prevodovek/hydrodynamicke/';
+};
+const gbList = b.gearboxes.map((g) => `- **[${g.name}](${g.href ?? fallbackHref(g)})**: ${g.note}`).join('\n');
+const intervalNotes = [
+  hasZf && '- **ZF (6HP, 8HP, 9HP):** ZF převodovky plní olejem „na celou životnost“, přesto doporučuje výměnu po 150 000 km a při velké zátěži nebo neznámé historii vozu dřív. Z praxe doporučujeme 60 000–80 000 km.',
+  hasWetDsg && '- **Dvouspojky s mokrými spojkami:** olej se zanáší otěrem ze spojek. Volkswagen například u DSG DQ250 předepisuje výměnu oleje a filtru po 60 000 km. Z praxe doporučujeme 40 000–60 000 km.',
+  hasDryDct && '- **Dvouspojky se suchými spojkami:** olej v nich nechladí spojky a výrobce často interval neuvádí. Stav převodového oleje a kapaliny hydrauliky posoudíme při kontrole.',
+  hasCvt && '- **CVT:** potřebuje výhradně předepsanou kapalinu CVT. Z praxe doporučujeme výměnu po 40 000–60 000 km.',
+  '- **Ostatní klasické automaty:** podle servisního plánu vozu, z praxe doporučujeme 50 000–80 000 km.',
+].filter(Boolean).join('\n');
+
+const md = `Výměnu oleje v automatických převodovkách vozů ${b.name} děláme dynamicky s proplachem. Přístroj vymění až 95–100 % oleje včetně měniče a chladiče. Používáme jen oleje se specifikací předepsanou výrobcem převodovky. Orientační cena výměny je **${priceText} včetně DPH** podle typu převodovky a množství oleje.
+
+## Převodovky ${b.name}, se kterými pracujeme
+
+U vozů ${b.name} se nejčastěji setkáváme s těmito převodovkami:
+
+${gbList}
+
+Seznam je jen orientační. Přesný typ převodovky ověříme podle VIN a štítku na převodovce, protože i jeden model může mít podle motoru a roku výroby různé převodovky.
+
+## Co výměna oleje obsahuje
+
+1. Určení typu převodovky a předepsané specifikace oleje.
+2. Načtení chybových kódů a kontrola stavu oleje.
+3. Dynamická výměna oleje s proplachem celého okruhu.
+4. Výměna filtru a těsnění, pokud to konstrukce převodovky dovoluje.
+5. Naplnění předepsaného množství a kontrola hladiny při předepsané teplotě.
+6. Adaptace převodovky, kontrola úniků a zkušební jízda.
+
+Výměna obvykle trvá 2 až 4 hodiny. Po výměně dostanete záznam o provedené práci a doporučení dalšího intervalu. Rozdíl mezi statickou a dynamickou výměnou vysvětlujeme v [samostatném článku](/blog/staticka-nebo-dynamicka-vymena-oleje/).
+
+## Jak často měnit olej v automatu ${b.name}
+
+Vždy vycházíme z předpisu výrobce vozu a převodovky. Podle typu převodovky:
+
+${intervalNotes}
+
+Interval zkraťte, pokud jezdíte s přívěsem, hodně po městě nebo sportovně. Víc v článku [kdy vyměnit olej v automatické převodovce](/blog/kdy-vymenit-olej-v-automaticke-prevodovce/).
+
+## Když převodovka už zlobí
+
+Pokud převodovka cuká, prokluzuje nebo přechází do nouzového režimu, samotná výměna oleje závadu nemusí vyřešit. V takovém případě doporučujeme nejdřív [diagnostiku](/diagnostika-automaticke-prevodovky/) a podle výsledku [opravu převodovky](/oprava-automaticke-prevodovky/).
+`;
+
+const faq = [
+  { q: `Kolik stojí výměna oleje v automatické převodovce ${b.name}?`, a: `Orientačně ${priceText} včetně DPH. Cena závisí na typu převodovky, množství oleje a na tom, zda se mění filtr. Přesnou cenu vám potvrdíme předem podle modelu, roku výroby a typu převodovky.` },
+  { q: 'Jak zjistím, jakou převodovku mám?', a: 'Pošlete nám model, rok výroby a motorizaci, případně VIN z technického průkazu. Typ převodovky podle toho ověříme a řekneme vám přesnou cenu.' },
+  { q: 'Jak dlouho výměna trvá a můžu počkat?', a: 'Obvykle 2 až 4 hodiny podle typu převodovky. Termín si můžete rezervovat online. Na auto můžete počkat, nebo vám po domluvě půjčíme náhradní vůz.' },
+  { q: 'Jaký olej použijete?', a: `Výhradně olej se specifikací schválenou výrobcem převodovky vašeho vozu ${b.name}. Univerzální náhrady nepoužíváme.` },
+];
+
+const offers = { '@type': 'AggregateOffer', priceCurrency: 'CZK', lowPrice: nums[0], highPrice: nums[nums.length - 1], offerCount: 1 };
+const others = oilBrands.filter((x) => x.slug !== b.slug);
+const title = `Výměna oleje v automatické převodovce ${b.name} – cena`;
+const mkDesc = (n: number) => `Výměna oleje v automatické převodovce ${b.name} s proplachem, orientačně ${priceText} vč. DPH. ${names.slice(0, n).join(', ')} a další. Hostivice u Prahy.`;
+const desc = mkDesc(2).length <= 160 ? mkDesc(2) : mkDesc(1);
+---
+<Content
+  title={title} description={desc}
+  eyebrow="Výměna oleje v automatu" h1={`Výměna oleje v automatické převodovce ${b.name}`}
+  lead={`Dynamická výměna oleje s proplachem pro převodovky ${b.name}. Orientačně ${priceText} vč. DPH, přesnou cenu potvrdíme předem.`}
+  crumbs={[{ href: base, label: 'Výměna oleje v automatické převodovce' }, { href: oilBrandHref(b.slug), label: b.name }]}
+  markdown={md} faq={faq}
+  heroImage={{ src: '/img/ui/olej.webp', alt: `Výměna oleje v automatické převodovce ${b.name}`, w: 1200, h: 800 }}
+  related={[{ href: base, label: 'Ceník všech značek' }, ...(b.links ?? []), { href: '/blog/proplach-automaticke-prevodovky/', label: 'Proplach převodovky' }, { href: '/oprava-automaticke-prevodovky/', label: 'Oprava převodovky' }]}
+  booking="olej-prevodovka" bookingFirst
+  service={{ name: `Výměna oleje v automatické převodovce ${b.name}`, serviceType: 'Výměna převodového oleje', offers }}
+>
+  <div class="price-box" slot="before">
+    <p class="price-label">Orientační cena výměny oleje</p>
+    <p class="price-val">{priceText}</p>
+    <p class="price-note">včetně DPH, podle typu převodovky a množství oleje</p>
+    <a class="btn btn-red" href="/rezervace/#olej-prevodovka">Rezervovat termín <Icon name="arrow" /></a>
+  </div>
+  <h2 class="ob-h">Výměna oleje u dalších značek</h2>
+  <ul class="ob-list">
+    {others.map((o) => <li><a href={oilBrandHref(o.slug)}>{o.name}</a></li>)}
+  </ul>
+</Content>
+<style>
+  .price-box { margin: 0 0 2rem; padding: 1.5rem 1.75rem; border: 1px solid var(--line); border-left: 4px solid var(--red); display: grid; gap: .35rem; justify-items: start; }
+  .price-label { margin: 0; color: var(--text-soft); font-size: .95rem; }
+  .price-val { margin: 0; font: 700 1.9rem var(--font-display); font-variant-numeric: tabular-nums; }
+  .price-box .btn { color: var(--white); text-decoration: none; }
+  .price-note { margin: 0 0 .75rem; color: var(--text-soft); font-size: .9rem; }
+  .ob-h { margin: 3rem 0 1rem; font-size: 1.35rem; }
+  .ob-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+  .ob-list a { display: inline-block; padding: .4rem .8rem; border: 1px solid var(--line); border-radius: var(--radius); font-size: .92rem; text-decoration: none; }
+  .ob-list a:hover { border-color: currentColor; }
+</style>
