@@ -1,0 +1,319 @@
+{
+  "status": "publikovano",
+  "name": "Mercedes-Benz 5G-Tronic (722.6)",
+  "fullName": "Mercedes-Benz 5G-Tronic 722.6 – pětistupňový automat s hydrodynamickým měničem",
+  "codes": [
+    "722.6",
+    "5G-Tronic",
+    "W5A 330",
+    "W5A 400",
+    "W5A 580",
+    "NAG1"
+  ],
+  "manufacturer": "Mercedes-Benz",
+  "group": "Daimler",
+  "category": "mercedes",
+  "construction": "at",
+  "gears": "5 stupňů",
+  "clutch": "hydrodynamický měnič s přemosťovací spojkou",
+  "years": "1996–2020",
+  "summary": "Pětistupňový automat Mercedes-Benz z let 1996–2020 ve vozech C, E, S, ML, G, Sprinter, ale i v Jeepech, Chryslerech, SsangYongu a Porsche. Nejčastějším problémem je vodicí deska (conductor plate) se snímači otáček a netěsný konektor, kterým olej vzlíná ke kabeláži.",
+  "intro": "**5G-Tronic** (typové označení **722.6**, interně řada W5A) je elektronicky řízený pětistupňový automat Mercedes-Benz. Vyráběl se od roku **1996** do roku **2020** v několika verzích podle točivého momentu – od **W5A 280** (280 Nm) po **W5A 900**. Chrysler jej vyráběl v licenci pod označením **NAG1 / W5A 580**.\n\nPřevodovku najdete v téměř všech Mercedesech přelomu tisíciletí (třídy C, CLK, E, S, ML, G, SLK, Sprinter) a také v Jeepu Grand Cherokee, Chrysleru 300C, Dodge Charger, vozech SsangYong (Rexton, Kyron, Rodius) a v Porsche 911 řad 996 a 997 s Tiptronicem. Nástupcem je [7G-Tronic 722.9](/problematicke-automaticke-prevodovky/mercedes-7g-tronic-722-9/).",
+  "principle": "Převodovka má tři planetová soukolí, lamelové spojky a brzdy ovládané hydraulikou. Výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení řídí elektronika přes **vodicí desku (conductor plate)**, která leží na hydraulickém bloku uvnitř převodovky. Nese šest solenoidů, dva Hallovy snímače otáček (N2 a N3), snímač teploty a další prvky. Ven z převodovky vede přes **průchodku s O-kroužky**, na kterou se připojuje konektor kabeláže.",
+  "specs": [
+    {
+      "label": "Počet stupňů",
+      "value": "5 vpřed + 2 zpátečky (podle verze)",
+      "source": "wiki-5g"
+    },
+    {
+      "label": "Výroba",
+      "value": "1996–2020",
+      "source": "wiki-5g"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "podle verze 280–580 Nm, výjimečně více (W5A 900)",
+      "source": "wiki-5g"
+    },
+    {
+      "label": "Řízení",
+      "value": "elektronické, vodicí deska se solenoidy a snímači uvnitř převodovky",
+      "source": "febi-conductor"
+    },
+    {
+      "label": "Snímače otáček",
+      "value": "dva Hallovy snímače N2 a N3 na vodicí desce",
+      "source": "febi-conductor"
+    },
+    {
+      "label": "Náplň při výměně desky",
+      "value": "přibližně 5 l ATF",
+      "source": "febi-conductor"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "třídy C, CLK, E, S, CL, CLS, SLK, SL",
+      "gen": "W202/W203, W210/W211, W220 aj.",
+      "years": "1996–2010 podle modelu",
+      "engines": "benzin i diesel",
+      "drive": "zadní / 4MATIC",
+      "source": "wiki-5g"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "ML, G",
+      "gen": "W163, W164, W463",
+      "years": "podle modelu",
+      "engines": "benzin i diesel",
+      "drive": "4x4",
+      "source": "wiki-5g"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "Sprinter",
+      "gen": "",
+      "years": "podle modelu, do 2020",
+      "engines": "vybrané motory",
+      "drive": "zadní",
+      "source": "wiki-5g"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee, Commander, Wrangler",
+      "gen": "WG, WK, WH, JK",
+      "years": "2002–2018 podle modelu",
+      "engines": "vybrané motory",
+      "drive": "4x4",
+      "source": "wiki-5g"
+    },
+    {
+      "make": "Chrysler, Dodge",
+      "model": "300C, Crossfire, Charger, Challenger, Nitro, Magnum",
+      "gen": "",
+      "years": "2004–2014 podle modelu",
+      "engines": "vybrané motory",
+      "drive": "zadní / 4x4",
+      "source": "wiki-5g"
+    },
+    {
+      "make": "SsangYong",
+      "model": "Rexton, Kyron, Rodius, Actyon",
+      "gen": "",
+      "years": "2001–2019 podle modelu",
+      "engines": "vybrané motory",
+      "drive": "zadní / 4x4",
+      "source": "wiki-5g"
+    },
+    {
+      "make": "Porsche",
+      "model": "911 Carrera, Turbo (Tiptronic)",
+      "gen": "996.2, 997.1",
+      "years": "2001–2010",
+      "engines": "",
+      "drive": "zadní / 4x4",
+      "source": "wiki-5g"
+    }
+  ],
+  "carsNote": "Konkrétní verze (W5A 330, 400, 580 aj.) závisí na motoru. Údaje o použití jsou souhrnné a **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku převodovky.",
+  "faults": [
+    {
+      "title": "Závada vodicí desky (conductor plate) a snímačů otáček",
+      "area": "elektronika",
+      "text": "Vodicí deska nese snímače otáček a rozvádí proud k solenoidům. Při poruše kontaktů nebo snímače dostává řídicí jednotka chybné signály, rozsvítí se kontrolka motoru a převodovka přejde do **nouzového režimu**, typicky s jízdou jen na **2. stupeň**. U 722.6 desku po výměně není nutné programovat (na rozdíl od 722.9).",
+      "basis": "servisni",
+      "sources": [
+        "febi-conductor",
+        "autopian-conductor"
+      ]
+    },
+    {
+      "title": "Netěsná průchodka konektoru a vzlínání oleje",
+      "area": "tesneni",
+      "text": "Vodicí deska vychází ze skříně přes průchodku utěsněnou **O-kroužky**. Když kroužky ztvrdnou, olej proniká do konektoru kabeláže; kovové částice v oleji mohou způsobit zkrat. Olej může po kabeláži dále vzlínat směrem k řídicím jednotkám. Řešením je výměna průchodky a kontrola kabeláže, ne jen dotažení konektoru.",
+      "basis": "servisni",
+      "sources": [
+        "febi-conductor",
+        "autopian-conductor"
+      ]
+    },
+    {
+      "title": "Opotřebení lamel a znečištění oleje",
+      "area": "hydraulika",
+      "text": "U převodovek s vysokým nájezdem a bez výměny oleje se opotřebovávají lamely spojek a brzd. Otěr zanáší hydraulický blok, objevuje se prokluz a tvrdé řazení. Mercedes u řady vozů původně uváděl tzv. celoživotní náplň; v praxi se výměna oleje a filtru vyplatí.",
+      "basis": "obecne",
+      "sources": []
+    },
+    {
+      "title": "Měnič točivého momentu",
+      "area": "menic",
+      "text": "Opotřebení přemosťovací spojky měniče se projevuje chvěním při ustálené jízdě a chybami prokluzu přemostění. Řeší se repasí nebo výměnou měniče.",
+      "basis": "obecne",
+      "sources": []
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Tvrdé řazení",
+      "text": "Rázy při přeřazování nebo při zařazení D a R.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz",
+      "text": "Otáčky při řazení vyskočí, převodovka „protáčí“.",
+      "icon": "slip"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R, hlavně za studena.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka drží jen jeden vyšší stupeň, rozsvítí se kontrolka.",
+      "icon": "warn"
+    },
+    {
+      "title": "Chvění při ustálené jízdě",
+      "text": "Vibrace při mírném plynu, často spojené s přemostěním měniče.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy na skříni, u konektoru nebo pod vozem.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, prokluz, teplota oleje), kontrola hladiny a stavu oleje, jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje",
+      "text": "Výměna předepsaného oleje a filtru, kontrola nečistot v oleji a na magnetech."
+    },
+    {
+      "title": "Oprava hydraulického bloku",
+      "text": "Čištění, výměna opotřebených ventilů a solenoidů, oprava vyběhaných otvorů."
+    },
+    {
+      "title": "Oprava elektroniky",
+      "text": "Výměna snímačů, kabeláže nebo řídicí jednotky, aktualizace softwaru a adaptace."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, výměna lamel, těsnění, pouzder a dalších opotřebených dílů, případně oprava měniče."
+    }
+  ],
+  "advice": [
+    "Při nouzovém režimu na 2. stupeň nechte nejprve vyčíst chyby – často jde o snímač na vodicí desce, ne o mechaniku.",
+    "Olejové stopy u konektoru převodovky neodkládejte; olej v kabeláži může poškodit i řídicí jednotky.",
+    "Při výměně vodicí desky vyměňte i průchodku s O-kroužky.",
+    "Olej a filtr měňte pravidelně, i když servisní plán vozu výměnu nevyžaduje.",
+    "Používejte jen olej podle specifikace Mercedes-Benz pro 722.6."
+  ],
+  "faq": [
+    {
+      "q": "Co je conductor plate (vodicí deska)?",
+      "a": "Deska s elektrickými vodiči, solenoidy a snímači otáček, která leží na hydraulickém bloku uvnitř převodovky. Propojuje řídicí jednotku se solenoidy a snímači."
+    },
+    {
+      "q": "Převodovka jede jen na dvojku. Je to vážné?",
+      "a": "Jde o nouzový režim. Častou příčinou je snímač otáček nebo kontakt na vodicí desce, případně netěsný konektor. Diagnostika ukáže, zda stačí oprava elektroniky."
+    },
+    {
+      "q": "Musí se nová vodicí deska u 722.6 programovat?",
+      "a": "Ne. Na rozdíl od 7G-Tronic 722.9 se deska u 722.6 neprogramuje. Po opravě se doporučuje provést adaptaci řazení."
+    },
+    {
+      "q": "Je 5G-Tronic v Jeepu nebo SsangYongu stejná jako v Mercedesu?",
+      "a": "Jde o stejnou konstrukční řadu 722.6 / W5A, liší se verze podle točivého momentu, software a některé díly."
+    },
+    {
+      "q": "Kolik oleje se měnívá?",
+      "a": "Při výměně vodicí desky se doplňuje přibližně 5 litrů ATF. Celkové množství při výměně oleje závisí na verzi a postupu."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-hydrodynamicky-automat.svg",
+      "alt": "Schéma principu klasického automatu s hydrodynamickým měničem",
+      "caption": "Zjednodušené schéma principu automatu s měničem (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-5g",
+      "title": "Mercedes-Benz 5G-Tronic transmission",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_5G-Tronic_transmission",
+      "type": "souhrnny",
+      "note": "Výroba 1996–2020, verze W5A podle točivého momentu, použití."
+    },
+    {
+      "id": "febi-conductor",
+      "title": "The Mercedes-Benz conductor plate",
+      "publisher": "febi bilstein, 17. 3. 2021",
+      "url": "https://blog.febi.com/en/the-mercedes-benz-conductor-plate/",
+      "type": "technicky",
+      "note": "Funkce vodicí desky, snímače N2 a N3, průchodka s O-kroužky."
+    },
+    {
+      "id": "autopian-conductor",
+      "title": "Here's what a conductor plate is and why it kills so many Mercedes-Benzes",
+      "publisher": "The Autopian",
+      "url": "https://theautopian.com/heres-what-a-conductor-plate-is-and-why-it-kills-so-many-mercedes-benzes",
+      "type": "odborny",
+      "note": "Nouzový režim, rozdíl 722.6 a 722.9 v programování."
+    }
+  ],
+  "seo": {
+    "title": "Mercedes 5G-Tronic 722.6 – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Pětistupňový automat Mercedes 722.6 ve třídách C, E, ML, Sprinter i v Jeepu a SsangYongu: vodicí deska, snímače otáček, netěsný konektor, nouzový režim. Zdroje a oprava.",
+    "h1": "Mercedes-Benz 5G-Tronic (722.6) – závady, příznaky a oprava",
+    "keywords": [
+      "722.6",
+      "5G-Tronic",
+      "conductor plate 722.6",
+      "Mercedes nouzový režim dvojka",
+      "oprava převodovky Mercedes",
+      "W5A580"
+    ]
+  },
+  "cta": "Jede váš Mercedes jen na dvojku? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "mercedes-7g-tronic-722-9",
+    "zf-6hp",
+    "mercedes-autotronic-722-8"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/mercedes-benz/",
+      "label": "Opravy převodovek Mercedes-Benz"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v převodovce"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

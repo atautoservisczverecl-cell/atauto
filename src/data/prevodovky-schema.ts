@@ -110,20 +110,4 @@ export const transmissionSchema = z.object({
 export type Transmission = z.infer<typeof transmissionSchema> & { slug: string };
 
 // Převodovky, které chceme zpracovat, ale zatím nemají ověřený obsah – na rozcestníku bez odkazu (žádné prázdné URL).
-export const planned: { name: string; codes: string; category: Category }[] = [
-  { name: 'DSG DQ500', codes: '0BH, 0BT', category: 'dsg' },
-  { name: 'Audi Multitronic 0AW', codes: '0AW', category: 'cvt' },
-  { name: 'Ford PowerShift MPS6', codes: '6DCT450', category: 'powershift' },
-  { name: 'Mercedes-Benz 5G-Tronic', codes: '722.6', category: 'mercedes' },
-  { name: 'Mercedes-Benz Autotronic', codes: '722.8', category: 'mercedes' },
-  { name: 'Aisin AW55-50SN / AW55-51SN', codes: '', category: 'aisin' },
-  { name: 'Aisin TF-80SC / TF-81SC', codes: '', category: 'aisin' },
-  { name: 'Aisin TF-60SN (VW 09G)', codes: '09G', category: 'aisin' },
-  { name: 'Jatco JF016E / JF017E', codes: '', category: 'cvt' },
-  { name: 'GM 6T40 / 6T45 / 6T70', codes: '', category: 'ostatni' },
-  { name: 'PSA / Renault AL4 / DP0', codes: '', category: 'ostatni' },
-  { name: 'Renault EDC', codes: '', category: 'renault-edc' },
-  { name: 'Hyundai / Kia 6DCT a 7DCT', codes: '', category: 'hyundai-kia' },
-  { name: 'Toyota / Lexus U660E', codes: 'U660E', category: 'ostatni' },
-  { name: 'Subaru Lineartronic', codes: '', category: 'cvt' },
-];
+export const planned: { name: string; codes: string; category: Category }[] = [];

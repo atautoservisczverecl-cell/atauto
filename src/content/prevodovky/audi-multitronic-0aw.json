@@ -1,0 +1,313 @@
+{
+  "status": "publikovano",
+  "name": "Audi Multitronic 0AW (CVT)",
+  "fullName": "Audi Multitronic 0AW – plynulá převodovka CVT s článkovým řetězem, druhá generace",
+  "codes": [
+    "0AW",
+    "VL381"
+  ],
+  "manufacturer": "Audi",
+  "group": "Volkswagen Group",
+  "category": "cvt",
+  "construction": "cvt",
+  "gears": "plynulá změna převodu (CVT), simulace 8 stupňů v manuálním režimu",
+  "clutch": "lamelové spojky pro jízdu vpřed a vzad (bez měniče)",
+  "years": "2007–2016 (vývoj ukončen 2014)",
+  "summary": "Poslední generace bezstupňové převodovky Audi pro vozy s pohonem předních kol – A4 B8, A5, A6 C7 a A7. Oproti starší 01J snese až 400 Nm. Popisujeme typické závady snímačů a řídicí jednotky, příznaky a možnosti opravy.",
+  "intro": "**Multitronic 0AW** je druhá generace plynulé převodovky Audi. Výrobce ji nasazoval od roku **2007** jako náhradu za starší typy **01J** a **0AN**. Je dimenzovaná na točivý moment až **400 Nm** a v manuálním režimu simuluje osm stupňů. Používala se výhradně s **pohonem předních kol** a podélně uloženým motorem.\n\nV roce **2014** Audi oznámilo, že vývoj Multitronicu končí a nahradí jej sedmistupňová dvouspojková převodovka S tronic (od A4 B9). Na silnicích je ale vozů s 0AW stále hodně. Závady 01J popisujeme na [samostatné stránce](/problematicke-automaticke-prevodovky/audi-multitronic-01j/).",
+  "principle": "Převod se mění plynule: **článkový ocelový řetěz** obíhá mezi dvěma páry kuželových řemenic a hydraulika mění jejich rozevření. K rozjezdu neslouží měnič točivého momentu, ale **lamelové spojky** pro jízdu vpřed a vzad, řízené elektronicky.\n\nŘídicí jednotka (u 0AW typ **VL381**) je umístěna uvnitř převodovky a obsahuje i snímače otáček. Je proto vystavena teplotě oleje a jeho stavu, což u Multitroniců patří k hlavním příčinám poruch elektroniky.",
+  "specs": [
+    {
+      "label": "Začátek nasazení",
+      "value": "2007",
+      "source": "actronics-mt"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "400 Nm",
+      "source": "wiki-multitronic"
+    },
+    {
+      "label": "Převod výkonu",
+      "value": "článkový řetěz mezi kuželovými řemenicemi",
+      "source": "wiki-multitronic"
+    },
+    {
+      "label": "Rozjezdový prvek",
+      "value": "lamelová spojka (bez měniče)",
+      "source": "wiki-multitronic"
+    },
+    {
+      "label": "Pohon",
+      "value": "jen přední kola",
+      "source": "autocz-2014"
+    },
+    {
+      "label": "Řídicí jednotka",
+      "value": "VL381, uvnitř převodovky",
+      "source": "actronics-mt"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Audi",
+      "model": "A4, A4 Avant",
+      "gen": "B8",
+      "years": "2007–2015",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "actronics-mt"
+    },
+    {
+      "make": "Audi",
+      "model": "A5 Sportback, A5 Cabriolet",
+      "gen": "8T/8F",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "wiki-multitronic"
+    },
+    {
+      "make": "Audi",
+      "model": "A6, A6 Avant",
+      "gen": "C6 (pozdní), C7",
+      "years": "do 2016",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "actronics-mt"
+    },
+    {
+      "make": "Audi",
+      "model": "A7 Sportback",
+      "gen": "C7",
+      "years": "do 2014",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "actronics-mt"
+    },
+    {
+      "make": "SEAT",
+      "model": "Exeo",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "2.0 TSI",
+      "drive": "přední",
+      "source": "wiki-multitronic"
+    }
+  ],
+  "carsNote": "Verze s pohonem quattro měly vždy jinou převodovku (Tiptronic nebo S tronic). Přechod mezi 01J, 0AN a 0AW neprobíhal u všech modelů současně – typ převodovky ověříme podle VIN nebo štítku.",
+  "faults": [
+    {
+      "title": "Závada snímačů otáček v řídicí jednotce",
+      "area": "elektronika",
+      "text": "Specializované opravny a odborný tisk uvádějí u Multitroniců typické chybové kódy **P0722 / 17106** a **P171E / P171F**, které ukazují na **snímač otáček**. Snímače jsou součástí řídicí jednotky uvnitř převodovky, takže oprava znamená zásah do jednotky nebo její výměnu.",
+      "basis": "servisni",
+      "sources": [
+        "actronics-mt",
+        "ams-multitronic"
+      ]
+    },
+    {
+      "title": "Poškození řídicí jednotky teplem a olejem",
+      "area": "elektronika",
+      "text": "Řídicí jednotka pracuje v oleji převodovky. Přehřátý nebo zestárlý olej ji může poškodit; tento problém se týkal hlavně starších 01J a 0AN, u 0AW s jednotkou VL381 jej zdroje popisují jako méně častý. Projevuje se blikajícím ukazatelem **PRNDS**, nouzovým režimem nebo nemožností zařadit zpátečku.",
+      "basis": "servisni",
+      "sources": [
+        "wiki-multitronic"
+      ]
+    },
+    {
+      "title": "Chvění při rozjezdu",
+      "area": "spojky",
+      "text": "Typickým příznakem opotřebení nebo špatné adaptace rozjezdové spojky je **chvění a cukání při rozjezdu** a zrychlování. Pomoci může výměna oleje a adaptace, při opotřebení lamel je nutná oprava.",
+      "basis": "servisni",
+      "sources": [
+        "wiki-multitronic"
+      ]
+    },
+    {
+      "title": "Opotřebení řetězu a řemenic",
+      "area": "mechanika",
+      "text": "Při dlouhodobém provozu s nevyhovujícím olejem nebo při přetěžování se opotřebovává řetěz a povrch řemenic. Projevuje se hlukem a prokluzem. Rozsah poškození lze spolehlivě posoudit až po demontáži.",
+      "basis": "obecne",
+      "sources": []
+    },
+    {
+      "title": "Stárnutí oleje",
+      "area": "olej",
+      "text": "Plynulé převodovky jsou citlivé na stav oleje. Používejte jen olej předepsaný Audi a nenechávejte převodovku bez výměny po celou dobu životnosti vozu, i když to servisní plán nevyžaduje.",
+      "basis": "obecne",
+      "sources": []
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Chvění při rozjezdu",
+      "text": "Vibrace nebo cukání při rozjezdu a pomalém zrychlování.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz a snížený záběr",
+      "text": "Otáčky rostou, ale vůz zrychluje hůř.",
+      "icon": "slip"
+    },
+    {
+      "title": "Hučení nebo vytí",
+      "text": "Hluk z převodovky, který sílí se zatížením nebo rychlostí.",
+      "icon": "noise"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Omezený výkon, rozsvícená kontrolka nebo hlášení převodovky.",
+      "icon": "warn"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Potíže po zahřátí",
+      "text": "Převodovka jede za studena dobře, po zahřátí se objeví závada.",
+      "icon": "gear"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (otáčky řemenic, tlaky, teplota oleje) a jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje CVT",
+      "text": "Výměna předepsaného oleje a filtrů podle údajů výrobce, kontrola hladiny při správné teplotě."
+    },
+    {
+      "title": "Software a adaptace",
+      "text": "Ověření aktuálního softwaru a provedení adaptací po opravě."
+    },
+    {
+      "title": "Oprava řízení a hydrauliky",
+      "text": "Výměna vadných snímačů, ventilů nebo řídicí jednotky, oprava hydraulického bloku."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při opotřebení řemene či řetězu, řemenic nebo ložisek rozebrání a výměna dílů."
+    }
+  ],
+  "advice": [
+    "Při blikajícím PRNDS nechte nejprve načíst chybové kódy – často jde o elektroniku, ne o mechaniku.",
+    "Olej měňte pravidelně a jen podle specifikace Audi pro Multitronic.",
+    "Chvění při rozjezdu neodkládejte, opotřebení spojky se zhoršuje.",
+    "Při koupi ojetého vozu s Multitronicem nechte vyčíst paměť chyb převodovky.",
+    "Typ převodovky (01J, 0AN nebo 0AW) ověřte podle VIN – liší se díly i řídicí jednotky."
+  ],
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi Multitronicem 01J a 0AW?",
+      "a": "0AW je novější generace z roku 2007 s vyšší kapacitou (až 400 Nm) a novou řídicí jednotkou VL381. 01J se vyráběla od roku 1999 pro točivý moment kolem 310–330 Nm."
+    },
+    {
+      "q": "Co znamená blikající PRNDS?",
+      "a": "Řídicí jednotka zjistila závadu a převodovka může přejít do nouzového režimu. Častou příčinou je snímač otáček nebo řídicí jednotka. Přesnou příčinu určí diagnostika."
+    },
+    {
+      "q": "Má Multitronic 0AW měnič točivého momentu?",
+      "a": "Ne. K rozjezdu slouží lamelová spojka, plynulou změnu převodu zajišťuje článkový řetěz mezi kuželovými řemenicemi."
+    },
+    {
+      "q": "Proč Audi Multitronic ukončilo?",
+      "a": "V roce 2014 Audi oznámilo ukončení vývoje a přechod na sedmistupňovou dvouspojkovou převodovku S tronic, poprvé u A4 B9."
+    },
+    {
+      "q": "Lze řídicí jednotku Multitronicu opravit?",
+      "a": "Závady snímačů a elektroniky lze často řešit opravou nebo výměnou jednotky s nutným kódováním. Rozhodne diagnostika."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-cvt-variator.svg",
+      "alt": "Schéma principu plynulé převodovky CVT s řemenicemi",
+      "caption": "Zjednodušené schéma principu plynulé převodovky CVT (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-multitronic",
+      "title": "Multitronic",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Multitronic",
+      "type": "souhrnny",
+      "note": "Konstrukce, kapacita 01J a 0AW, příznaky závad, ukončení výroby."
+    },
+    {
+      "id": "actronics-mt",
+      "title": "Audi Multitronic: what are the differences and what can go wrong?",
+      "publisher": "Actronics (opravna řídicích jednotek)",
+      "url": "https://www.actronics.co.uk/news/audi-multitronic-what-are-the-differences-and-what-can-go-wrong",
+      "type": "technicky",
+      "note": "Generace 01J, 0AN, 0AW, řídicí jednotka VL381, chybové kódy."
+    },
+    {
+      "id": "ams-multitronic",
+      "title": "Fehlercodes vor dem Kauf prüfen: Audi A6 Multitronic Ratgeber",
+      "publisher": "auto motor und sport",
+      "url": "https://www.auto-motor-und-sport.de/mittelklasse/gebrauchtwagen/fehlercodes-vor-dem-kauf-pruefen-audi-a6-multitronic-ratgeber/",
+      "type": "odborny",
+      "note": "Chybové kódy snímačů otáček, kapacity generací."
+    },
+    {
+      "id": "autocz-2014",
+      "title": "Audi definitivně končí s bezestupňovou převodovkou Multitronic",
+      "publisher": "Auto.cz, 24. 7. 2014",
+      "url": "https://www.auto.cz/audi-definitivne-konci-s-bezestupnovou-prevodovkou-multitronic-82272",
+      "type": "odborny",
+      "note": "Ukončení vývoje, pohon jen předních kol."
+    }
+  ],
+  "seo": {
+    "title": "Audi Multitronic 0AW – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "CVT Multitronic 0AW v Audi A4 B8, A5, A6 C7 a A7: blikající PRNDS, snímače otáček, chvění při rozjezdu. Příznaky, ověřené zdroje a oprava převodovky.",
+    "h1": "Audi Multitronic 0AW (CVT) – závady, příznaky a oprava",
+    "keywords": [
+      "Multitronic 0AW",
+      "Audi A4 B8 multitronic",
+      "Audi A6 C7 multitronic",
+      "blikající PRNDS",
+      "P0722 Audi",
+      "oprava multitronic"
+    ]
+  },
+  "cta": "Bliká vám PRNDS nebo Multitronic cuká? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "audi-multitronic-01j",
+    "audi-s-tronic-dl501",
+    "jatco-jf011e"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/typy-prevodovek/cvt/",
+      "label": "Převodovky CVT"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v převodovce"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

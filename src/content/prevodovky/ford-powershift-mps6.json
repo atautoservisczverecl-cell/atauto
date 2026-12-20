@@ -1,0 +1,330 @@
+{
+  "status": "publikovano",
+  "name": "Ford PowerShift MPS6 (6DCT450)",
+  "fullName": "Ford PowerShift MPS6 / Getrag 6DCT450 – šestistupňová dvouspojková převodovka s mokrými spojkami",
+  "codes": [
+    "MPS6",
+    "6DCT450",
+    "MPS6i",
+    "6DCT451"
+  ],
+  "manufacturer": "Getrag Ford Transmissions",
+  "group": "Ford, Volvo",
+  "category": "powershift",
+  "construction": "dct",
+  "gears": "6 stupňů",
+  "clutch": "dvě mokré lamelové spojky",
+  "years": "od roku 2007/2008",
+  "summary": "Mokrá dvouspojková převodovka Getrag pro motory do 450 Nm ve Fordech Focus, C-Max, Mondeo, S-Max, Galaxy, Kuga a ve Volvech. Nezaměňovat se suchou DPS6 z Fiesty a Focusu. Typické jsou závady tlumičů spojky, zanesení mechatroniky a netěsnosti.",
+  "intro": "**MPS6** (u výrobce **Getrag 6DCT450**) je šestistupňová dvouspojková převodovka s **mokrými spojkami**. Vyráběla ji společnost Getrag Ford Transmissions pro silnější benzinové a naftové motory do 2,5 litru. Nasazovala se od let 2007–2008 ve Fordech, Volvech a krátce i ve vozech Chrysler a Dodge. Od roku 2014 ji postupně nahradila modernizovaná verze **MPS6i (6DCT451)**.\n\nPozor na záměnu: problémy, kvůli kterým Ford v USA a Austrálii řešil hromadné žaloby, se týkaly **suché** převodovky **DPS6** z Fiesty a Focusu. Tu popisujeme na [samostatné stránce](/problematicke-automaticke-prevodovky/ford-powershift-dps6/). MPS6 je jiná konstrukce s mokrými spojkami a jinými slabinami.",
+  "principle": "Jedna spojka přenáší výkon na liché stupně, druhá na sudé a zpátečku. Předřazení dalšího stupně a přepnutí spojek umožňuje řazení bez přerušení tahu.\n\nSpojky jsou **mokré** – pracují v oleji, který je chladí a maže. Řazení a spojky ovládá elektrohydraulická jednotka (mechatronika) se solenoidy. Převodovka má dva filtry oleje, hrubý a jemný; oba je nutné při servisu měnit.",
+  "specs": [
+    {
+      "label": "Počet stupňů",
+      "value": "6 vpřed + zpátečka",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "450 Nm",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "label": "Spojky",
+      "value": "dvě mokré lamelové spojky",
+      "source": "wiki-powershift"
+    },
+    {
+      "label": "Pohon",
+      "value": "přední kola nebo všechna kola",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "label": "Olej",
+      "value": "Ford BO-DC (WSS-M2C936-A), cca 7,3 l",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "label": "Nástupce",
+      "value": "MPS6i / 6DCT451 od roku 2014",
+      "source": "gearboxlist-mps6"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Ford",
+      "model": "Focus, Focus ST",
+      "gen": "2. a 3. generace",
+      "years": "2008–2018",
+      "engines": "silnější benziny a 2.0 TDCi",
+      "drive": "přední",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "make": "Ford",
+      "model": "C-Max, Grand C-Max",
+      "gen": "1. a 2. generace",
+      "years": "2008–2015",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "make": "Ford",
+      "model": "Mondeo",
+      "gen": "4. a 5. generace",
+      "years": "2010–2019",
+      "engines": "2.0 EcoBoost, 2.0 TDCi",
+      "drive": "přední / AWD",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "make": "Ford",
+      "model": "S-Max, Galaxy",
+      "gen": "1. až 3. generace",
+      "years": "2010–2019",
+      "engines": "2.0 EcoBoost, 2.0 TDCi",
+      "drive": "přední / AWD",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "make": "Ford",
+      "model": "Kuga, Edge, Tourneo Connect",
+      "gen": "podle modelu",
+      "years": "2010–2018",
+      "engines": "vybrané motory",
+      "drive": "přední / AWD",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "make": "Volvo",
+      "model": "C30, S40, V50, C70, S60, V60, S80, V70, XC60",
+      "gen": "podle modelu",
+      "years": "2008–2015",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "gearboxlist-mps6"
+    },
+    {
+      "make": "Dodge, Chrysler",
+      "model": "Journey, Avenger, Sebring",
+      "gen": "",
+      "years": "2007–2010",
+      "engines": "naftové motory pro Evropu",
+      "drive": "přední",
+      "source": "gearboxlist-6dct450"
+    }
+  ],
+  "carsNote": "Uvedené modely se vyráběly i s jinými převodovkami (manuál, klasický automat, suchá DPS6). Údaje pocházejí z technických přehledů a **nejsou úplné**. Typ převodovky ověříme podle VIN nebo štítku.",
+  "faults": [
+    {
+      "title": "Únava tlumičových pružin spojky a rozpad plastových dílů",
+      "area": "spojky",
+      "text": "Technický přehled popisuje **povolení tlumičových pružin** ve spojkovém paketu, které se projevuje cukáním při řazení. Rozpadající se plastové držáky pružin pak posílají úlomky do olejového okruhu.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-mps6"
+      ]
+    },
+    {
+      "title": "Zanesení mechatroniky otěrem spojek",
+      "area": "mechatronika",
+      "text": "Otěr z mokrých spojek zanáší kanálky hydraulického bloku a solenoidy. Řazení se stává **tvrdým a nepřesným**. Zdroje zdůrazňují nutnost měnit při servisu oba filtry, hrubý i jemný.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-mps6",
+        "gearboxlist-6dct450"
+      ]
+    },
+    {
+      "title": "Prasklé plastové koncovky řadicích vidliček",
+      "area": "mechanika",
+      "text": "Plastové koncovky řadicích vidliček mohou **prasknout**, typicky při prudkých rozjezdech. Úlomky mohou v krajním případě převodovku zablokovat.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-mps6",
+        "gearboxlist-6dct450"
+      ]
+    },
+    {
+      "title": "Netěsnosti a snímače",
+      "area": "tesneni",
+      "text": "Mezi dalšími popisovanými závadami jsou **netěsnosti víka**, porucha **snímače otáček vstupní hřídele** a u vysokých nájezdů opotřebení ložiska vstupní hřídele (vibrace).",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-mps6"
+      ]
+    },
+    {
+      "title": "Rychlé opotřebení spojkového paketu",
+      "area": "spojky",
+      "text": "Při častých rozjezdech pod plným zatížením a jízdě v koloně se spojky opotřebovávají rychleji. Projevuje se prokluzem, cukáním a hlášením poruchy.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-6dct450"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Cukání při rozjezdu",
+      "text": "Škubání nebo nerovnoměrný záběr spojky při rozjezdu a pomalé jízdě.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Ztráta lichých nebo sudých stupňů",
+      "text": "Převodovka přestane řadit polovinu převodů nebo zůstane v jednom stupni.",
+      "icon": "gear"
+    },
+    {
+      "title": "Tvrdé nebo zpožděné řazení",
+      "text": "Rázy při změně stupně, prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Omezená jízda, hlášení poruchy převodovky na displeji.",
+      "icon": "warn"
+    },
+    {
+      "title": "Hluk z převodovky",
+      "text": "Hučení, klepání nebo cvakání, které se mění s rychlostí.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy pod vozem nebo na skříni převodovky.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, teploty a prokluz spojek, polohy řadicích vidliček) a jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje a filtrů",
+      "text": "Výměna oleje dvouspojkové části i převodové části (je-li oddělená) a filtrů podle předpisu výrobce."
+    },
+    {
+      "title": "Oprava mechatroniky",
+      "text": "Diagnostika a oprava řídicí jednotky, snímačů a ventilů, případně výměna s nutným nastavením."
+    },
+    {
+      "title": "Výměna dvojspojky",
+      "text": "Výměna spojkového paketu se základním nastavením a adaptací."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, kontrola ložisek, synchronizace a ozubení, výměna opotřebených dílů."
+    }
+  ],
+  "advice": [
+    "Při servisu oleje trvejte na výměně obou filtrů převodovky.",
+    "Cukání při řazení nechte prověřit včas – úlomky z tlumičů spojky poškozují hydrauliku.",
+    "Vyhněte se prudkým rozjezdům s protáčením kol.",
+    "Ověřte si, zda máte mokrou MPS6, nebo suchou DPS6 – mají jiné závady i postup opravy.",
+    "Používejte jen olej podle specifikace Ford pro tuto převodovku."
+  ],
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi PowerShift DPS6 a MPS6?",
+      "a": "DPS6 má suché spojky a používala se v menších vozech (Fiesta, Focus s menšími motory). MPS6 má mokré spojky v oleji a je určena pro silnější motory do 450 Nm. Hromadné žaloby v zámoří se týkaly DPS6."
+    },
+    {
+      "q": "Týká se MPS6 nějaká svolávací akce?",
+      "a": "Při přípravě této stránky jsme nedohledali svolávací akci zaměřenou na mokrou MPS6. Pokud ji výrobce vyhlásí, informaci doplníme. Stav vašeho vozu ověří autorizovaný servis podle VIN."
+    },
+    {
+      "q": "Jak často měnit olej v MPS6?",
+      "a": "Technický přehled uvádí orientačně 60 000 km. Vždy se řiďte údaji výrobce pro konkrétní vůz a při výměně oleje měňte i oba filtry."
+    },
+    {
+      "q": "Je MPS6 ve Volvu stejná jako ve Fordu?",
+      "a": "Ano, jde o stejnou konstrukci Getrag 6DCT450, liší se software a některé díly podle vozu."
+    },
+    {
+      "q": "Dá se MPS6 opravit, nebo jen vyměnit?",
+      "a": "Většinu závad – spojky, mechatroniku, snímače, těsnění – lze opravit. Rozhoduje diagnostika a stav dílů po demontáži."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-dvouspojkova-prevodovka.svg",
+      "alt": "Schéma principu dvouspojkové převodovky",
+      "caption": "Zjednodušené schéma principu dvouspojkové převodovky (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-powershift",
+      "title": "Ford PowerShift transmission",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Powershift",
+      "type": "souhrnny",
+      "note": "Rozdíl mezi suchou DPS6 a mokrou MPS6, žaloby týkající se DPS6."
+    },
+    {
+      "id": "gearboxlist-mps6",
+      "title": "Ford MPS6 – technical data, problems",
+      "publisher": "Gearboxlist.com",
+      "url": "https://gearboxlist.com/ford/mps6/",
+      "type": "souhrnny",
+      "note": "Kapacita, olej, nástupce, vozy, typické závady."
+    },
+    {
+      "id": "gearboxlist-6dct450",
+      "title": "Getrag 6DCT450 – technical data, problems",
+      "publisher": "Gearboxlist.com",
+      "url": "https://gearboxlist.com/getrag/6dct450/",
+      "type": "souhrnny",
+      "note": "Dva filtry, opotřebení spojek, vozy Chrysler a Dodge."
+    }
+  ],
+  "seo": {
+    "title": "Ford PowerShift MPS6 (6DCT450) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Mokrá dvouspojková převodovka MPS6 / 6DCT450 ve Fordech Focus, Mondeo, S-Max, Kuga a ve Volvech: tlumiče spojky, mechatronika, řadicí vidličky. Zdroje a oprava.",
+    "h1": "Ford PowerShift MPS6 (6DCT450) – závady, příznaky a oprava",
+    "keywords": [
+      "MPS6",
+      "6DCT450",
+      "PowerShift Mondeo",
+      "PowerShift S-Max",
+      "Volvo Powershift",
+      "oprava PowerShift MPS6"
+    ]
+  },
+  "cta": "Cuká vaše PowerShift MPS6 při řazení? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "ford-powershift-dps6",
+    "dsg-dq250",
+    "renault-edc"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/ford-powershift/",
+      "label": "Opravy převodovek Ford PowerShift"
+    },
+    {
+      "href": "/oprava-mechatroniky/",
+      "label": "Oprava mechatroniky"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

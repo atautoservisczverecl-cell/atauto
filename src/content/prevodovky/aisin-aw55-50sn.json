@@ -1,0 +1,289 @@
+{
+  "status": "publikovano",
+  "name": "Aisin AW55-50SN / AW55-51SN",
+  "fullName": "Aisin AW55-50SN / AW55-51SN – pětistupňový automat pro vozy s pohonem předních kol",
+  "codes": [
+    "AW55-50SN",
+    "AW55-51SN",
+    "AF23",
+    "AF33",
+    "RE5F22A"
+  ],
+  "manufacturer": "Aisin AW",
+  "group": "Aisin (Toyota)",
+  "category": "aisin",
+  "construction": "at",
+  "gears": "5 stupňů",
+  "clutch": "hydrodynamický měnič s přemosťovací spojkou",
+  "years": "od roku 2002",
+  "summary": "Pětistupňový automat Aisin pro vozy s příčně uloženým motorem – Volvo, Opel, Saab, Renault, Nissan a další. Typické jsou závady hydraulického bloku a solenoidů, tvrdé nebo zpožděné zařazení a u Volva „ráz“ při rozjezdu řešený aktualizací softwaru.",
+  "intro": "**AW55-50SN** a silnější **AW55-51SN** jsou pětistupňové automatické převodovky japonského výrobce **Aisin AW** pro vozy s příčně uloženým motorem. Wikipedie uvádí nasazení od roku **2002**. Převodovka nese podle výrobce vozu různá označení – **AF23** a **AF33** u vozů GM (Opel, Saab), **RE5F22A** u Nissanu.\n\nPodle technických materiálů se stejně koncipovaný hydraulický blok používá ve vozech **GM, Volvo, Saturn, Nissan, Saab, Opel a Renault**.",
+  "principle": "Převodovka má planetová soukolí, lamelové spojky a brzdy ovládané hydraulikou. Výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení řídí elektronika pomocí **spínacích solenoidů** a tří **lineárních solenoidů** (SLT, SLS, SLU), které plynule regulují tlak. Na přesné funkci hydraulického bloku a solenoidů závisí kvalita řazení i zařazení D a R.",
+  "specs": [
+    {
+      "label": "Počet stupňů",
+      "value": "5 vpřed + zpátečka",
+      "source": "wiki-aisin"
+    },
+    {
+      "label": "Uložení",
+      "value": "příčně (pohon předních nebo všech kol)",
+      "source": "wiki-aisin"
+    },
+    {
+      "label": "Nasazení",
+      "value": "od roku 2002",
+      "source": "wiki-aisin"
+    },
+    {
+      "label": "Lineární solenoidy",
+      "value": "SLT (hlavní tlak), SLS, SLU (řazení 1–2, přemostění měniče)",
+      "source": "sonnax-aw55"
+    },
+    {
+      "label": "Další označení",
+      "value": "AF23, AF33 (GM), RE5F22A (Nissan)",
+      "source": "sonnax-aw55"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Volvo",
+      "model": "vybrané modely",
+      "gen": "",
+      "years": "od 2002 podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední / AWD",
+      "source": "sonnax-aw55"
+    },
+    {
+      "make": "Opel, Saab, Saturn (GM)",
+      "model": "vybrané modely (označení AF23, AF33)",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "sonnax-aw55"
+    },
+    {
+      "make": "Renault, Nissan",
+      "model": "vybrané modely",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "sonnax-aw55"
+    }
+  ],
+  "carsNote": "Materiály výrobce dílů uvádějí použití ve vozech GM, Volvo, Saturn, Nissan, Saab, Opel a Renault; přesný seznam modelů **není úplný**. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
+  "faults": [
+    {
+      "title": "Opotřebení hydraulického bloku",
+      "area": "hydraulika",
+      "text": "Specializovaný výrobce dílů uvádí, že **hydraulický blok je příčinou většiny potíží** této převodovky. Typicky se opotřebovává otvor modulačního ventilu (vyleštěná plocha), což mění tlaky a kvalitu řazení.",
+      "basis": "servisni",
+      "sources": [
+        "sonnax-aw55"
+      ]
+    },
+    {
+      "title": "Solenoid SLT a tvrdé nebo zpožděné zařazení",
+      "area": "hydraulika",
+      "text": "Lineární solenoid **SLT** řídí hlavní tlak. Při nízkém tlaku se zpožďuje zařazení z N do D, při vysokém je **tvrdé zařazení R i D**. Solenoidy lze kontrolovat měřením odporu a tlaků.",
+      "basis": "servisni",
+      "sources": [
+        "sonnax-aw55"
+      ]
+    },
+    {
+      "title": "Ráz při rozjezdu u Volva (software)",
+      "area": "software",
+      "text": "U některých Volv s AW55-50SN se objevoval **ráz („neutral bang“) při rozjezdu** po rychlém přidání plynu. Odborný časopis uvádí jako příčinu software řídicí jednotky převodovky a jako nápravu **aktualizaci softwaru** v autorizovaném servisu Volvo.",
+      "basis": "servisni",
+      "sources": [
+        "td-aw55"
+      ]
+    },
+    {
+      "title": "Tvrdý ráz při zařazení zpátečky po opravě",
+      "area": "mechanika",
+      "text": "Při opravách se objevuje tvrdé zařazení R. Odborný článek popisuje příčinu v **nesprávné tloušťce lamel spojky C2** – pro vozy do roku 2004 a od roku 2005 se lamely liší. Montáž nesprávných dílů způsobí příliš malou vůli.",
+      "basis": "servisni",
+      "sources": [
+        "vsp-aw55"
+      ]
+    },
+    {
+      "title": "Stárnutí oleje",
+      "area": "olej",
+      "text": "Opotřebený olej urychluje opotřebení hydraulického bloku a solenoidů. Pravidelná výměna oleje prodlužuje životnost převodovky.",
+      "basis": "obecne",
+      "sources": []
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Tvrdé řazení",
+      "text": "Rázy při přeřazování nebo při zařazení D a R.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz",
+      "text": "Otáčky při řazení vyskočí, převodovka „protáčí“.",
+      "icon": "slip"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R, hlavně za studena.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka drží jen jeden vyšší stupeň, rozsvítí se kontrolka.",
+      "icon": "warn"
+    },
+    {
+      "title": "Chvění při ustálené jízdě",
+      "text": "Vibrace při mírném plynu, často spojené s přemostěním měniče.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy na skříni, u konektoru nebo pod vozem.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, prokluz, teplota oleje), kontrola hladiny a stavu oleje, jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje",
+      "text": "Výměna předepsaného oleje a filtru, kontrola nečistot v oleji a na magnetech."
+    },
+    {
+      "title": "Oprava hydraulického bloku",
+      "text": "Čištění, výměna opotřebených ventilů a solenoidů, oprava vyběhaných otvorů."
+    },
+    {
+      "title": "Oprava elektroniky",
+      "text": "Výměna snímačů, kabeláže nebo řídicí jednotky, aktualizace softwaru a adaptace."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, výměna lamel, těsnění, pouzder a dalších opotřebených dílů, případně oprava měniče."
+    }
+  ],
+  "advice": [
+    "Při tvrdém zařazení D nebo R nechte změřit tlaky a zkontrolovat solenoidy, ne jen vyměnit olej.",
+    "U Volva ověřte, zda má řídicí jednotka převodovky aktuální software.",
+    "Po opravě hydrauliky nebo výměně převodovky je nutná adaptace řazení.",
+    "Olej měňte pravidelně a jen podle specifikace výrobce vozu."
+  ],
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi AW55-50SN a AW55-51SN?",
+      "a": "Jde o stejnou konstrukční řadu; verze 51SN je určena pro vyšší zatížení. Díly se mohou lišit, proto převodovku ověřujeme podle štítku."
+    },
+    {
+      "q": "Volvo při rozjezdu udělá ráz. Je to porucha převodovky?",
+      "a": "Nemusí. U některých Volv šlo o software řídicí jednotky převodovky, který Volvo řešilo aktualizací. Ověříme to diagnostikou."
+    },
+    {
+      "q": "Je AF33 v Opelu stejná převodovka?",
+      "a": "Ano, AF33 je označení GM pro převodovku Aisin řady 55-50SN."
+    },
+    {
+      "q": "Dá se převodovka opravit bez výměny?",
+      "a": "Ano. Nejčastěji se opravuje hydraulický blok a solenoidy. Při opotřebení lamel je nutná repase."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-hydrodynamicky-automat.svg",
+      "alt": "Schéma principu klasického automatu s hydrodynamickým měničem",
+      "caption": "Zjednodušené schéma principu automatu s měničem (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-aisin",
+      "title": "List of Aisin transmissions",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Aisin_transmissions",
+      "type": "souhrnny",
+      "note": "Řada 55-50SN / RE5F22A / AF33-5, nasazení od 2002."
+    },
+    {
+      "id": "sonnax-aw55",
+      "title": "Adapting to the Aisin Warner 55-50SN valve body",
+      "publisher": "Sonnax, 26. 10. 2008",
+      "url": "https://www.sonnax.com/articles/209-aw-55-50-af23-33-diagnosis-and-valve-body-information",
+      "type": "technicky",
+      "note": "Hydraulický blok, solenoidy SLT/SLS/SLU, použití ve vozech."
+    },
+    {
+      "id": "td-aw55",
+      "title": "AW55-50SN – neutral bang on takeoff (Volvo)",
+      "publisher": "Transmission Digest, 8/2006",
+      "url": "https://www.transmissiondigest.com/?p=10543",
+      "type": "odborny",
+      "note": "Ráz při rozjezdu u Volva, aktualizace softwaru TCM."
+    },
+    {
+      "id": "vsp-aw55",
+      "title": "AW55-50SN harsh or delayed bump reverse engagement",
+      "publisher": "Vehicle Service Pros, 2. 9. 2014",
+      "url": "https://vehicleservicepros.com/service-repair/underhood/article/21185691/aw55-50sn-harsh-or-delayed-bump-reverse-engagement",
+      "type": "odborny",
+      "note": "Tvrdé zařazení R, tloušťka lamel spojky C2."
+    }
+  ],
+  "seo": {
+    "title": "Aisin AW55-50SN / AF33 – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Pětistupňový automat Aisin AW55-50SN / AW55-51SN (AF23, AF33) ve Volvu, Opelu, Saabu a Renaultu: hydraulický blok, solenoidy, tvrdé zařazení, software. Zdroje a oprava.",
+    "h1": "Aisin AW55-50SN / AW55-51SN – závady, příznaky a oprava",
+    "keywords": [
+      "AW55-50SN",
+      "AW55-51SN",
+      "AF33",
+      "Volvo automat závada",
+      "Opel Vectra automat",
+      "oprava převodovky Aisin"
+    ]
+  },
+  "cta": "Řadí vaše Volvo nebo Opel tvrdě? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "aisin-tf-80sc",
+    "aisin-tf-60sn-09g",
+    "zf-6hp"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/aisin/",
+      "label": "Opravy převodovek Aisin"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v převodovce"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

@@ -1,0 +1,314 @@
+{
+  "status": "publikovano",
+  "name": "GM 6T40 / 6T45 / 6T70",
+  "fullName": "GM Hydra-Matic 6T40 / 6T45 / 6T70 – šestistupňové automaty pro vozy s příčně uloženým motorem",
+  "codes": [
+    "6T40",
+    "6T45",
+    "6T50",
+    "6T70",
+    "MH8",
+    "MH7",
+    "MHC"
+  ],
+  "manufacturer": "General Motors",
+  "group": "GM (Opel, Chevrolet)",
+  "category": "ostatni",
+  "construction": "at",
+  "gears": "6 stupňů",
+  "clutch": "hydrodynamický měnič s přemosťovací spojkou",
+  "years": "od roku 2008",
+  "summary": "Šestistupňové automaty GM v Opel Astra J, Zafira C, Insignia, Mokka, Antara a v Chevroletech Cruze, Orlando, Captiva a Malibu. Typickou závadou je prasklá vlnitá podložka spojky 3-5-R, kterou GM popsal v technickém bulletinu. Popisujeme příznaky a opravu.",
+  "intro": "**6T40** a silnější **6T45** jsou šestistupňové automatické převodovky **General Motors** (Hydra-Matic) pro vozy s příčně uloženým motorem. Poprvé se objevily v roce **2008** v Chevroletu Malibu. Konstrukčně vycházejí z větší **6T70/6T75**, kterou GM vyvinul společně s Fordem (u Fordu 6F).\n\nV Evropě je najdete hlavně v **Opelech** (Astra J, Zafira C, Insignia, Mokka, Antara) a **Chevroletech** (Cruze, Orlando, Captiva). Ve stejných vozech se převodovky nazývají podle kódu RPO, například **MH8** (6T40) nebo **MH7** (6T45).",
+  "principle": "Převodovka má planetová soukolí a lamelové spojky ovládané hydraulikou. Výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou. Řídicí jednotka převodovky (TCM) je spojena se solenoidy v hydraulickém bloku.\n\nJednou z klíčových částí je **spojka 3-5-R**, která se zapíná pro 3. a 5. stupeň a pro zpátečku. Její píst dosedá na **vlnitou (pružnou) podložku** – při jejím prasknutí převodovka ztratí právě tyto stupně.",
+  "specs": [
+    {
+      "label": "Počet stupňů",
+      "value": "6 vpřed + zpátečka",
+      "source": "wiki-6t"
+    },
+    {
+      "label": "Uvedení",
+      "value": "2008, Chevrolet Malibu 2.4",
+      "source": "wiki-6t"
+    },
+    {
+      "label": "Max. točivý moment (6T40)",
+      "value": "přibližně 240 Nm",
+      "source": "gearboxlist-6t40"
+    },
+    {
+      "label": "Olej",
+      "value": "DEXRON VI, celkem cca 8,2 l",
+      "source": "gearboxlist-6t40"
+    },
+    {
+      "label": "Kódy RPO",
+      "value": "MH8 (6T40), MH7 (6T45), MHC a další",
+      "source": "gm-pi0780a"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Opel",
+      "model": "Astra",
+      "gen": "J",
+      "years": "2009–2018",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "gearboxlist-6t40"
+    },
+    {
+      "make": "Opel",
+      "model": "Zafira",
+      "gen": "C",
+      "years": "2011–2019",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "gearboxlist-6t40"
+    },
+    {
+      "make": "Opel",
+      "model": "Insignia",
+      "gen": "A, B",
+      "years": "podle modelu",
+      "engines": "vybrané motory, mj. 1.6 CDTi",
+      "drive": "přední",
+      "source": "wiki-6t"
+    },
+    {
+      "make": "Opel",
+      "model": "Mokka, Antara",
+      "gen": "A",
+      "years": "2010–2019 podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední / AWD",
+      "source": "gearboxlist-6t40"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze, Orlando, Captiva",
+      "gen": "",
+      "years": "2008–2018 podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední / AWD",
+      "source": "gearboxlist-6t40"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Malibu, Equinox",
+      "gen": "",
+      "years": "2008–2018 podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední / AWD",
+      "source": "gm-pi0780a"
+    }
+  ],
+  "carsNote": "Silnější motory (např. V6) používaly 6T70/6T75. Údaje o použití **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
+  "faults": [
+    {
+      "title": "Prasklá vlnitá podložka spojky 3-5-R",
+      "area": "mechanika",
+      "text": "GM v technické informaci **PI0780A** (červen 2015) popisuje u převodovek **6T30/40/45/50** vyrobených do **15. 1. 2011** příznaky **prokluz nebo ztráta zpátečky a 3. stupně**, ztráta jízdy vpřed a kód **P0776**. Příčinou je **prasklá vlnitá podložka spojky 3-5-R**. Náprava: nový píst a podložka, vyčištění převodovky od úlomků a výměna filtru čerpadla a filtrační desky solenoidů. Výrobce dílů uvádí, že se závada objevuje i u pozdějších kusů.",
+      "basis": "oficialni",
+      "sources": [
+        "gm-pi0780a",
+        "sonnax-6t"
+      ]
+    },
+    {
+      "title": "Selhání solenoidů při znečištěném oleji",
+      "area": "hydraulika",
+      "text": "Technický přehled uvádí, že solenoidy při znečištěném oleji **často selhávají před 80 000 km**. Projevuje se tvrdým řazením, rázy a nouzovým režimem.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-6t40"
+      ]
+    },
+    {
+      "title": "Opotřebení přemosťovací spojky měniče",
+      "area": "menic",
+      "text": "Agresivní nastavení řídicí jednotky vede k rychlému **opotřebení přemosťovací spojky** měniče. Otěr znečišťuje olej a hydraulický blok, objevuje se chvění.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-6t40"
+      ]
+    },
+    {
+      "title": "Snímače otáček a nedostatečné chlazení",
+      "area": "elektronika",
+      "text": "Mezi dalšími popisovanými závadami jsou **zanesené snímače otáček** kovovým otěrem, opotřebená pouzdra a slabé sériové chlazení oleje, které urychluje stárnutí oleje.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-6t40"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Tvrdé řazení",
+      "text": "Rázy při přeřazování nebo při zařazení D a R.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz",
+      "text": "Otáčky při řazení vyskočí, převodovka „protáčí“.",
+      "icon": "slip"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R, hlavně za studena.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka drží jen jeden vyšší stupeň, rozsvítí se kontrolka.",
+      "icon": "warn"
+    },
+    {
+      "title": "Chvění při ustálené jízdě",
+      "text": "Vibrace při mírném plynu, často spojené s přemostěním měniče.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy na skříni, u konektoru nebo pod vozem.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, prokluz, teplota oleje), kontrola hladiny a stavu oleje, jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje",
+      "text": "Výměna předepsaného oleje a filtru, kontrola nečistot v oleji a na magnetech."
+    },
+    {
+      "title": "Oprava hydraulického bloku",
+      "text": "Čištění, výměna opotřebených ventilů a solenoidů, oprava vyběhaných otvorů."
+    },
+    {
+      "title": "Oprava elektroniky",
+      "text": "Výměna snímačů, kabeláže nebo řídicí jednotky, aktualizace softwaru a adaptace."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, výměna lamel, těsnění, pouzder a dalších opotřebených dílů, případně oprava měniče."
+    }
+  ],
+  "advice": [
+    "Při ztrátě zpátečky nebo 3. stupně nejezděte dál – úlomky podložky poškozují další díly.",
+    "Při opravě spojky 3-5-R převodovku důkladně vyčistěte a vyměňte filtry.",
+    "Olej měňte pravidelně (DEXRON VI); technický přehled uvádí interval 60 000 km.",
+    "Při tažení přívěsu zvažte doplňkový chladič oleje.",
+    "Po opravě proveďte adaptaci řazení diagnostikou."
+  ],
+  "faq": [
+    {
+      "q": "Převodovka nemá zpátečku a třetí stupeň. Co to je?",
+      "a": "Typickou příčinou u 6T40/6T45 je prasklá vlnitá podložka spojky 3-5-R, kterou popsal i GM. Potvrdí to diagnostika (kód P0776) a demontáž."
+    },
+    {
+      "q": "Jaký je rozdíl mezi 6T40 a 6T45?",
+      "a": "6T45 má zesílené díly pro vyšší zatížení. Konstrukce je obdobná a obě mají stejné typické slabiny."
+    },
+    {
+      "q": "Je 6T40 v Opelu stejná jako v Chevroletu?",
+      "a": "Ano, jde o stejnou řadu GM. Liší se software a některé díly podle motoru a vozu."
+    },
+    {
+      "q": "Dá se převodovka opravit bez výměny?",
+      "a": "Ano. Výměna pístu a podložky 3-5-R, solenoidů nebo měniče je běžná oprava. Rozhoduje stav převodovky po demontáži."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-hydrodynamicky-automat.svg",
+      "alt": "Schéma principu klasického automatu s hydrodynamickým měničem",
+      "caption": "Zjednodušené schéma principu automatu s měničem (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "gm-pi0780a",
+      "title": "Product Information PI0780A: Slip or No Reverse or 3rd Gear, No Forward, DTC P0776",
+      "publisher": "General Motors, 6/2015 (archiv NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10113718-9999.pdf",
+      "type": "oficialni",
+      "note": "Prasklá vlnitá podložka 3-5-R, dotčené vozy a postup opravy."
+    },
+    {
+      "id": "sonnax-6t",
+      "title": "6T40/45 3-5-R wave plate failures",
+      "publisher": "Sonnax, 2019",
+      "url": "https://sonnax.com/tech_resources/765",
+      "type": "technicky",
+      "note": "Výskyt i u pozdějších generací, příznaky."
+    },
+    {
+      "id": "wiki-6t",
+      "title": "GM 6T transmission",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/GM_6T_transmission",
+      "type": "souhrnny",
+      "note": "Uvedení 2008, použití."
+    },
+    {
+      "id": "gearboxlist-6t40",
+      "title": "GM 6T40 – technical data, problems",
+      "publisher": "Gearboxlist.com",
+      "url": "https://gearboxlist.com/gm/6t40/",
+      "type": "souhrnny",
+      "note": "Kapacita, olej, vozy Opel a Chevrolet, typické závady."
+    }
+  ],
+  "seo": {
+    "title": "GM 6T40 / 6T45 / 6T70 – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Šestistupňový automat GM 6T40 / 6T45 v Opel Astra J, Zafira C, Insignia, Mokka a Chevrolet Cruze, Orlando, Captiva: spojka 3-5-R, P0776, solenoidy. Zdroje a oprava.",
+    "h1": "GM 6T40 / 6T45 / 6T70 – závady, příznaky a oprava",
+    "keywords": [
+      "6T40",
+      "6T45",
+      "Opel Astra J automat",
+      "Zafira C automat závada",
+      "Chevrolet Cruze převodovka",
+      "P0776",
+      "3-5-R"
+    ]
+  },
+  "cta": "Ztratila vaše převodovka zpátečku nebo trojku? Objednejte si diagnostiku.",
+  "related": [
+    "aisin-tf-80sc",
+    "toyota-u660e",
+    "zf-6hp"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/oprava-automaticke-prevodovky/",
+      "label": "Oprava automatické převodovky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v převodovce"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

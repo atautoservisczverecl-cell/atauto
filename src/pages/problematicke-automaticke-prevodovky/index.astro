@@ -112,11 +112,11 @@ const schema = [
       </div>
       <p class="empty" id="tx-empty" hidden>Žádná převodovka neodpovídá hledání. Zkuste jiný kód nebo nám <a href="/poptavka/">napište</a> – převodovku podle VIN dohledáme.</p>
 
-      <div class="planned">
+      {planned.length > 0 && <div class="planned">
         <h3>Připravujeme</h3>
         <p>Další převodovky doplňujeme postupně, vždy až po ověření variant, vozů a zdrojů. Do té doby vám k nim rádi poradíme telefonicky nebo e‑mailem.</p>
         <ul>{planned.map((p) => <li><span>{p.name}</span>{p.codes && <small>{p.codes}</small>}<em>{CATEGORIES[p.category]}</em></li>)}</ul>
-      </div>
+      </div>}
     </div>
   </section>
 

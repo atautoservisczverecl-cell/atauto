@@ -1,0 +1,273 @@
+{
+  "status": "publikovano",
+  "name": "PSA / Renault AL4 / DP0",
+  "fullName": "PSA / Renault AL4 (DP0) – čtyřstupňový automat s měničem pro malé a střední vozy",
+  "codes": [
+    "AL4",
+    "DP0"
+  ],
+  "manufacturer": "PSA a Renault",
+  "group": "Stellantis, Renault",
+  "category": "ostatni",
+  "construction": "at",
+  "gears": "4 stupně",
+  "clutch": "hydrodynamický měnič s přemosťovací spojkou",
+  "years": "od roku 1999",
+  "summary": "Čtyřstupňový automat PSA a Renaultu v Peugeotu 206, 307, 308, 407, Citroënu C3, C4, C5 a Renaultu Clio, Mégane, Scénic či Kangoo. Je citlivý na přehřátí; typicky selhává elektromagnetický ventil regulace tlaku a hydraulický blok.",
+  "intro": "**AL4** je čtyřstupňová automatická převodovka, kterou společně vyvinuly **PSA** (Peugeot, Citroën) a **Renault**. Renault ji označuje **DP0**. Sériová výroba začala v roce **1999** a převodovka se používala až do poloviny minulého desetiletí s motory zhruba 1,4–2,0 l.\n\nPatří k nejrozšířenějším automatům v malých a středních vozech prodávaných v Česku – od Peugeotu 206 a 307 přes Citroën C4 a C5 po Renault Clio, Mégane a Scénic.",
+  "principle": "Převodovka má planetová soukolí, lamelové spojky a pásové brzdy ovládané hydraulikou. Výkon přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nTlak v převodovce reguluje **elektromagnetický ventil regulace tlaku** (EPC) a řazení zajišťují sekvenční solenoidy v hydraulickém bloku. Olej chladí výměník, který slouží zároveň jako filtr.",
+  "specs": [
+    {
+      "label": "Počet stupňů",
+      "value": "4 vpřed + zpátečka",
+      "source": "go4trans-dp0"
+    },
+    {
+      "label": "Začátek výroby",
+      "value": "1999",
+      "source": "go4trans-dp0"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "přibližně 210 Nm",
+      "source": "go4trans-dp0"
+    },
+    {
+      "label": "Motory",
+      "value": "přibližně 1,4–2,0 l",
+      "source": "go4trans-dp0"
+    },
+    {
+      "label": "Chlazení oleje",
+      "value": "výměník, který zároveň slouží jako filtr",
+      "source": "go4trans-dp0"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Peugeot",
+      "model": "206, 307, 308, 406, 407, 3008, 208, 2008",
+      "gen": "",
+      "years": "1999–2016 podle modelu",
+      "engines": "vybrané motory 1.4–2.0",
+      "drive": "přední",
+      "source": "go4trans-dp0"
+    },
+    {
+      "make": "Citroën",
+      "model": "C2, C3, C4, C5, Xsara, Xantia",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "go4trans-dp0"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio, Mégane, Scénic, Laguna, Kangoo, Modus",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "go4trans-dp0"
+    },
+    {
+      "make": "Dacia, Fiat, Lancia",
+      "model": "Sandero, Ulysse, Phedra",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "go4trans-dp0"
+    }
+  ],
+  "carsNote": "Údaje o použití pocházejí z technického přehledu a **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
+  "faults": [
+    {
+      "title": "Citlivost na přehřátí",
+      "area": "olej",
+      "text": "Technický přehled uvádí, že převodovka se **v létě pravidelně přehřívá** a hydraulický blok je na přehřátí **velmi citlivý**. Přehřátí poškozuje hydrauliku i elektrické díly. Doporučuje se převodovku zvlášť chránit před přehříváním po nájezdu zhruba 80 000 km.",
+      "basis": "servisni",
+      "sources": [
+        "go4trans-dp0"
+      ]
+    },
+    {
+      "title": "Ventil regulace tlaku (EPC) a solenoid přemostění",
+      "area": "hydraulika",
+      "text": "Mezi **nejčastěji vyměňované díly** patří elektromagnetický ventil regulace tlaku (EPC) a solenoid přemostění měniče (TCC). Opotřebená pouzdra vedou k poklesu tlaku a dalšímu opotřebení ventilu.",
+      "basis": "servisni",
+      "sources": [
+        "go4trans-dp0"
+      ]
+    },
+    {
+      "title": "Nouzový režim a blikající kontrolky",
+      "area": "elektronika",
+      "text": "Při závadě regulace tlaku převodovka cuká, prokluzuje a v těžších případech přejde do **nouzového režimu s jedním stupněm**. Typické jsou blikající kontrolky **SPORT a SNOW**. Diagnostika ukazuje kódy z oblasti regulace tlaku a solenoidů (např. P0750–P0770, P0875, P1790).",
+      "basis": "servisni",
+      "sources": [
+        "piecesetpneus-al4"
+      ]
+    },
+    {
+      "title": "Opotřebení pásových brzd a spojek",
+      "area": "mechanika",
+      "text": "Při repasi se nejčastěji mění pásové brzdy a lamely spojek. Technický přehled odhaduje životnost do první repase na 150–200 tisíc km.",
+      "basis": "servisni",
+      "sources": [
+        "go4trans-dp0"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Tvrdé řazení",
+      "text": "Rázy při přeřazování nebo při zařazení D a R.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz",
+      "text": "Otáčky při řazení vyskočí, převodovka „protáčí“.",
+      "icon": "slip"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R, hlavně za studena.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka drží jen jeden vyšší stupeň, rozsvítí se kontrolka.",
+      "icon": "warn"
+    },
+    {
+      "title": "Chvění při ustálené jízdě",
+      "text": "Vibrace při mírném plynu, často spojené s přemostěním měniče.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy na skříni, u konektoru nebo pod vozem.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, prokluz, teplota oleje), kontrola hladiny a stavu oleje, jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje",
+      "text": "Výměna předepsaného oleje a filtru, kontrola nečistot v oleji a na magnetech."
+    },
+    {
+      "title": "Oprava hydraulického bloku",
+      "text": "Čištění, výměna opotřebených ventilů a solenoidů, oprava vyběhaných otvorů."
+    },
+    {
+      "title": "Oprava elektroniky",
+      "text": "Výměna snímačů, kabeláže nebo řídicí jednotky, aktualizace softwaru a adaptace."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, výměna lamel, těsnění, pouzder a dalších opotřebených dílů, případně oprava měniče."
+    }
+  ],
+  "advice": [
+    "Při blikajících kontrolkách SPORT a SNOW nechte vyčíst chyby – často jde o regulaci tlaku, ne o mechaniku.",
+    "Olej měňte pravidelně, i když výrobce uváděl celoživotní náplň.",
+    "Chraňte převodovku před přehříváním – v létě, v koloně a při plném naložení.",
+    "Po výměně oleje nebo hydraulických dílů je nutná adaptace a správné nastavení hladiny.",
+    "Používejte jen olej podle specifikace výrobce vozu."
+  ],
+  "faq": [
+    {
+      "q": "Co znamenají blikající kontrolky SPORT a SNOW?",
+      "a": "Převodovka zaznamenala závadu, typicky v regulaci tlaku nebo solenoidech, a může přejít do nouzového režimu. Přesnou příčinu určí diagnostika."
+    },
+    {
+      "q": "Je DP0 v Renaultu stejná jako AL4 v Peugeotu?",
+      "a": "Ano, jde o stejnou převodovku vyvinutou společně PSA a Renaultem. Liší se software a některé díly."
+    },
+    {
+      "q": "Vyplatí se oprava AL4?",
+      "a": "Často ano. Výměna ventilu regulace tlaku nebo opravy hydraulického bloku jsou výrazně levnější než výměna převodovky. Rozhodne diagnostika."
+    },
+    {
+      "q": "Jak často měnit olej v AL4?",
+      "a": "Výrobce původně uváděl celoživotní náplň, v praxi se výměna vyplatí. Interval doporučíme podle stavu oleje a provozu vozu."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-hydrodynamicky-automat.svg",
+      "alt": "Schéma principu klasického automatu s hydrodynamickým měničem",
+      "caption": "Zjednodušené schéma principu automatu s měničem (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "go4trans-dp0",
+      "title": "DP0 transmission – repair guidelines, problems",
+      "publisher": "Go4Trans",
+      "url": "https://go4trans.com/transmission/dp0",
+      "type": "technicky",
+      "note": "Konstrukce, výroba, vozy, typické závady a díly."
+    },
+    {
+      "id": "piecesetpneus-al4",
+      "title": "Diagnostic des problèmes de pression d’huile sur boîte automatique Peugeot",
+      "publisher": "Pièces et Pneus (blog prodejce dílů)",
+      "url": "https://blog.piecesetpneus.com/?p=157838",
+      "type": "odborny",
+      "note": "Příznaky, blikající kontrolky, chybové kódy."
+    }
+  ],
+  "seo": {
+    "title": "AL4 / DP0 – závady, příznaky a oprava automatu | A.T. Autoservis",
+    "description": "Čtyřstupňový automat AL4 / DP0 v Peugeotu 206, 307, 407, Citroënu C4, C5 a Renaultu Clio, Mégane, Scénic: přehřívání, ventil regulace tlaku, blikající SPORT a SNOW.",
+    "h1": "PSA / Renault AL4 / DP0 – závady, příznaky a oprava",
+    "keywords": [
+      "AL4",
+      "DP0",
+      "Peugeot 307 automat",
+      "Renault Mégane automat DP0",
+      "blikající sport snow",
+      "oprava AL4"
+    ]
+  },
+  "cta": "Blikají vám SPORT a SNOW? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "renault-edc",
+    "aisin-tf-80sc",
+    "aisin-aw55-50sn"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/oprava-automaticke-prevodovky/",
+      "label": "Oprava automatické převodovky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v převodovce"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}
