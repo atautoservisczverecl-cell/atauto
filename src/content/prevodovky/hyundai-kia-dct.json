@@ -1,0 +1,294 @@
+{
+  "status": "publikovano",
+  "name": "Hyundai / Kia 7DCT (D7GF1, D7UF1)",
+  "fullName": "Hyundai / Kia 7DCT – sedmistupňová dvouspojková převodovka se suchými spojkami",
+  "codes": [
+    "7DCT",
+    "D7GF1",
+    "D7UF1",
+    "6DCT"
+  ],
+  "manufacturer": "Hyundai Powertech (Hyundai Transys)",
+  "group": "Hyundai Motor Group",
+  "category": "hyundai-kia",
+  "construction": "dct",
+  "gears": "7 stupňů (starší 6DCT 6 stupňů)",
+  "clutch": "suchá dvojitá spojka s dvouhmotovým setrvačníkem",
+  "years": "od roku 2015 (7DCT)",
+  "summary": "Vlastní dvouspojková převodovka Hyundai a Kia v i30, Tucson, Kona a obdobných modelech Kia. Hyundai řešil zpožděný záběr v horku svolávací akcí s přeprogramováním a chvění spojky technickým bulletinem s novým materiálem spojky.",
+  "intro": "**7DCT** je sedmistupňová dvouspojková převodovka, kterou si **Hyundai Motor Group** vyvinul sám a vyrábí ji dceřiná společnost Hyundai Powertech. Používá **suchou dvojitou spojku** a dvouhmotový setrvačník. Verze **D7GF1** je určena pro menší motory s nižším točivým momentem, **D7UF1** pro silnější motory (typicky 1.6 T-GDi).\n\nHyundai uvádí, že 7DCT nabízí oproti šestistupňovému automatu nižší spotřebu; v Evropě ji najdete například v **Hyundai i30**, **Tucson**, **Kona** a v obdobných vozech Kia. Starší šestistupňová **6DCT** se používala jen v několika modelech.",
+  "principle": "Jedna spojka přenáší výkon na liché stupně, druhá na sudé a zpátečku. Další stupeň je předřazen, takže řazení proběhne přepnutím spojek bez přerušení tahu.\n\nSpojky jsou **suché** a ovládá je elektromechanický aktuátor přes táhla. Správné nastavení aktuátoru a naučené hodnoty (adaptace) přímo ovlivňují rozjezd a kvalitu řazení. Suchá spojka je citlivá na přehřátí při pomalém popojíždění.",
+  "specs": [
+    {
+      "label": "Počet stupňů",
+      "value": "7 vpřed + zpátečka",
+      "source": "gears-7dct"
+    },
+    {
+      "label": "Spojka",
+      "value": "suchá dvojitá spojka, dvouhmotový setrvačník",
+      "source": "gears-7dct"
+    },
+    {
+      "label": "Verze",
+      "value": "D7GF1 (menší motory), D7UF1 (vyšší točivý moment)",
+      "source": "gears-7dct"
+    },
+    {
+      "label": "Vývoj a výroba",
+      "value": "vlastní konstrukce Hyundai, výroba Hyundai Powertech",
+      "source": "hyundai-7dct"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Hyundai",
+      "model": "i30",
+      "gen": "3. generace",
+      "years": "od 2017",
+      "engines": "vybrané motory T-GDi a CRDi",
+      "drive": "přední",
+      "source": "hyundai-7dct"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "gen": "TL",
+      "years": "2015–2020",
+      "engines": "1.6 T-GDi a vybrané další",
+      "drive": "přední / 4WD",
+      "source": "hyundai-tsb-22at007"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Kona",
+      "gen": "OS",
+      "years": "od 2017",
+      "engines": "1.6 T-GDi",
+      "drive": "přední / 4WD",
+      "source": "hyundai-tsb-22at007"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata",
+      "gen": "LF",
+      "years": "2015–2019",
+      "engines": "1.6 T-GDi",
+      "drive": "přední",
+      "source": "hyundai-tsb-22at007"
+    }
+  ],
+  "carsNote": "Převodovku 7DCT používají také obdobné modely Kia. Údaje o použití vycházejí z dokumentů Hyundai a **nejsou úplné**. Typ převodovky ověříme podle VIN.",
+  "faults": [
+    {
+      "title": "Zpožděný záběr spojky v horku (svolávací akce)",
+      "area": "software",
+      "text": "V roce 2016 Hyundai svolal přibližně **41 000 vozů Tucson** modelového roku 2016 (výroba 20. 5. 2015 – 31. 5. 2016, akce NHTSA 16V628, v Kanadě 2016-436). Při **vyšších venkovních teplotách** mohlo dojít ke **zpožděnému záběru spojky při rozjezdu**, s rizikem ztráty pohonu. Nápravou bylo **přeprogramování řídicí jednotky převodovky**.",
+      "basis": "oficialni",
+      "sources": [
+        "tc-2016436",
+        "edmunds-16v628"
+      ]
+    },
+    {
+      "title": "Chvění spojky při rozjezdu (bulletin)",
+      "area": "spojky",
+      "text": "Technický bulletin Hyundai **22-AT-007H** (květen 2022) řeší **neobvyklé vibrace při nízké rychlosti** (chvění spojky) u Tucson 1.6T 2016–2018, Sonata 1.6T 2015–2019 a Kona 1.6T 2018–2021. Postup zahrnuje **test chvění**, aktualizaci softwaru a případně **výměnu dvojité spojky**; u starších vozů byl zaveden **nový materiál obložení**.",
+      "basis": "oficialni",
+      "sources": [
+        "hyundai-tsb-22at007"
+      ]
+    },
+    {
+      "title": "Seřízení aktuátoru spojky a adaptace",
+      "area": "mechatronika",
+      "text": "Odborný časopis upozorňuje, že **špatně seřízená táhla aktuátoru spojky** vedou k neúspěšné adaptaci a ke zhoršenému rozjezdu i řazení. Po výměně spojky je nutné přesné nastavení a naučení hodnot.",
+      "basis": "servisni",
+      "sources": [
+        "gears-7dct"
+      ]
+    },
+    {
+      "title": "Dvouhmotový setrvačník",
+      "area": "mechanika",
+      "text": "Opotřebený **dvouhmotový setrvačník** se projevuje vibracemi a bouchavými zvuky, které lze zaměnit za závadu spojky.",
+      "basis": "servisni",
+      "sources": [
+        "gears-7dct"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Cukání při rozjezdu",
+      "text": "Škubání nebo nerovnoměrný záběr spojky při rozjezdu a pomalé jízdě.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Ztráta lichých nebo sudých stupňů",
+      "text": "Převodovka přestane řadit polovinu převodů nebo zůstane v jednom stupni.",
+      "icon": "gear"
+    },
+    {
+      "title": "Tvrdé nebo zpožděné řazení",
+      "text": "Rázy při změně stupně, prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Omezená jízda, hlášení poruchy převodovky na displeji.",
+      "icon": "warn"
+    },
+    {
+      "title": "Hluk z převodovky",
+      "text": "Hučení, klepání nebo cvakání, které se mění s rychlostí.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy pod vozem nebo na skříni převodovky.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, teploty a prokluz spojek, polohy řadicích vidliček) a jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje a filtrů",
+      "text": "Výměna oleje dvouspojkové části i převodové části (je-li oddělená) a filtrů podle předpisu výrobce."
+    },
+    {
+      "title": "Oprava mechatroniky",
+      "text": "Diagnostika a oprava řídicí jednotky, snímačů a ventilů, případně výměna s nutným nastavením."
+    },
+    {
+      "title": "Výměna dvojspojky",
+      "text": "Výměna spojkového paketu se základním nastavením a adaptací."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, kontrola ložisek, synchronizace a ozubení, výměna opotřebených dílů."
+    }
+  ],
+  "advice": [
+    "Při zpožděném rozjezdu v horku ověřte podle VIN, zda byla u vozu provedena aktualizace softwaru převodovky.",
+    "Chvění při rozjezdu nechte prověřit – výrobce k němu vydal postup s testem a aktualizací.",
+    "V koloně se vyhněte popojíždění „na spojce“; suchá spojka je citlivá na přehřátí.",
+    "Po výměně spojky trvejte na seřízení aktuátoru a adaptaci diagnostikou."
+  ],
+  "faq": [
+    {
+      "q": "Má 7DCT suché, nebo mokré spojky?",
+      "a": "Suché. Spojky jsou chlazeny vzduchem, proto jsou citlivé na dlouhé popojíždění v koloně."
+    },
+    {
+      "q": "Týká se svolávací akce i evropských vozů?",
+      "a": "Dohledané dokumenty se týkají Tucsonu pro severoamerický trh. Zda se akce nebo aktualizace týká vašeho vozu, ověří autorizovaný servis podle VIN."
+    },
+    {
+      "q": "Vůz při rozjezdu chvěje. Je nutná nová spojka?",
+      "a": "Ne vždy. Hyundai nejprve předepisuje test chvění a aktualizaci softwaru; výměna spojky přichází na řadu, když test nevyhoví."
+    },
+    {
+      "q": "Je 7DCT v Kii stejná jako v Hyundai?",
+      "a": "Ano, jde o stejnou konstrukci koncernu Hyundai Motor Group. Liší se software podle vozu a motoru."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-dvouspojkova-prevodovka.svg",
+      "alt": "Schéma principu dvouspojkové převodovky",
+      "caption": "Zjednodušené schéma principu dvouspojkové převodovky (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "tc-2016436",
+      "title": "Transport Canada Recall 2016-436 – Hyundai Tucson",
+      "publisher": "Transport Canada, 8. 9. 2016",
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2016436-hyundai",
+      "type": "svolavaci",
+      "note": "Zpožděný záběr spojky při vyšších teplotách, přeprogramování TCM."
+    },
+    {
+      "id": "edmunds-16v628",
+      "title": "2016 Hyundai Tucson recalled to update transmission control module software",
+      "publisher": "Edmunds, 16. 9. 2016",
+      "url": "https://www.edmunds.com/car-news/2016-hyundai-tucson-recalled-to-update-transmission-control-module-software.phtml",
+      "type": "odborny",
+      "note": "Počet vozů a období výroby."
+    },
+    {
+      "id": "hyundai-tsb-22at007",
+      "title": "TSB 22-AT-007H: Dual clutch transmission judder detection and TCU software update",
+      "publisher": "Hyundai Motor America, 5/2022 (archiv NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10213721-0001.pdf",
+      "type": "oficialni",
+      "note": "Chvění spojky, test, software, nový materiál spojky."
+    },
+    {
+      "id": "gears-7dct",
+      "title": "The D7GF1 and D7UF1: a closer look at Hyundai/Kia DCTs",
+      "publisher": "GEARS Magazine, 11/2022",
+      "url": "https://gearsmagazine.com/magazine/the-d7gf1-and-d7uf1-a-closer-look-at-hyundai-kia-dcts/",
+      "type": "odborny",
+      "note": "Suchá spojka, verze, aktuátor, setrvačník."
+    },
+    {
+      "id": "hyundai-7dct",
+      "title": "How dual-clutch transmission works",
+      "publisher": "Hyundai Motor Europe, 6. 7. 2018",
+      "url": "https://www.hyundai.news/eu/stories/how-dual-clutch-transmission-works/",
+      "type": "oficialni",
+      "note": "Vlastní vývoj 7DCT, použití v i30."
+    }
+  ],
+  "seo": {
+    "title": "Hyundai / Kia 7DCT – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Dvouspojková převodovka Hyundai / Kia 7DCT v i30, Tucson, Kona a vozech Kia: svolávací akce kvůli zpožděnému záběru, chvění spojky, aktuátor. Zdroje a oprava.",
+    "h1": "Hyundai / Kia 7DCT – závady, příznaky a oprava",
+    "keywords": [
+      "7DCT",
+      "Hyundai DCT závada",
+      "Tucson DCT",
+      "Kia DCT cuká",
+      "D7UF1",
+      "oprava DCT Hyundai"
+    ]
+  },
+  "cta": "Chvěje se vaše DCT při rozjezdu? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "dsg-dq200",
+    "renault-edc",
+    "ford-powershift-dps6"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/oprava-mechatroniky/",
+      "label": "Oprava mechatroniky"
+    },
+    {
+      "href": "/typy-prevodovek/dsg/",
+      "label": "Dvouspojkové převodovky"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

@@ -1,0 +1,271 @@
+{
+  "status": "publikovano",
+  "name": "Mercedes-Benz Autotronic (722.8, CVT)",
+  "fullName": "Mercedes-Benz Autotronic 722.8 – plynulá převodovka CVT s tlačným článkovým pásem",
+  "codes": [
+    "722.8",
+    "Autotronic"
+  ],
+  "manufacturer": "Mercedes-Benz",
+  "group": "Daimler",
+  "category": "mercedes",
+  "construction": "cvt",
+  "gears": "plynulá změna převodu (CVT)",
+  "clutch": "hydrodynamický měnič",
+  "years": "2004–2012",
+  "summary": "Plynulá převodovka Mercedes-Benz pro A-Klasse W169 a B-Klasse W245. Typické jsou závady řídicí jednotky uvnitř převodovky, snímačů otáček zanesených kovovým otěrem a netěsnosti. Popisujeme příznaky, chybové kódy a opravu.",
+  "intro": "**Autotronic** (typ **722.8**) je plynulá převodovka, kterou Mercedes-Benz představil v červnu **2004** s druhou generací **A-Klasse (W169)**. Výrobce ji tehdy označil za technickou novinku značky – šlo o první CVT v nabídce Mercedes-Benz. Na příplatek byla dostupná pro všechny motory A-Klasse a později i pro **B-Klasse (W245)**.\n\nPřevodovka se používala s benzinovými motory 1,5–2,0 l (včetně A 200 Turbo) i s naftovými motory řady OM 640. Výroba skončila s koncem těchto generací kolem roku **2012**.",
+  "principle": "Převod se mění plynule pomocí **tlačného článkového pásu** mezi dvěma páry kuželových řemenic (variátor). Hydraulika mění rozevření řemenic, a tím průměr, na kterém pás obíhá. K rozjezdu slouží hydrodynamický měnič.\n\n**Řídicí jednotka** je umístěna uvnitř převodovky a pracuje v oleji, společně se snímači otáček. Stav a teplota oleje proto přímo ovlivňují elektroniku.",
+  "specs": [
+    {
+      "label": "Uvedení",
+      "value": "červen 2004, A-Klasse W169",
+      "source": "mb-w169"
+    },
+    {
+      "label": "Převod výkonu",
+      "value": "tlačný článkový pás, kuželový variátor",
+      "source": "mb-w169"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "až 300 Nm, motory do 2,0 l",
+      "source": "gearboxlist-7228"
+    },
+    {
+      "label": "Olej",
+      "value": "ATF podle MB 236.20, celkem cca 6,5 l",
+      "source": "gearboxlist-7228"
+    },
+    {
+      "label": "Řídicí jednotka",
+      "value": "uvnitř převodovky",
+      "source": "gearboxlist-7228"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Mercedes-Benz",
+      "model": "A-Klasse",
+      "gen": "W169",
+      "years": "2004–2012",
+      "engines": "A 150, A 170, A 200, A 200 Turbo, A 160–200 CDI",
+      "drive": "přední",
+      "source": "mb-w169"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "B-Klasse",
+      "gen": "W245",
+      "years": "2005–2011",
+      "engines": "B 150–B 200 Turbo, CDI",
+      "drive": "přední",
+      "source": "mb-bclass"
+    }
+  ],
+  "carsNote": "Autotronic byl příplatkovou výbavou – stejné vozy se prodávaly i s manuální převodovkou. Převodovku ověříme podle VIN.",
+  "faults": [
+    {
+      "title": "Závada řídicí jednotky uvnitř převodovky",
+      "area": "elektronika",
+      "text": "Technický přehled i specializované opravny uvádějí jako hlavní problém **selhání řídicí jednotky** uvnitř převodovky, často po přehřátí. Typické kódy jsou **0722, 0793, 0717, 0730 a 1634** (chyba řídicí jednotky CVT nebo napájení). Vůz přejde do nouzového režimu a na displeji se objeví hlášení o návštěvě servisu.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-7228",
+        "ecutesting-7228"
+      ]
+    },
+    {
+      "title": "Kovový otěr na snímačích otáček",
+      "area": "elektronika",
+      "text": "Na magnetických snímačích otáček se usazují **kovové částice** z oleje, což vede k chybným signálům otáček řemenic a výstupu. Projevuje se chybami snímačů a nouzovým režimem.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-7228"
+      ]
+    },
+    {
+      "title": "Zanesení hydrauliky bez výměny oleje",
+      "area": "olej",
+      "text": "Podle technického přehledu by se olej měl měnit nejméně každých **50 000 km**; jinak se zanáší hydraulický blok, rychleji se opotřebovávají ložiska a hrozí další poškození.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-7228"
+      ]
+    },
+    {
+      "title": "Netěsnosti a nízká hladina oleje",
+      "area": "tesneni",
+      "text": "Netěsnosti jsou u této převodovky časté. Nízká hladina oleje může vést k **poškození povrchu řemenic a přetržení pásu**, tedy k nákladné mechanické opravě.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-7228"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Chvění při rozjezdu",
+      "text": "Vibrace nebo cukání při rozjezdu a pomalém zrychlování.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz a snížený záběr",
+      "text": "Otáčky rostou, ale vůz zrychluje hůř.",
+      "icon": "slip"
+    },
+    {
+      "title": "Hučení nebo vytí",
+      "text": "Hluk z převodovky, který sílí se zatížením nebo rychlostí.",
+      "icon": "noise"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Omezený výkon, rozsvícená kontrolka nebo hlášení převodovky.",
+      "icon": "warn"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Potíže po zahřátí",
+      "text": "Převodovka jede za studena dobře, po zahřátí se objeví závada.",
+      "icon": "gear"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (otáčky řemenic, tlaky, teplota oleje) a jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje CVT",
+      "text": "Výměna předepsaného oleje a filtrů podle údajů výrobce, kontrola hladiny při správné teplotě."
+    },
+    {
+      "title": "Software a adaptace",
+      "text": "Ověření aktuálního softwaru a provedení adaptací po opravě."
+    },
+    {
+      "title": "Oprava řízení a hydrauliky",
+      "text": "Výměna vadných snímačů, ventilů nebo řídicí jednotky, oprava hydraulického bloku."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při opotřebení řemene či řetězu, řemenic nebo ložisek rozebrání a výměna dílů."
+    }
+  ],
+  "advice": [
+    "Olej a filtr měňte přibližně každých 50 000 km, i když servisní plán vozu výměnu nevyžaduje.",
+    "Olejové stopy pod převodovkou řešte hned – nízká hladina ničí pás a řemenice.",
+    "Při hlášení převodovky nejprve nechte vyčíst chyby, často jde o řídicí jednotku nebo snímače.",
+    "Používejte jen olej podle specifikace MB 236.20."
+  ],
+  "faq": [
+    {
+      "q": "Jak poznám, že má moje A-Klasse Autotronic?",
+      "a": "Autotronic poznáte podle voliče bez pevných stupňů a v dokladech vozu. Typ převodovky ověříme podle VIN."
+    },
+    {
+      "q": "Co znamená hlášení „Transmission visit workshop“?",
+      "a": "Řídicí jednotka zjistila závadu a převodovka přešla do nouzového režimu. Častou příčinou je řídicí jednotka nebo snímač otáček. Rozhodne diagnostika."
+    },
+    {
+      "q": "Dá se řídicí jednotka Autotronicu opravit?",
+      "a": "Ano, v mnoha případech lze jednotku opravit nebo vyměnit s nutným nakódováním. Pokud je ale poškozený pás nebo řemenice, je nutná mechanická oprava."
+    },
+    {
+      "q": "Jak často měnit olej v Autotronicu?",
+      "a": "Technický přehled doporučuje nejméně každých 50 000 km, s olejem podle specifikace MB 236.20."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-cvt-variator.svg",
+      "alt": "Schéma principu plynulé převodovky CVT s řemenicemi",
+      "caption": "Zjednodušené schéma principu plynulé převodovky CVT (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mb-w169",
+      "title": "169 series A-Class Saloons 2004–2008",
+      "publisher": "Mercedes-Benz Public Archive",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/169-series-A-Class-Saloons-2004---2008.xhtml?oid=453316",
+      "type": "oficialni",
+      "note": "Uvedení Autotronic s W169, konstrukce s tlačným článkovým pásem, motory."
+    },
+    {
+      "id": "mb-bclass",
+      "title": "The all-new 2006 Mercedes-Benz B-Class",
+      "publisher": "Mercedes-Benz Canada (tisková zpráva)",
+      "url": "https://media.mercedes-benz.ca/releases/release-fec733d799cc69e04570a0da0c000e43-the-all-new-2006-mercedes-benz-b-class",
+      "type": "oficialni",
+      "note": "Autotronic jako příplatková výbava B-Klasse."
+    },
+    {
+      "id": "gearboxlist-7228",
+      "title": "Mercedes 722.8 – technical data, problems",
+      "publisher": "Gearboxlist.com",
+      "url": "https://gearboxlist.com/mercedes/722-8/",
+      "type": "souhrnny",
+      "note": "Kapacita, olej, interval, typické závady."
+    },
+    {
+      "id": "ecutesting-7228",
+      "title": "Mercedes A-Class (W169) CVT 722.8 transmission ECU problems",
+      "publisher": "ECU Testing",
+      "url": "https://www.ecutesting.com/common-faults/mercedes/mercedes-a-class-w169-cvt-gearbox-problems/",
+      "type": "technicky",
+      "note": "Specializovaná opravna; příznaky a chybové kódy."
+    }
+  ],
+  "seo": {
+    "title": "Mercedes Autotronic 722.8 (CVT) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Plynulá převodovka Autotronic 722.8 v Mercedes A-Klasse W169 a B-Klasse W245: řídicí jednotka, snímače otáček, netěsnosti. Příznaky, chybové kódy, zdroje a oprava.",
+    "h1": "Mercedes-Benz Autotronic (722.8) – závady, příznaky a oprava",
+    "keywords": [
+      "722.8",
+      "Autotronic",
+      "A-Klasse W169 převodovka",
+      "B-Klasse W245 CVT",
+      "Mercedes CVT závada",
+      "oprava Autotronic"
+    ]
+  },
+  "cta": "Hlásí vaše A- nebo B-Klasse závadu převodovky? Objednejte si diagnostiku.",
+  "related": [
+    "mercedes-5g-tronic-722-6",
+    "audi-multitronic-01j",
+    "jatco-jf011e"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/mercedes-benz/",
+      "label": "Opravy převodovek Mercedes-Benz"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v převodovce"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

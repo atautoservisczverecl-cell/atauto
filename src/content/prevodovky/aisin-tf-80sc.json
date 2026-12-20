@@ -1,0 +1,317 @@
+{
+  "status": "publikovano",
+  "name": "Aisin TF-80SC / TF-81SC",
+  "fullName": "Aisin AWTF-80SC / TF-81SC – šestistupňový automat pro vozy s příčně uloženým motorem",
+  "codes": [
+    "TF-80SC",
+    "TF-81SC",
+    "AWF21",
+    "AF40-6",
+    "AM6",
+    "AW6A-EL",
+    "AF21"
+  ],
+  "manufacturer": "Aisin AW",
+  "group": "Aisin (Toyota)",
+  "category": "aisin",
+  "construction": "at",
+  "gears": "6 stupňů",
+  "clutch": "hydrodynamický měnič s přemosťovací spojkou",
+  "years": "od roku 2005",
+  "summary": "Rozšířený šestistupňový automat Aisin pro motory do 450 Nm – Volvo, Ford, Opel/Saab, Peugeot/Citroën, Mazda, Land Rover Freelander 2 a Alfa Romeo. Typické jsou zanesený hydraulický blok a solenoidy, spálená spojka C2 a zanesený chladič oleje.",
+  "intro": "**AWTF-80SC** je šestistupňová automatická převodovka **Aisin AW** pro vozy s příčně uloženým motorem a točivým momentem až **450 Nm**. Podle Wikipedie se vyráběla v letech **2005–2019**; některé technické přehledy uvádějí první nasazení už dříve. Silnější varianta se jmenuje **TF-81SC** (u Fordu **AF21**).\n\nKaždý výrobce vozů ji označuje jinak: **AF40-6** (GM – Opel, Saab), **AM6** (PSA – Peugeot, Citroën), **AW6A-EL** (Mazda), **TF-80SC** (Volvo). Díky tomu patří k nejrozšířenějším převodovkám ve vozech střední a vyšší třídy kolem roku 2010.",
+  "principle": "Převodovka má planetová soukolí, lamelové spojky a brzdy ovládané hydraulikou, výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení řídí elektronika pomocí solenoidů v hydraulickém bloku. Kvalita řazení závisí na čistotě oleje – otěr z obložení měniče a lamel se usazuje v hydraulickém bloku a zhoršuje funkci ventilů.",
+  "specs": [
+    {
+      "label": "Počet stupňů",
+      "value": "6 vpřed + zpátečka",
+      "source": "wiki-tf80"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "450 Nm",
+      "source": "wiki-tf80"
+    },
+    {
+      "label": "Výroba",
+      "value": "2005–2019",
+      "source": "wiki-tf80"
+    },
+    {
+      "label": "Označení podle výrobce",
+      "value": "AF40-6 (GM), AM6 (PSA), AW6A-EL (Mazda), TF-81SC / AF21 (Ford, Land Rover)",
+      "source": "wiki-tf80"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Volvo",
+      "model": "vybrané modely",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední / AWD",
+      "source": "wiki-tf80"
+    },
+    {
+      "make": "Ford",
+      "model": "Mondeo, Galaxy",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "wiki-tf80"
+    },
+    {
+      "make": "Opel, Saab",
+      "model": "vybrané modely (AF40-6)",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední / AWD",
+      "source": "wiki-tf80"
+    },
+    {
+      "make": "Peugeot, Citroën",
+      "model": "vybrané modely (AM6)",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "wiki-tf80"
+    },
+    {
+      "make": "Mazda",
+      "model": "6, CX-7, CX-9",
+      "gen": "",
+      "years": "podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední / AWD",
+      "source": "wiki-tf80"
+    },
+    {
+      "make": "Land Rover",
+      "model": "Freelander 2",
+      "gen": "",
+      "years": "2006–2014",
+      "engines": "vybrané motory",
+      "drive": "4x4",
+      "source": "wiki-tf80"
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "159, Brera, Spider",
+      "gen": "",
+      "years": "2005–2011",
+      "engines": "vybrané motory",
+      "drive": "přední / Q4",
+      "source": "wiki-tf80"
+    }
+  ],
+  "carsNote": "Uvedené modely se vyráběly i s jinými převodovkami. Údaje o použití jsou souhrnné a **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
+  "faults": [
+    {
+      "title": "Zanesení hydraulického bloku a solenoidů",
+      "area": "hydraulika",
+      "text": "Při zanedbané výměně oleje se zanášejí **solenoidy a hydraulický blok**. Technické zdroje uvádějí i opotřebení ventilů a solenoidů z častého řazení. Projevuje se tvrdým řazením, rázy a nouzovým režimem.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-tf80",
+        "cobra-tf80"
+      ]
+    },
+    {
+      "title": "Otěr z obložení měniče",
+      "area": "menic",
+      "text": "Opotřebené obložení přemosťovací spojky měniče **znečišťuje olej**, prach poškozuje hydraulický blok. Při opravě převodovky je proto nutné řešit i měnič a chladič.",
+      "basis": "servisni",
+      "sources": [
+        "go4trans-tf80"
+      ]
+    },
+    {
+      "title": "Spálená spojka C2 a opotřebené teflonové kroužky",
+      "area": "hydraulika",
+      "text": "Podle technického přehledu obvykle jako první **shoří spojkový paket C2**; častou příčinou jsou opotřebené teflonové těsnicí kroužky, kterými uniká tlak. Zranitelným dílem je také pouzdro čerpadla.",
+      "basis": "servisni",
+      "sources": [
+        "go4trans-tf80"
+      ]
+    },
+    {
+      "title": "Zanesený chladič oleje",
+      "area": "olej",
+      "text": "Malý chladič (výměník) oleje se může **zanést ještě před 100 000 km**. Následuje přehřívání oleje a rychlejší opotřebení celé převodovky.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-tf80"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Tvrdé řazení",
+      "text": "Rázy při přeřazování nebo při zařazení D a R.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz",
+      "text": "Otáčky při řazení vyskočí, převodovka „protáčí“.",
+      "icon": "slip"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R, hlavně za studena.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka drží jen jeden vyšší stupeň, rozsvítí se kontrolka.",
+      "icon": "warn"
+    },
+    {
+      "title": "Chvění při ustálené jízdě",
+      "text": "Vibrace při mírném plynu, často spojené s přemostěním měniče.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy na skříni, u konektoru nebo pod vozem.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, prokluz, teplota oleje), kontrola hladiny a stavu oleje, jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje",
+      "text": "Výměna předepsaného oleje a filtru, kontrola nečistot v oleji a na magnetech."
+    },
+    {
+      "title": "Oprava hydraulického bloku",
+      "text": "Čištění, výměna opotřebených ventilů a solenoidů, oprava vyběhaných otvorů."
+    },
+    {
+      "title": "Oprava elektroniky",
+      "text": "Výměna snímačů, kabeláže nebo řídicí jednotky, aktualizace softwaru a adaptace."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, výměna lamel, těsnění, pouzder a dalších opotřebených dílů, případně oprava měniče."
+    }
+  ],
+  "advice": [
+    "Olej měňte pravidelně – zanedbaná výměna je nejčastější cestou k závadám hydrauliky.",
+    "Při opravě převodovky propláchněte nebo vyměňte chladič oleje.",
+    "Tvrdé řazení řešte včas, dokud nejsou poškozené lamely.",
+    "Po opravě nebo výměně dílů je nutná adaptace řazení diagnostikou.",
+    "Používejte jen olej podle specifikace výrobce vozu."
+  ],
+  "faq": [
+    {
+      "q": "Je AM6 v Peugeotu stejná převodovka jako TF-80SC ve Volvu?",
+      "a": "Ano, jde o stejnou konstrukci Aisin. Liší se software, některé díly a připojení k motoru."
+    },
+    {
+      "q": "Jaký je rozdíl mezi TF-80SC a TF-81SC?",
+      "a": "TF-81SC je zesílená varianta pro vyšší zatížení, používaná mimo jiné ve Fordu a Land Roveru."
+    },
+    {
+      "q": "Pomůže při tvrdém řazení výměna oleje?",
+      "a": "Někdy částečně ano, pokud jde o znečištění. Při opotřebení ventilů nebo solenoidů je nutná oprava hydraulického bloku. Rozhodne diagnostika."
+    },
+    {
+      "q": "Jak poznám, jakou převodovku mám?",
+      "a": "Podle štítku převodovky nebo dat vozu. Stejné modely se vyráběly s různými převodovkami, proto ověřujeme podle VIN."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-hydrodynamicky-automat.svg",
+      "alt": "Schéma principu klasického automatu s hydrodynamickým měničem",
+      "caption": "Zjednodušené schéma principu automatu s měničem (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-tf80",
+      "title": "AWTF-80 SC",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/AWTF-80_SC",
+      "type": "souhrnny",
+      "note": "Výroba, kapacita, označení podle výrobců, použití."
+    },
+    {
+      "id": "gearboxlist-tf80",
+      "title": "Aisin TF-80SC – technical data, problems",
+      "publisher": "Gearboxlist.com",
+      "url": "https://www.gearboxlist.com/aisin/tf-80sc/",
+      "type": "souhrnny",
+      "note": "Zanášení solenoidů a hydrauliky, chladič oleje."
+    },
+    {
+      "id": "go4trans-tf80",
+      "title": "TF80SC transmission – repair guidelines, problems",
+      "publisher": "Go4Trans",
+      "url": "https://go4trans.com/transmission/tf80sc",
+      "type": "technicky",
+      "note": "Otěr z měniče, spojka C2, teflonové kroužky, pouzdro čerpadla."
+    },
+    {
+      "id": "cobra-tf80",
+      "title": "TF80SC valve body",
+      "publisher": "Cobra Transmission, 27. 1. 2014",
+      "url": "https://cobratransmission.blogspot.com/2014/01/tf80sc-valve-body.html",
+      "type": "technicky",
+      "note": "Opotřebení hydraulického bloku a solenoidů."
+    }
+  ],
+  "seo": {
+    "title": "Aisin TF-80SC / AM6 / AF40-6 – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Šestistupňový automat Aisin TF-80SC (AM6, AF40-6, AW6A-EL) ve Volvu, Fordu, Opelu, Peugeotu a Mazdě: hydraulika, solenoidy, spojka C2, chladič oleje. Zdroje a oprava.",
+    "h1": "Aisin TF-80SC / TF-81SC – závady, příznaky a oprava",
+    "keywords": [
+      "TF-80SC",
+      "TF-81SC",
+      "AM6 Peugeot",
+      "AF40-6 Insignia",
+      "Volvo TF-80SC závada",
+      "oprava převodovky Aisin"
+    ]
+  },
+  "cta": "Řadí vaše převodovka Aisin tvrdě nebo cuká? Objednejte si diagnostiku.",
+  "related": [
+    "aisin-aw55-50sn",
+    "aisin-tf-60sn-09g",
+    "zf-6hp"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/aisin/",
+      "label": "Opravy převodovek Aisin"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v převodovce"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

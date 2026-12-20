@@ -1,0 +1,278 @@
+{
+  "status": "publikovano",
+  "name": "Renault EDC (DC4, DW6, DW5)",
+  "fullName": "Renault EDC – dvouspojkové převodovky Getrag se suchými (DC4) i mokrými (DW6, DW5) spojkami",
+  "codes": [
+    "EDC",
+    "DC4",
+    "DC0",
+    "DW6",
+    "DW5",
+    "EDC6",
+    "EDC7"
+  ],
+  "manufacturer": "Getrag",
+  "group": "Renault, Dacia",
+  "category": "renault-edc",
+  "construction": "dct",
+  "gears": "6 nebo 7 stupňů (podle verze)",
+  "clutch": "suché (DC0, DC4) nebo mokré (DW6, DW5) dvojité spojky",
+  "years": "od roku 2010",
+  "summary": "Dvouspojkové převodovky EDC od Getragu v Renaultech Mégane, Clio, Captur, Scénic, Kadjar, Talisman i Espace. Suché i mokré verze měly hlavně před rokem 2017 potíže s cukáním, přehříváním, rychlým opotřebením spojek a netěsnostmi.",
+  "intro": "**EDC** (Efficient Dual Clutch) je obchodní označení dvouspojkových převodovek Renaultu, které dodává **Getrag**. Pod jedním názvem se skrývá několik různých konstrukcí:\n\n- **DC4-6** – šestistupňová se **suchými** spojkami, první s motorem 1.5 dCi 110, do 240 Nm,\n- **DC0-6** – suchá šestistupňová pro Twingo III a Smart,\n- **DW6-6** – šestistupňová s **mokrými** lamelovými spojkami až do 450 Nm (např. Espace dCi 200),\n- **DW5-7** – jediná sedmistupňová, mokrá, pro benzinové motory do 300 Nm (často označovaná EDC7).\n\nPro diagnostiku a opravu je zásadní vědět, kterou z nich vůz má – liší se spojky, mechatronika i postupy.",
+  "principle": "Jedna spojka přenáší výkon na liché stupně, druhá na sudé a zpátečku. Další stupeň je předřazen, takže řazení proběhne přepnutím spojek bez přerušení tahu.\n\nU **suchých** verzí jsou spojky chlazeny vzduchem a jsou citlivé na přehřátí při pomalé jízdě v koloně a častých rozjezdech. **Mokré** verze mají spojky v oleji, který je chladí, a snesou vyšší točivý moment.",
+  "specs": [
+    {
+      "label": "Výrobce",
+      "value": "Getrag",
+      "source": "planeterenault-edc"
+    },
+    {
+      "label": "DC4-6",
+      "value": "6 stupňů, suché spojky, do 240 Nm",
+      "source": "planeterenault-edc"
+    },
+    {
+      "label": "DW6-6",
+      "value": "6 stupňů, mokré lamelové spojky, do 450 Nm",
+      "source": "planeterenault-edc"
+    },
+    {
+      "label": "DW5-7",
+      "value": "7 stupňů, mokré spojky, do 300 Nm, benzinové motory",
+      "source": "planeterenault-edc"
+    },
+    {
+      "label": "DC0-6",
+      "value": "6 stupňů, suché spojky, Twingo III a Smart",
+      "source": "planeterenault-edc"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Renault",
+      "model": "Mégane, Mégane CC, Scénic",
+      "gen": "3. a 4. generace",
+      "years": "od 2010",
+      "engines": "vybrané motory (dCi, TCe)",
+      "drive": "přední",
+      "source": "fichesauto-edc"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio, Captur",
+      "gen": "4. a 5. generace, 1. a 2. generace",
+      "years": "od 2012",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "fichesauto-edc"
+    },
+    {
+      "make": "Renault",
+      "model": "Kadjar, Talisman, Espace",
+      "gen": "Espace 5",
+      "years": "od 2015",
+      "engines": "vybrané motory, mj. dCi 200 (DW6)",
+      "drive": "přední",
+      "source": "fichesauto-edc"
+    },
+    {
+      "make": "Renault",
+      "model": "Twingo",
+      "gen": "III",
+      "years": "od 2014",
+      "engines": "vybrané motory (DC0)",
+      "drive": "zadní",
+      "source": "planeterenault-edc"
+    }
+  ],
+  "carsNote": "Stejné modely se vyráběly s různými verzemi EDC i s manuálem. Údaje o použití **nejsou úplné**. Verzi převodovky ověříme podle VIN a štítku.",
+  "faults": [
+    {
+      "title": "Cukání a rázy, přepnutí do neutrálu",
+      "area": "spojky",
+      "text": "Odborný přehled spolehlivosti uvádí jako typické příznaky **cukání**, hlučné spojky za studena i za tepla a v některých případech **přepnutí do neutrálu** při vysokém zatížení nebo přehřátí. Problémy se podle něj týkaly suchých i mokrých verzí hlavně **před rokem 2017**; novější převodovky jsou spolehlivější.",
+      "basis": "servisni",
+      "sources": [
+        "fichesauto-edc"
+      ]
+    },
+    {
+      "title": "Předčasné opotřebení suchých spojek",
+      "area": "spojky",
+      "text": "U suchých verzí se podle přehledu spojky někdy opotřebovaly už **pod 30 000 km**. Typicky jde o vozy s častou jízdou ve městě a v koloně.",
+      "basis": "servisni",
+      "sources": [
+        "fichesauto-edc"
+      ]
+    },
+    {
+      "title": "Přehřívání a varování převodovky",
+      "area": "olej",
+      "text": "Opakovaná **varování o přehřátí** převodovky patří mezi popisované závady. Suché spojky jsou na teplo citlivé konstrukčně, u mokrých verzí roli hraje stav oleje a chlazení.",
+      "basis": "servisni",
+      "sources": [
+        "fichesauto-edc"
+      ]
+    },
+    {
+      "title": "Netěsnost těsnicího kroužku a software",
+      "area": "tesneni",
+      "text": "Přehled uvádí i **netěsnost těsnicího kroužku** (únik oleje). Část majitelů řešila potíže **přeprogramováním** řídicí jednotky v servisu, jinde se měnila celá převodovka.",
+      "basis": "servisni",
+      "sources": [
+        "fichesauto-edc"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Cukání při rozjezdu",
+      "text": "Škubání nebo nerovnoměrný záběr spojky při rozjezdu a pomalé jízdě.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Ztráta lichých nebo sudých stupňů",
+      "text": "Převodovka přestane řadit polovinu převodů nebo zůstane v jednom stupni.",
+      "icon": "gear"
+    },
+    {
+      "title": "Tvrdé nebo zpožděné řazení",
+      "text": "Rázy při změně stupně, prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Omezená jízda, hlášení poruchy převodovky na displeji.",
+      "icon": "warn"
+    },
+    {
+      "title": "Hluk z převodovky",
+      "text": "Hučení, klepání nebo cvakání, které se mění s rychlostí.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy pod vozem nebo na skříni převodovky.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, teploty a prokluz spojek, polohy řadicích vidliček) a jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje a filtrů",
+      "text": "Výměna oleje dvouspojkové části i převodové části (je-li oddělená) a filtrů podle předpisu výrobce."
+    },
+    {
+      "title": "Oprava mechatroniky",
+      "text": "Diagnostika a oprava řídicí jednotky, snímačů a ventilů, případně výměna s nutným nastavením."
+    },
+    {
+      "title": "Výměna dvojspojky",
+      "text": "Výměna spojkového paketu se základním nastavením a adaptací."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, kontrola ložisek, synchronizace a ozubení, výměna opotřebených dílů."
+    }
+  ],
+  "advice": [
+    "Ověřte si, zda máte suchou (DC4/DC0), nebo mokrou (DW6/DW5) verzi – liší se opravy i ceny.",
+    "U suchých verzí se v koloně vyhněte popojíždění „na spojce“; raději zastavte a rozjeďte se až s mezerou.",
+    "Při cukání nechte prověřit, zda je k dispozici aktualizace softwaru převodovky.",
+    "U mokrých verzí dodržujte výměnu oleje podle předpisu.",
+    "Po výměně spojky je nutná adaptace diagnostikou."
+  ],
+  "faq": [
+    {
+      "q": "Jakou EDC mám?",
+      "a": "Podle motoru a roku výroby to bývá DC4 (suchá, diesely 1.5 dCi), DW5 (mokrá sedmistupňová, benziny TCe) nebo DW6 (mokrá, silnější diesely). Přesně ověříme podle VIN a štítku."
+    },
+    {
+      "q": "Jsou novější EDC spolehlivější?",
+      "a": "Odborný přehled uvádí, že nejvíce potíží měly převodovky před rokem 2017 a novější kusy jsou na tom lépe. Vždy ale rozhoduje údržba a způsob jízdy."
+    },
+    {
+      "q": "Pomůže aktualizace softwaru?",
+      "a": "U části vozů ano, zejména u cukání a hrubého řazení. Při opotřebené spojce nebo poškozené mechatronice software nestačí."
+    },
+    {
+      "q": "Dá se EDC opravit, nebo jen vyměnit?",
+      "a": "Spojky, mechatroniku i těsnění lze opravit. Výměna celé převodovky není vždy nutná – rozhodne diagnostika."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-dvouspojkova-prevodovka.svg",
+      "alt": "Schéma principu dvouspojkové převodovky",
+      "caption": "Zjednodušené schéma principu dvouspojkové převodovky (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "planeterenault-edc",
+      "title": "Transmission EDC",
+      "publisher": "Planète Renault, 2020",
+      "url": "https://www.planeterenault.com/1-gamme/40-technologie/5011-transmission-edc/",
+      "type": "odborny",
+      "note": "Verze DC0, DC4, DW6, DW5, kapacity, výrobce Getrag."
+    },
+    {
+      "id": "fichesauto-edc",
+      "title": "Fiabilité de la boîte EDC : problèmes en série ?",
+      "publisher": "Fiches-auto.fr, 2020",
+      "url": "https://www.fiches-auto.fr/articles-auto/fiabilite/s-2277-fiabilite-de-la-boite-edc-renault.php",
+      "type": "odborny",
+      "note": "Popisované závady, období problémů, modely."
+    }
+  ],
+  "seo": {
+    "title": "Renault EDC (DC4, DW6, DW5) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Dvouspojková převodovka Renault EDC v Mégane, Clio, Captur, Scénic, Kadjar a Talisman: cukání, přehřívání, opotřebení suchých spojek, netěsnosti. Zdroje a oprava.",
+    "h1": "Renault EDC (DC4, DW6, DW5) – závady, příznaky a oprava",
+    "keywords": [
+      "Renault EDC",
+      "EDC DC4",
+      "EDC7",
+      "Mégane EDC závada",
+      "Clio EDC cuká",
+      "oprava EDC"
+    ]
+  },
+  "cta": "Cuká vaše EDC nebo hlásí přehřátí? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "ford-powershift-mps6",
+    "dsg-dq200",
+    "psa-renault-al4-dp0"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/oprava-mechatroniky/",
+      "label": "Oprava mechatroniky"
+    },
+    {
+      "href": "/typy-prevodovek/dsg/",
+      "label": "Dvouspojkové převodovky"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

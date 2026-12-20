@@ -11,7 +11,7 @@ const { b } = Astro.props as { b: (typeof brands)[number] };
 const ph = photos[b.photos] ?? [];
 const hero = ph.length ? { src: ph[0].src.replace('-sm', ''), alt: ph[0].alt, w: 1000, h: Math.round(1000 * ph[0].h / ph[0].w) } : undefined;
 const others = brands.filter((x) => x.slug !== b.slug).map((x) => ({ href: `/znacky/${x.slug}/`, label: x.name }));
-const txMap: Record<string, string[]> = { zf: ['zf-6hp', 'zf-8hp'], 'ford-powershift': ['ford-powershift-dps6'], 'dsg-dq381': ['dsg-dq381', 'dsg-dq250', 'dsg-dq200'], 'nissan-jatco': ['jatco-jf011e'], mitsubishi: ['jatco-jf011e'] };
+const txMap: Record<string, string[]> = { zf: ['zf-6hp', 'zf-8hp'], aisin: ['aisin-aw55-50sn', 'aisin-tf-80sc', 'aisin-tf-60sn-09g'], 'ford-powershift': ['ford-powershift-dps6', 'ford-powershift-mps6'], 'dsg-dq381': ['dsg-dq381', 'dsg-dq250', 'dsg-dq200', 'dsg-dq500'], 'nissan-jatco': ['jatco-jf011e', 'jatco-jf016e-jf017e'], mitsubishi: ['jatco-jf011e', 'jatco-jf016e-jf017e'], toyota: ['toyota-u660e'] };
 const related = [
   { href: '/diagnostika-automaticke-prevodovky/', label: 'Diagnostika převodovky' },
   { href: '/chybove-kody-prevodovek/', label: 'Chybové kódy převodovek' },

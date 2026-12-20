@@ -1,0 +1,319 @@
+{
+  "status": "publikovano",
+  "name": "Subaru Lineartronic (TR580, TR690)",
+  "fullName": "Subaru Lineartronic TR580 / TR690 – plynulá převodovka CVT s řetězem a měničem",
+  "codes": [
+    "Lineartronic",
+    "TR580",
+    "TR690"
+  ],
+  "manufacturer": "Subaru",
+  "group": "Subaru",
+  "category": "cvt",
+  "construction": "cvt",
+  "gears": "plynulá změna převodu (CVT), od 2015 simulované stupně",
+  "clutch": "hydrodynamický měnič s přemostěním",
+  "years": "od roku 2009",
+  "summary": "Řetězová CVT Subaru v Outbacku, Legacy, Foresteru, XV/Crosstreku, Imprezi, Levorgu a WRX. Subaru prodloužilo záruku na CVT na 10 let a vyhlásilo svolávací akci kvůli softwaru, který mohl vést k prokluzu řetězu. Popisujeme závady a opravu.",
+  "intro": "**Lineartronic** je plynulá převodovka (CVT) **Subaru** s **kovovým řetězem** a hydrodynamickým měničem. Poprvé se objevila v páté generaci Legacy a Outbacku pro modelový rok 2010. Existují dvě hlavní verze:\n\n- **TR580** – pro motory s točivým momentem do zhruba **250 Nm** (Impreza, XV/Crosstrek, Forester 2.5, Outback/Legacy 2.5 od 2013),\n- **TR690** – pro silnější motory do **400 Nm** (Outback 3.6, Forester 2.0 turbo, WRX, Levorg 2.0 turbo, Ascent, Outback 2.4 turbo).\n\nVšechny verze se kombinují se stálým pohonem všech kol Subaru, takže součástí převodovky je i spojka rozdělování momentu na zadní nápravu.",
+  "principle": "Převod se mění plynule pomocí **tažného řetězu** mezi dvěma páry kuželových řemenic. Hydraulika mění jejich rozevření; **sekundární tlak** zajišťuje přítlak řemenic k řetězu. Pokud klesne, řetěz prokluzuje a poškozuje sebe i řemenice.\n\nK rozjezdu slouží **hydrodynamický měnič** s přemosťovací spojkou. Od roku 2015 software v některých situacích simuluje stupně. Pohon zadní nápravy řídí elektrohydraulická spojka (transfer clutch) ovládaná solenoidem.",
+  "specs": [
+    {
+      "label": "Převod výkonu",
+      "value": "kovový tažný řetěz mezi kuželovými řemenicemi",
+      "source": "wiki-subaru-tr"
+    },
+    {
+      "label": "Rozjezdový prvek",
+      "value": "hydrodynamický měnič",
+      "source": "wiki-subaru-tr"
+    },
+    {
+      "label": "TR580",
+      "value": "do 250 Nm",
+      "source": "wiki-subaru-tr"
+    },
+    {
+      "label": "TR690",
+      "value": "do 400 Nm",
+      "source": "wiki-subaru-tr"
+    },
+    {
+      "label": "Převodový rozsah",
+      "value": "přibližně 4,00 až 0,45",
+      "source": "gears-subaru"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Subaru",
+      "model": "Outback, Legacy",
+      "gen": "5. až 7. generace",
+      "years": "od 2009",
+      "engines": "2.5, 3.6, 2.4 turbo",
+      "drive": "4x4",
+      "source": "wiki-subaru-tr"
+    },
+    {
+      "make": "Subaru",
+      "model": "Forester",
+      "gen": "SJ, SK",
+      "years": "od 2013",
+      "engines": "2.0, 2.5, 2.0 turbo",
+      "drive": "4x4",
+      "source": "wiki-subaru-tr"
+    },
+    {
+      "make": "Subaru",
+      "model": "XV (Crosstrek), Impreza",
+      "gen": "",
+      "years": "od 2012",
+      "engines": "2.0, 2.5",
+      "drive": "4x4",
+      "source": "wiki-subaru-tr"
+    },
+    {
+      "make": "Subaru",
+      "model": "Levorg, WRX",
+      "gen": "",
+      "years": "od 2014",
+      "engines": "1.6 turbo, 2.0 turbo, 2.4 turbo",
+      "drive": "4x4",
+      "source": "wiki-subaru-tr"
+    },
+    {
+      "make": "Subaru",
+      "model": "Ascent",
+      "gen": "",
+      "years": "od 2019",
+      "engines": "2.4 turbo",
+      "drive": "4x4",
+      "source": "nhtsa-21v955"
+    }
+  ],
+  "carsNote": "Přiřazení TR580 a TR690 k jednotlivým modelům se podle zdrojů v některých letech liší. Údaje o použití **nejsou úplné**. Verzi převodovky ověříme podle VIN.",
+  "faults": [
+    {
+      "title": "Prodloužená záruka na CVT",
+      "area": "mechanika",
+      "text": "Subaru v USA prodloužilo záruku na CVT z 5 let / 60 000 mil na **10 let / 100 000 mil** – nejprve pro modely **2010–2015** (Legacy, Outback, Impreza, Crosstrek, Forester, WRX; přibližně 1,5 milionu vozů), v roce 2018 také pro modely **2016–2017**. Kryje mimo jiné **měnič a jeho těsnění, hydraulický blok a přední těsnění čerpadla**. Subaru uvádí, že nejde o reakci na konkrétní závadu; v Kanadě běžel obdobný program 10 let / 160 000 km.",
+      "basis": "oficialni",
+      "sources": [
+        "subaru-tsb-16-115-18",
+        "carcomplaints-2017",
+        "subaru-ca"
+      ]
+    },
+    {
+      "title": "Software a prokluz řetězu (svolávací akce)",
+      "area": "software",
+      "text": "Svolávací akce **21V955** se týkala **Ascent 2019–2020** a **Legacy/Outback 2020** (téměř 200 000 vozů). Chybný program řídicí jednotky mohl při zařazení D nebo R hned po nastartování sepnout spojku dřív, než byl dostatečný přítlak řemenic. **Řetěz mohl prokluzovat**, vodítko řetězu se mohlo rozlomit a v krajním případě se řetěz **přetrhnout se ztrátou pohonu**. Náprava: přeprogramování, kontrola vodítka a při poškození výměna převodovky.",
+      "basis": "oficialni",
+      "sources": [
+        "nhtsa-21v955"
+      ]
+    },
+    {
+      "title": "Měnič, přemostění a solenoidy",
+      "area": "menic",
+      "text": "Odborný časopis popisuje u starších kusů (do 2014) **měnič, který se při zastavení neodpojí** (opotřebená axiální podložka), **chybějící přemostění** s kódem **P2763** (solenoid přemostění – Subaru jej samostatně nedodává, mění se hydraulický blok) a poruchy **solenoidu spojky pohonu zadních kol**.",
+      "basis": "servisni",
+      "sources": [
+        "gears-subaru"
+      ]
+    },
+    {
+      "title": "Chvění a cukání",
+      "area": "spojky",
+      "text": "Majitelé popisují **chvění, cukání a zhasínání motoru při brzdění** do zastavení. Příčinou bývá měnič, přemostění nebo software; tvrdé zařazení se řeší nejprve odstraněním chyb a procedurou naučení tlaků.",
+      "basis": "servisni",
+      "sources": [
+        "carcomplaints-2017",
+        "gears-subaru"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Chvění při rozjezdu",
+      "text": "Vibrace nebo cukání při rozjezdu a pomalém zrychlování.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz a snížený záběr",
+      "text": "Otáčky rostou, ale vůz zrychluje hůř.",
+      "icon": "slip"
+    },
+    {
+      "title": "Hučení nebo vytí",
+      "text": "Hluk z převodovky, který sílí se zatížením nebo rychlostí.",
+      "icon": "noise"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Omezený výkon, rozsvícená kontrolka nebo hlášení převodovky.",
+      "icon": "warn"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Potíže po zahřátí",
+      "text": "Převodovka jede za studena dobře, po zahřátí se objeví závada.",
+      "icon": "gear"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (otáčky řemenic, tlaky, teplota oleje) a jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje CVT",
+      "text": "Výměna předepsaného oleje a filtrů podle údajů výrobce, kontrola hladiny při správné teplotě."
+    },
+    {
+      "title": "Software a adaptace",
+      "text": "Ověření aktuálního softwaru a provedení adaptací po opravě."
+    },
+    {
+      "title": "Oprava řízení a hydrauliky",
+      "text": "Výměna vadných snímačů, ventilů nebo řídicí jednotky, oprava hydraulického bloku."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při opotřebení řemene či řetězu, řemenic nebo ložisek rozebrání a výměna dílů."
+    }
+  ],
+  "advice": [
+    "U vozů dovezených ze zámoří ověřte podle VIN, zda proběhla svolávací akce nebo aktualizace softwaru převodovky.",
+    "Chvění při rozjezdu a zastavování nechte prověřit včas – často jde o měnič nebo přemostění.",
+    "Olej měňte jen předepsaným typem Subaru CVTF; při náročném provozu (tažení, hory) v kratším intervalu.",
+    "Po opravě je nutné provést procedury učení tlaků a adaptací.",
+    "Nikdy nejezděte s rozdílnými pneumatikami na nápravách – zatěžujete spojku pohonu všech kol."
+  ],
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi TR580 a TR690?",
+      "a": "TR580 je pro motory do zhruba 250 Nm, TR690 pro silnější motory do 400 Nm. TR690 je delší a má jiné uspořádání spojek pro jízdu vpřed a vzad."
+    },
+    {
+      "q": "Platí prodloužená záruka i v Česku?",
+      "a": "Dohledané programy byly vyhlášeny pro USA a Kanadu. Zda se nějaký program týká vašeho vozu, ověří autorizovaný servis Subaru podle VIN."
+    },
+    {
+      "q": "Má Lineartronic řemen, nebo řetěz?",
+      "a": "Řetěz. Převod výkonu zajišťuje kovový tažný řetěz mezi kuželovými řemenicemi, rozjezd hydrodynamický měnič."
+    },
+    {
+      "q": "Je olej v Lineartronicu celoživotní?",
+      "a": "Subaru jej u běžného provozu často uvádí jako celoživotní, v Kanadě ale předepisuje výměnu po 5–6 letech. Pravidelná výměna prodlužuje životnost."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-cvt-variator.svg",
+      "alt": "Schéma principu plynulé převodovky CVT s řemenicemi",
+      "caption": "Zjednodušené schéma principu plynulé převodovky CVT (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "subaru-tsb-16-115-18",
+      "title": "TSB 16-115-18: CVT warranty extension (2016–2017 models)",
+      "publisher": "Subaru of America, 6. 9. 2018 (archiv NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10146475-9999.pdf",
+      "type": "oficialni",
+      "note": "Prodloužení na 10 let / 100 000 mil, kryté díly."
+    },
+    {
+      "id": "carcomplaints-2017",
+      "title": "Subaru transmission warranty extension",
+      "publisher": "CarComplaints.com, 28. 11. 2017",
+      "url": "https://carcomplaints.com/news/2017/subaru-transmission-warranty-extension.shtml",
+      "type": "odborny",
+      "note": "Prodloužení pro modely 2010–2015, rozsah, popisy majitelů."
+    },
+    {
+      "id": "subaru-ca",
+      "title": "CVT Warranty Enhancement Program",
+      "publisher": "Subaru Canada, 11/2018",
+      "url": "https://www.subaru.ca/cvtprogram",
+      "type": "oficialni",
+      "note": "Program 10 let / 160 000 km, intervaly oleje."
+    },
+    {
+      "id": "nhtsa-21v955",
+      "title": "Recall 21V-955: CVT – improper TCU program, drive chain may slip",
+      "publisher": "Subaru of America / NHTSA, 2021–2022",
+      "url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V955-7341.PDF",
+      "type": "svolavaci",
+      "note": "Dotčené vozy, příčina, následky, náprava."
+    },
+    {
+      "id": "wiki-subaru-tr",
+      "title": "List of Subaru transmissions",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Subaru_transmissions",
+      "type": "souhrnny",
+      "note": "Verze TR580 a TR690, kapacity, použití."
+    },
+    {
+      "id": "gears-subaru",
+      "title": "Worth another look: Subaru Lineartronic failures, faults and fixes",
+      "publisher": "GEARS Magazine, 5/2022",
+      "url": "https://gearsmagazine.com/magazine/worth-another-look-subaru-lineartronic-failures-faults-and-fixes/",
+      "type": "odborny",
+      "note": "Měnič, P2763, solenoidy, sekundární tlak."
+    }
+  ],
+  "seo": {
+    "title": "Subaru Lineartronic (TR580, TR690) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "CVT Subaru Lineartronic v Outbacku, Foresteru, XV, Imprezi a Levorgu: prodloužená záruka, svolávací akce kvůli prokluzu řetězu, měnič, P2763. Zdroje a oprava.",
+    "h1": "Subaru Lineartronic (TR580, TR690) – závady, příznaky a oprava",
+    "keywords": [
+      "Lineartronic",
+      "TR580",
+      "TR690",
+      "Subaru CVT závada",
+      "Outback CVT",
+      "Forester CVT chvění",
+      "oprava CVT Subaru"
+    ]
+  },
+  "cta": "Chvěje se vaše Subaru při rozjezdu? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "jatco-jf016e-jf017e",
+    "jatco-jf011e",
+    "audi-multitronic-0aw"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/typy-prevodovek/cvt/",
+      "label": "Převodovky CVT"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v převodovce"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

@@ -1,0 +1,344 @@
+{
+  "status": "publikovano",
+  "name": "DSG DQ500 (0BH, 0BT)",
+  "fullName": "DSG DQ500 – sedmistupňová dvouspojková převodovka s mokrými spojkami pro vysoký točivý moment",
+  "codes": [
+    "DQ500",
+    "0BH",
+    "0BT",
+    "0DL"
+  ],
+  "manufacturer": "Volkswagen",
+  "group": "Volkswagen Group",
+  "category": "dsg",
+  "construction": "dct",
+  "gears": "7 stupňů",
+  "clutch": "dvě mokré lamelové spojky v olejové lázni",
+  "years": "od roku 2009",
+  "summary": "Nejsilnější příčná sedmistupňová DSG koncernu VW pro točivý moment 500–600 Nm. Najdete ji ve VW Transporter T5/T6, Tiguan, Sharan, Passat, Škoda Kodiaq i Audi Q3 a RS3. Typické jsou potíže mechatroniky, snímačů tlaku a zanesení chladiče oleje.",
+  "intro": "**DQ500** je sedmistupňová dvouspojková převodovka koncernu Volkswagen s **mokrými spojkami**. Vznikla pro motory s vysokým točivým momentem a pro těžší vozy, kde už nestačí suchá DQ200. Ve verzi pro osobní vozy (kód **0BH**) se objevila kolem roku 2009–2010, verze pro užitkový Transporter nese kód **0BT**. Modernizovaná verze pro platformu MQB se označuje **0DL**.\n\nPřevodovka se používá s pohonem předních i všech kol a s benzinovými i naftovými motory do zhruba 2,5 litru – od 2.0 TDI v Transporteru až po pětiválec 2.5 TFSI v Audi RS3. Podle technických přehledů je dimenzována na 500 Nm, zesílené verze na 600 Nm.",
+  "principle": "Převodovka má dvě vstupní hřídele: jedna nese liché stupně, druhá sudé a zpátečku. Každou hřídel ovládá vlastní **mokrá lamelová spojka**. Zatímco jedna spojka přenáší výkon, ve druhé větvi je už předřazen další stupeň a řazení proběhne přepnutím spojek bez přerušení tahu.\n\nSpojky i řazení ovládá **mechatronika** – řídicí jednotka spojená s hydraulickým blokem, ventily a snímači tlaku. Spojky pracují v oleji, který je zároveň chladí; proto je důležitý stav oleje, filtru a chladiče. Nečistoty z opotřebených spojek mohou zanášet ventily mechatroniky.",
+  "specs": [
+    {
+      "label": "Počet stupňů",
+      "value": "7 vpřed + zpátečka",
+      "source": "gearboxlist-dq500"
+    },
+    {
+      "label": "Spojky",
+      "value": "dvě mokré lamelové spojky",
+      "source": "go4trans-dq500"
+    },
+    {
+      "label": "Uvedení",
+      "value": "září 2009, poprvé ve VW Transporter T5 2.0 TDI",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "až 600 Nm (základní verze 500 Nm)",
+      "source": "wiki-dsg"
+    },
+    {
+      "label": "Pohon",
+      "value": "přední kola nebo všechna kola",
+      "source": "gearboxlist-dq500"
+    },
+    {
+      "label": "Kódy",
+      "value": "0BH (osobní vozy), 0BT (Transporter), 0DL (modernizovaná verze MQB)",
+      "source": "gearboxlist-dq500"
+    },
+    {
+      "label": "Olejová náplň",
+      "value": "olej VW G 052 182, přibližně 7,1–7,6 l (podle verze)",
+      "source": "gearboxlist-dq500"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Volkswagen",
+      "model": "Transporter, Multivan, Caravelle",
+      "gen": "T5, T6",
+      "years": "2009–2015 (T5), od 2015 (T6)",
+      "engines": "2.0 TDI, 2.0 TSI",
+      "drive": "přední / 4MOTION",
+      "source": "gearboxlist-dq500"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "gen": "1. a 2. generace",
+      "years": "od 2010",
+      "engines": "2.0 TSI, 2.0 TDI",
+      "drive": "přední / 4MOTION",
+      "source": "gearboxlist-dq500"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Sharan, Passat, Arteon",
+      "gen": "Sharan 2, Passat B8",
+      "years": "podle modelu",
+      "engines": "silnější motory 2.0",
+      "drive": "přední / 4MOTION",
+      "source": "gearboxlist-dq500"
+    },
+    {
+      "make": "Škoda",
+      "model": "Kodiaq, Superb",
+      "gen": "podle modelu",
+      "years": "podle modelu",
+      "engines": "silnější motory 2.0",
+      "drive": "přední / 4x4",
+      "source": "gearboxlist-dq500"
+    },
+    {
+      "make": "Audi",
+      "model": "Q3, A3, TT RS, RS3",
+      "gen": "podle modelu",
+      "years": "od 2011",
+      "engines": "2.0 TFSI/TDI, 2.5 TFSI",
+      "drive": "přední / quattro",
+      "source": "gearboxlist-dq500"
+    },
+    {
+      "make": "SEAT",
+      "model": "Alhambra",
+      "gen": "2. generace",
+      "years": "podle modelu",
+      "engines": "silnější motory 2.0",
+      "drive": "přední",
+      "source": "gearboxlist-dq500"
+    }
+  ],
+  "carsNote": "Stejné modely se vyráběly i s jinými převodovkami DSG (DQ200, DQ250, DQ381) nebo s manuálem. Údaje o použití pocházejí z technických přehledů a **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku převodovky.",
+  "faults": [
+    {
+      "title": "Zanesení ventilů mechatroniky",
+      "area": "mechatronika",
+      "text": "Technické přehledy popisují, že otěr z opotřebených mokrých spojek se dostává do oleje a **zanáší ventily (solenoidy) mechatroniky**. Projevuje se tvrdým nebo nepřesným řazením, rázy a postupně i nouzovým režimem. Proto je u DQ500 důležitá pravidelná výměna oleje a filtru.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-dq500",
+        "go4trans-dq500"
+      ]
+    },
+    {
+      "title": "Porucha řídicí elektroniky mechatroniky",
+      "area": "elektronika",
+      "text": "Elektronická deska řídicí jednotky může selhat po **přehřívání**, například při zaneseném chladiči oleje. Servisní zdroje uvádějí, že vadnou desku obvykle nelze opravit a jednotka se vyměňuje. Typické chybové kódy jsou mimo jiné **P176A, P176C, P175D a P0607**.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-dq500",
+        "ecutesting-dq500"
+      ]
+    },
+    {
+      "title": "Vadný snímač tlaku – ztráta lichých nebo sudých stupňů",
+      "area": "elektronika",
+      "text": "Při závadě snímače tlaku některé větve převodovka vyřadí polovinu stupňů – jede jen na liché, nebo jen na sudé převody. Podle technického přehledu se tato závada objevuje typicky po **100–150 tisících km**.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-dq500",
+        "ecutesting-dq500"
+      ]
+    },
+    {
+      "title": "Zanesený chladič oleje a přehřívání",
+      "area": "olej",
+      "text": "Mokré spojky chladí olej, který prochází chladičem. Při intenzivním provozu (tažení, plně naložený Transporter) se chladič může **zanést po 3–5 letech**. Následuje přehřívání oleje, rychlejší opotřebení spojek a riziko poškození elektroniky.",
+      "basis": "servisni",
+      "sources": [
+        "go4trans-dq500"
+      ]
+    },
+    {
+      "title": "Opotřebení spojek a dvouhmotového setrvačníku",
+      "area": "spojky",
+      "text": "Při vysokém zatížení a častých rozjezdech se opotřebovávají lamely spojek. Přehled uvádí i závady dvouhmotového setrvačníku, synchronizačních kroužků a u přetížených (upravených) vozů i diferenciálu. Rozsah opotřebení lze přesně posoudit až po diagnostice a demontáži.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-dq500"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Cukání při rozjezdu",
+      "text": "Škubání nebo nerovnoměrný záběr spojky při rozjezdu a pomalé jízdě.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Ztráta lichých nebo sudých stupňů",
+      "text": "Převodovka přestane řadit polovinu převodů nebo zůstane v jednom stupni.",
+      "icon": "gear"
+    },
+    {
+      "title": "Tvrdé nebo zpožděné řazení",
+      "text": "Rázy při změně stupně, prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Omezená jízda, hlášení poruchy převodovky na displeji.",
+      "icon": "warn"
+    },
+    {
+      "title": "Hluk z převodovky",
+      "text": "Hučení, klepání nebo cvakání, které se mění s rychlostí.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy pod vozem nebo na skříni převodovky.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, teploty a prokluz spojek, polohy řadicích vidliček) a jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje a filtrů",
+      "text": "Výměna oleje dvouspojkové části i převodové části (je-li oddělená) a filtrů podle předpisu výrobce."
+    },
+    {
+      "title": "Oprava mechatroniky",
+      "text": "Diagnostika a oprava řídicí jednotky, snímačů a ventilů, případně výměna s nutným nastavením."
+    },
+    {
+      "title": "Výměna dvojspojky",
+      "text": "Výměna spojkového paketu se základním nastavením a adaptací."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, kontrola ložisek, synchronizace a ozubení, výměna opotřebených dílů."
+    }
+  ],
+  "advice": [
+    "Dodržujte intervaly výměny oleje a filtru – technický přehled uvádí 60 000 km, při tažení a v užitkovém provozu se vyplatí kratší interval.",
+    "U Transporteru a vozů, které táhnou přívěs, nechte zkontrolovat průchodnost chladiče oleje převodovky.",
+    "Při první ztrátě lichých nebo sudých stupňů nejezděte dál v nouzovém režimu, nechte načíst chyby.",
+    "Po výměně mechatroniky je nutné přenést kódování a provést základní nastavení diagnostikou – bez něj převodovka nemusí zařadit.",
+    "Používejte jen olej podle specifikace VW pro DQ500."
+  ],
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi DQ500 a DQ200?",
+      "a": "DQ200 má suché spojky a je určena pro menší motory. DQ500 má mokré spojky v oleji a je dimenzována na točivý moment 500–600 Nm, proto se používá ve větších a těžších vozech."
+    },
+    {
+      "q": "Jak poznám, že mám DQ500?",
+      "a": "Podle kódu převodovky na štítku nebo v datech vozu (0BH, 0BT, 0DL). Jen podle modelu to nepoznáte – například Tiguan se vyráběl s DQ250, DQ381 i DQ500. Převodovku ověříme podle VIN."
+    },
+    {
+      "q": "Jede převodovka jen na liché nebo sudé stupně. Co to znamená?",
+      "a": "Řídicí jednotka odpojila jednu větev převodovky. Častou příčinou je snímač tlaku nebo závada mechatroniky, ale může jít i o spojku. Rozhodne diagnostika a živá data."
+    },
+    {
+      "q": "Jak často měnit olej v DQ500?",
+      "a": "Technické přehledy uvádějí interval 60 000 km. Vždy se řiďte údaji výrobce pro konkrétní vůz; při tažení a v užitkovém provozu doporučujeme interval zkrátit."
+    },
+    {
+      "q": "Dá se mechatronika DQ500 opravit?",
+      "a": "Závady ventilů a snímačů lze často řešit opravou. Při poškození elektronické desky po přehřátí se řídicí jednotka obvykle vyměňuje. Po výměně je nutné přenést kódování původní jednotky a provést základní nastavení."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-dvouspojkova-prevodovka.svg",
+      "alt": "Schéma principu dvouspojkové převodovky",
+      "caption": "Zjednodušené schéma principu dvouspojkové převodovky (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-dsg",
+      "title": "Direct-shift gearbox – DQ500",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Direct-shift_gearbox",
+      "type": "souhrnny",
+      "note": "Uvedení 2009, kapacita 600 Nm, první vozy."
+    },
+    {
+      "id": "rosstech-dq500",
+      "title": "7-Speed Direct Shift Gearbox (DSG/0BH/0BT)",
+      "publisher": "Ross-Tech Wiki",
+      "url": "https://wiki.ross-tech.com/wiki/index.php/7-Speed_Direct_Shift_Gearbox_(DSG/0BH/0BT)",
+      "type": "technicky",
+      "note": "Kódování a základní nastavení po výměně mechatroniky."
+    },
+    {
+      "id": "gearboxlist-dq500",
+      "title": "Volkswagen DQ500 – technical data, problems",
+      "publisher": "Gearboxlist.com",
+      "url": "https://gearboxlist.com/volkswagen/dq500/",
+      "type": "souhrnny",
+      "note": "Kódy, kapacita, olej, interval, seznam vozů, typické závady."
+    },
+    {
+      "id": "go4trans-dq500",
+      "title": "DQ500 transmission – repair guidelines, problems",
+      "publisher": "Go4Trans",
+      "url": "https://go4trans.com/transmission/dq500",
+      "type": "technicky",
+      "note": "Mokré spojky, zanášení chladiče a mechatroniky."
+    },
+    {
+      "id": "ecutesting-dq500",
+      "title": "VW Tiguan and Transporter DQ500 mechatronic repair",
+      "publisher": "ECU Testing",
+      "url": "https://www.ecutesting.com/common-faults/volkswagen/vw-dq500-mechatronic-repair/",
+      "type": "technicky",
+      "note": "Specializovaná opravna řídicích jednotek; příznaky a chybové kódy."
+    }
+  ],
+  "seo": {
+    "title": "DSG DQ500 (0BH, 0BT) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Sedmistupňová DSG DQ500 s mokrými spojkami v Transporter T5/T6, Tiguan, Kodiaq a Audi Q3: mechatronika, snímač tlaku, chladič oleje. Příznaky, zdroje a oprava.",
+    "h1": "DSG DQ500 (0BH, 0BT) – závady, příznaky a oprava",
+    "keywords": [
+      "DQ500",
+      "0BH",
+      "0BT",
+      "DSG Transporter T6",
+      "DSG Tiguan závada",
+      "mechatronika DQ500",
+      "oprava DSG DQ500"
+    ]
+  },
+  "cta": "Řadí vaše DQ500 jen liché nebo sudé stupně? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "dsg-dq250",
+    "dsg-dq381",
+    "dsg-dq200"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/oprava-mechatroniky/",
+      "label": "Oprava mechatroniky"
+    },
+    {
+      "href": "/typy-prevodovek/dsg/",
+      "label": "Dvouspojkové převodovky"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

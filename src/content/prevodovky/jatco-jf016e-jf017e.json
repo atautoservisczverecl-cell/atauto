@@ -1,0 +1,319 @@
+{
+  "status": "publikovano",
+  "name": "Jatco JF016E / JF017E (CVT8)",
+  "fullName": "Jatco JF016E / JF017E (CVT8) – plynulé převodovky CVT pro Nissan, Renault a Mitsubishi",
+  "codes": [
+    "JF016E",
+    "JF017E",
+    "CVT8",
+    "RE0F10D",
+    "RE0F10F",
+    "RE0F10E",
+    "RE0F10G",
+    "FK0"
+  ],
+  "manufacturer": "Jatco",
+  "group": "Jatco (Nissan)",
+  "category": "cvt",
+  "construction": "cvt",
+  "gears": "plynulá změna převodu (CVT)",
+  "clutch": "hydrodynamický měnič s přemostěním",
+  "years": "od roku 2012",
+  "summary": "Nástupce JF011E v Nissan Qashqai J11, X-Trail T32, Rogue, Altima, Murano a Renault Koleos. Nissan v USA kvůli nim vyhlásil servisní kampaň s přeprogramováním a prodloužil záruku na 7 let / 84 000 mil. Popisujeme příznaky, příčiny a opravu.",
+  "intro": "**JF016E** a **JF017E** jsou plynulé převodovky (CVT) japonského výrobce **Jatco**, souhrnně označované **CVT8**. Od roku **2012** nahradily starší [JF011E](/problematicke-automaticke-prevodovky/jatco-jf011e/). Nissan je označuje kódy **RE0F10D/F** (JF016E) a **RE0F10E/G** (JF017E), Renault mimo jiné **FK0**.\n\n**JF016E** je určena pro motory do zhruba 2,5 l a točivý moment kolem **250 Nm** – typicky Qashqai J11, X-Trail T32, Rogue a Altima. **JF017E** je silnější (podle verze až **380 Nm**) a používá se ve větších vozech jako Murano, Pathfinder a Infiniti QX60, ale i v některých verzích Qashqai a X-Trail. Obě převodovky mají stejný typ problémů, ale liší se díly – typ proto vždy ověřujeme podle VIN.",
+  "principle": "Převod se mění plynule pomocí **ocelového řemene** (u JF017E ve verzi RE0F10G **tažného řetězu**) mezi dvěma páry kuželových řemenic. Hydraulika mění rozevření řemenic podle tlaku, který řídí elektronika přes solenoidy v hydraulickém bloku.\n\nK rozjezdu slouží **hydrodynamický měnič** s přemosťovací spojkou. Pokud hydraulický tlak klesne, řemen začne na řemenicích prokluzovat a poškozuje jejich povrch – proto jsou u CVT kritické tlak oleje, jeho čistota a software.",
+  "specs": [
+    {
+      "label": "Začátek výroby",
+      "value": "2012",
+      "source": "gearboxlist-jf016e"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "JF016E cca 250 Nm, JF017E až 380 Nm (verze s řetězem)",
+      "source": "gearboxlist-jf017e"
+    },
+    {
+      "label": "Převod výkonu",
+      "value": "ocelový tlačný řemen, u RE0F10G tažný řetěz",
+      "source": "gearboxlist-jf017e"
+    },
+    {
+      "label": "Rozjezdový prvek",
+      "value": "hydrodynamický měnič",
+      "source": "gearboxlist-jf016e"
+    },
+    {
+      "label": "Olej",
+      "value": "Nissan CVT Fluid NS-3, celkem cca 7,9–8,2 l",
+      "source": "gearboxlist-jf016e"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "gen": "J11",
+      "years": "od 2013",
+      "engines": "vybrané motory s CVT (Xtronic)",
+      "drive": "přední / všech kol",
+      "source": "gearboxlist-jf016e"
+    },
+    {
+      "make": "Nissan",
+      "model": "X-Trail, Rogue",
+      "gen": "T32",
+      "years": "od 2013",
+      "engines": "vybrané motory s CVT",
+      "drive": "přední / všech kol",
+      "source": "nissan-pc490"
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "gen": "L33, L34",
+      "years": "od 2013",
+      "engines": "vybrané motory",
+      "drive": "přední",
+      "source": "nissan-pc490"
+    },
+    {
+      "make": "Nissan",
+      "model": "Murano, Pathfinder",
+      "gen": "Z52, R52",
+      "years": "2012–2021 podle modelu",
+      "engines": "3.5 V6 (JF017E)",
+      "drive": "přední / všech kol",
+      "source": "gearboxlist-jf017e"
+    },
+    {
+      "make": "Renault",
+      "model": "Koleos",
+      "gen": "1. a 2. generace",
+      "years": "od 2013",
+      "engines": "vybrané motory",
+      "drive": "přední / 4x4",
+      "source": "gearboxlist-jf016e"
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX60",
+      "gen": "",
+      "years": "2013–2020",
+      "engines": "3.5 V6 (JF017E)",
+      "drive": "přední / AWD",
+      "source": "gearboxlist-jf017e"
+    }
+  ],
+  "carsNote": "Nissan a Renault používají v podobných vozech i jiné CVT Jatco (např. JF015E pro menší motory). Údaje o použití pocházejí z technických přehledů a dokumentů Nissanu a **nejsou úplné**. Typ převodovky ověříme podle VIN.",
+  "faults": [
+    {
+      "title": "Pokles hydraulického tlaku a prokluz řemene",
+      "area": "software",
+      "text": "Nissan v prosinci 2016 vyhlásil v USA dobrovolnou servisní kampaň **PC490 „CVT Reprogramming“** pro **Altima (L33) 2013–2016** a **Rogue (T32) 2014–2016**, celkem přes 1,6 milionu vozů. Podle Nissanu může **klesnout hydraulický tlak a řemen v CVT prokluzuje**; rozsvítí se kontrolka s kódem **P0776** a u některých vozů se zhorší zrychlení. Nápravou bylo **přeprogramování softwaru CVT** bez výměny dílů.",
+      "basis": "oficialni",
+      "sources": [
+        "nissan-pc490"
+      ]
+    },
+    {
+      "title": "Prodloužená záruka na CVT (Rogue, Pathfinder)",
+      "area": "mechanika",
+      "text": "V roce 2022 Nissan v USA prodloužil záruku na CVT u **Rogue (T32) 2014–2018**, **Rogue Select 2015** a **Pathfinder (R52) 2015–2018** z 5 let / 60 000 mil na **7 let / 84 000 mil**. Záruka kryje převodovku včetně **hydraulického bloku, měniče, chladiče** a přeprogramování řídicí jednotky. Šlo o součást vyrovnání hromadné žaloby, ne o svolávací akci; ukazuje ale, které díly výrobce považoval za rizikové.",
+      "basis": "oficialni",
+      "sources": [
+        "nissan-warranty-2022"
+      ]
+    },
+    {
+      "title": "Zanesený přetlakový ventil čerpadla a hydraulický blok",
+      "area": "hydraulika",
+      "text": "Technické přehledy uvádějí, že otěr zanáší nejprve **přetlakový ventil čerpadla**, což způsobuje rázy a vibrace. Při poruše regulačního solenoidu se obvykle mění celý **hydraulický blok**. U prvních let výroby (2012–2013) se popisují i vady hydraulického bloku a softwaru, které vedly k **poškození povrchu řemenice**.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-jf016e",
+        "gearboxlist-jf017e"
+      ]
+    },
+    {
+      "title": "Zanesený chladič oleje a přehřívání (JF017E)",
+      "area": "olej",
+      "text": "Chladič oleje je u JF017E umístěn za podběhem předního kola a snadno se **zanáší nečistotami**. Následuje přehřívání oleje a ochranný režim. Při častých rozjezdech z místa se popisuje i opotřebení drážkování.",
+      "basis": "servisni",
+      "sources": [
+        "gearboxlist-jf017e"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Chvění při rozjezdu",
+      "text": "Vibrace nebo cukání při rozjezdu a pomalém zrychlování.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz a snížený záběr",
+      "text": "Otáčky rostou, ale vůz zrychluje hůř.",
+      "icon": "slip"
+    },
+    {
+      "title": "Hučení nebo vytí",
+      "text": "Hluk z převodovky, který sílí se zatížením nebo rychlostí.",
+      "icon": "noise"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Omezený výkon, rozsvícená kontrolka nebo hlášení převodovky.",
+      "icon": "warn"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R.",
+      "icon": "delay"
+    },
+    {
+      "title": "Potíže po zahřátí",
+      "text": "Převodovka jede za studena dobře, po zahřátí se objeví závada.",
+      "icon": "gear"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (otáčky řemenic, tlaky, teplota oleje) a jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje CVT",
+      "text": "Výměna předepsaného oleje a filtrů podle údajů výrobce, kontrola hladiny při správné teplotě."
+    },
+    {
+      "title": "Software a adaptace",
+      "text": "Ověření aktuálního softwaru a provedení adaptací po opravě."
+    },
+    {
+      "title": "Oprava řízení a hydrauliky",
+      "text": "Výměna vadných snímačů, ventilů nebo řídicí jednotky, oprava hydraulického bloku."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Při opotřebení řemene či řetězu, řemenic nebo ložisek rozebrání a výměna dílů."
+    }
+  ],
+  "advice": [
+    "Při kontrolce motoru s kódem P0776 nebo zhoršeném zrychlení nechte zkontrolovat tlak a software CVT.",
+    "U vozů dovezených z USA ověřte podle VIN, zda proběhla kampaň Nissanu s přeprogramováním.",
+    "Olej CVT měňte pravidelně a jen podle specifikace Nissan (NS-3); technický přehled uvádí 50 000 km.",
+    "Při přehřívání převodovky zkontrolujte a vyčistěte chladič oleje.",
+    "Chvění nebo vytí neodkládejte – poškození řemene a řemenic se zhoršuje."
+  ],
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi JF016E a JF017E?",
+      "a": "JF016E je určena pro motory s nižším točivým momentem (kolem 250 Nm), JF017E pro silnější motory (až 380 Nm ve verzi s řetězem). Liší se díly, proto typ ověřujeme podle VIN."
+    },
+    {
+      "q": "Týká se kampaň Nissanu i evropských vozů?",
+      "a": "Dokumenty, ze kterých vycházíme, se týkají vozů pro americký trh (Altima, Rogue, Pathfinder). Evropský Qashqai J11 a X-Trail T32 v nich jmenovány nejsou. Stav konkrétního vozu ověří autorizovaný servis podle VIN."
+    },
+    {
+      "q": "Opraví přeprogramování už poškozenou převodovku?",
+      "a": "Ne. Software má zabránit prokluzu řemene. Pokud už jsou řemen nebo řemenice poškozené, je nutná mechanická oprava."
+    },
+    {
+      "q": "Jak poznám, jakou CVT mám?",
+      "a": "Podle štítku převodovky nebo dat vozu. Stejné modely se vyráběly i s jinými CVT Jatco, proto jen podle modelu typ neurčujte."
+    },
+    {
+      "q": "Jak často měnit olej v CVT8?",
+      "a": "Technický přehled uvádí orientačně 50 000 km. Vždy používejte olej předepsaný výrobcem vozu."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-cvt-variator.svg",
+      "alt": "Schéma principu plynulé převodovky CVT s řemenicemi",
+      "caption": "Zjednodušené schéma principu plynulé převodovky CVT (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nissan-pc490",
+      "title": "Voluntary Service Campaign PC490 – CVT Reprogramming (Altima, Rogue)",
+      "publisher": "Nissan North America, 9. 12. 2016 (archiv NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10109117-9999.pdf",
+      "type": "oficialni",
+      "note": "Pokles tlaku, prokluz řemene, kód P0776, přeprogramování."
+    },
+    {
+      "id": "nissan-warranty-2022",
+      "title": "CVT Warranty Extension – Rogue and Pathfinder",
+      "publisher": "Nissan North America, 2022 (archiv NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10219015-0001.pdf",
+      "type": "oficialni",
+      "note": "Prodloužení záruky na 84 měsíců / 84 000 mil, kryté díly."
+    },
+    {
+      "id": "gearboxlist-jf016e",
+      "title": "Jatco JF016E – technical data, problems",
+      "publisher": "Gearboxlist.com",
+      "url": "https://gearboxlist.com/jatco/jf016e/",
+      "type": "souhrnny",
+      "note": "Kódy, kapacita, olej, vozy, typické závady."
+    },
+    {
+      "id": "gearboxlist-jf017e",
+      "title": "Jatco JF017E – technical data, problems",
+      "publisher": "Gearboxlist.com",
+      "url": "https://gearboxlist.com/jatco/jf017e/",
+      "type": "souhrnny",
+      "note": "Varianty s řemenem a řetězem, vozy, chladič oleje."
+    }
+  ],
+  "seo": {
+    "title": "Jatco JF016E / JF017E (CVT8) – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "CVT Jatco JF016E a JF017E v Nissan Qashqai J11, X-Trail T32, Murano a Renault Koleos: prokluz řemene, kód P0776, prodloužená záruka Nissanu. Zdroje a oprava.",
+    "h1": "Jatco JF016E / JF017E (CVT8) – závady, příznaky a oprava",
+    "keywords": [
+      "JF016E",
+      "JF017E",
+      "CVT8",
+      "Qashqai J11 CVT",
+      "X-Trail T32 CVT",
+      "P0776 Nissan",
+      "oprava CVT Nissan"
+    ]
+  },
+  "cta": "Cuká nebo vyje vaše CVT Nissan? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "jatco-jf011e",
+    "subaru-lineartronic",
+    "audi-multitronic-0aw"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/nissan-jatco/",
+      "label": "Opravy převodovek Nissan / Jatco"
+    },
+    {
+      "href": "/typy-prevodovek/cvt/",
+      "label": "Převodovky CVT"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}

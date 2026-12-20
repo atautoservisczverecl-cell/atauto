@@ -1,0 +1,277 @@
+{
+  "status": "publikovano",
+  "name": "Toyota / Lexus U660E",
+  "fullName": "Toyota / Lexus U660E – šestistupňový automat pro vozy s příčně uloženým motorem",
+  "codes": [
+    "U660E",
+    "U660F"
+  ],
+  "manufacturer": "Toyota",
+  "group": "Toyota",
+  "category": "ostatni",
+  "construction": "at",
+  "gears": "6 stupňů",
+  "clutch": "hydrodynamický měnič s přemosťovací spojkou",
+  "years": "od roku 2006",
+  "summary": "První šestistupňový automat Toyoty pro příčně uložené motory – RAV4, Camry, Avalon, Highlander, Previa a Lexus RX 350 a ES 350. Popisuje se u něj „flare“ při řazení 2–3, prokluz ve 3. a 4. stupni a chyby prokluzu přemostění měniče.",
+  "intro": "**U660E** (verze s pohonem všech kol **U660F**) je šestistupňová automatická převodovka **Toyota** pro vozy s příčně uloženým motorem. Výroba začala v lednu **2006** a šlo o první šestistupňový automat Toyoty této koncepce. Je dimenzována na točivý moment až **400 Nm**, takže se používala i s motory **3.5 V6**.\n\nV Evropě ji najdete hlavně v **RAV4** (3. generace, XA30), **Previa**, **Lexus RX 350** a v dovozových vozech z USA – Camry, Avalon, Highlander, Venza, Sienna a Lexus ES 350.",
+  "principle": "Převodovka používá uspořádání **Lepelletier** – jednoduché planetové soukolí pohání soukolí Ravigneaux. Spojky a brzdy ovládá hydraulika, výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení řídí elektronika přes solenoidy v hydraulickém bloku. Kvalita řazení závisí na stavu hydraulického bloku, softwaru a oleje.",
+  "specs": [
+    {
+      "label": "Počet stupňů",
+      "value": "6 vpřed + zpátečka",
+      "source": "wiki-toyota-u"
+    },
+    {
+      "label": "Začátek výroby",
+      "value": "leden 2006",
+      "source": "wiki-toyota-u"
+    },
+    {
+      "label": "Max. točivý moment",
+      "value": "400 Nm",
+      "source": "wiki-toyota-u"
+    },
+    {
+      "label": "Uspořádání",
+      "value": "Lepelletier (planetové soukolí + Ravigneaux)",
+      "source": "wiki-toyota-u"
+    },
+    {
+      "label": "Převodové poměry",
+      "value": "3,300 / 1,900 / 1,421 / 1,000 / 0,713 / 0,609, R 4,148",
+      "source": "wiki-toyota-u"
+    }
+  ],
+  "cars": [
+    {
+      "make": "Toyota",
+      "model": "RAV4",
+      "gen": "XA30, XA40",
+      "years": "2008–2018 podle trhu",
+      "engines": "2.0, 2.2, 2.5, 3.5",
+      "drive": "přední / 4x4",
+      "source": "wiki-toyota-u"
+    },
+    {
+      "make": "Toyota",
+      "model": "Camry, Avalon",
+      "gen": "XV40, XV50",
+      "years": "2007–2018 podle modelu",
+      "engines": "2.5, 3.5 V6",
+      "drive": "přední",
+      "source": "wiki-toyota-u"
+    },
+    {
+      "make": "Toyota",
+      "model": "Previa (Tarago), Alphard, Sienna",
+      "gen": "",
+      "years": "2006–2019 podle modelu",
+      "engines": "vybrané motory",
+      "drive": "přední / 4x4",
+      "source": "wiki-toyota-u"
+    },
+    {
+      "make": "Toyota",
+      "model": "Highlander, Venza",
+      "gen": "",
+      "years": "2009–2019 podle modelu",
+      "engines": "2.7, 3.5 V6",
+      "drive": "přední / 4x4",
+      "source": "wiki-toyota-u"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX 350, ES 350",
+      "gen": "",
+      "years": "2007–2018 podle modelu",
+      "engines": "3.5 V6",
+      "drive": "přední / AWD",
+      "source": "wiki-toyota-u"
+    }
+  ],
+  "carsNote": "Údaje o použití jsou souhrnné a **nejsou úplné**; u některých vozů se v různých letech používaly i jiné převodovky (např. U760E). Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
+  "faults": [
+    {
+      "title": "„Flare“ při řazení 2–3 a prokluz ve 3. a 4. stupni",
+      "area": "hydraulika",
+      "text": "Výrobce opravných sad hydraulického bloku uvádí u U660 typické potíže: **„flare“ (vyskočení otáček) při řazení 2–3**, prokluz pod plynem ve 3. a/nebo 4. stupni a „přeskakování“ mezi stupni. Příčinou je opotřebení ventilů v hydraulickém bloku.",
+      "basis": "servisni",
+      "sources": [
+        "transgo-u660"
+      ]
+    },
+    {
+      "title": "Chyby prokluzu přemostění měniče",
+      "area": "menic",
+      "text": "Mezi popisované potíže patří **chybové kódy prokluzu přemosťovací spojky měniče** (TCC). Projevují se chvěním při ustálené jízdě a mohou souviset s opotřebením hydraulického bloku nebo samotné spojky měniče.",
+      "basis": "servisni",
+      "sources": [
+        "transgo-u660"
+      ]
+    },
+    {
+      "title": "Software řazení",
+      "area": "software",
+      "text": "U automatů této generace se kvalita řazení často upravovala aktualizací softwaru řídicí jednotky. Před mechanickou opravou je vhodné ověřit, zda vůz nemá k dispozici novější kalibraci.",
+      "basis": "obecne",
+      "sources": []
+    },
+    {
+      "title": "Stárnutí oleje",
+      "area": "olej",
+      "text": "Toyota u řady vozů uváděla celoživotní náplň. Zestárlý olej urychluje opotřebení hydraulického bloku a měniče, proto se výměna oleje vyplatí.",
+      "basis": "obecne",
+      "sources": []
+    }
+  ],
+  "symptoms": [
+    {
+      "title": "Tvrdé řazení",
+      "text": "Rázy při přeřazování nebo při zařazení D a R.",
+      "icon": "jerk"
+    },
+    {
+      "title": "Prokluz",
+      "text": "Otáčky při řazení vyskočí, převodovka „protáčí“.",
+      "icon": "slip"
+    },
+    {
+      "title": "Zpožděný záběr",
+      "text": "Prodleva po zařazení D nebo R, hlavně za studena.",
+      "icon": "delay"
+    },
+    {
+      "title": "Nouzový režim",
+      "text": "Převodovka drží jen jeden vyšší stupeň, rozsvítí se kontrolka.",
+      "icon": "warn"
+    },
+    {
+      "title": "Chvění při ustálené jízdě",
+      "text": "Vibrace při mírném plynu, často spojené s přemostěním měniče.",
+      "icon": "noise"
+    },
+    {
+      "title": "Únik oleje",
+      "text": "Olejové stopy na skříni, u konektoru nebo pod vozem.",
+      "icon": "drop"
+    }
+  ],
+  "repairs": [
+    {
+      "title": "Diagnostika",
+      "text": "Chybové kódy, živá data (tlaky, prokluz, teplota oleje), kontrola hladiny a stavu oleje, jízdní zkouška."
+    },
+    {
+      "title": "Výměna oleje",
+      "text": "Výměna předepsaného oleje a filtru, kontrola nečistot v oleji a na magnetech."
+    },
+    {
+      "title": "Oprava hydraulického bloku",
+      "text": "Čištění, výměna opotřebených ventilů a solenoidů, oprava vyběhaných otvorů."
+    },
+    {
+      "title": "Oprava elektroniky",
+      "text": "Výměna snímačů, kabeláže nebo řídicí jednotky, aktualizace softwaru a adaptace."
+    },
+    {
+      "title": "Repase převodovky",
+      "text": "Rozebrání, výměna lamel, těsnění, pouzder a dalších opotřebených dílů, případně oprava měniče."
+    }
+  ],
+  "advice": [
+    "Při vyskakování otáček při řazení 2–3 nechte zkontrolovat hydraulický blok a tlaky.",
+    "Ověřte v autorizovaném servisu, zda pro váš vůz neexistuje aktualizace softwaru převodovky.",
+    "Olej měňte pravidelně a jen podle specifikace Toyota (WS).",
+    "Po opravě je nutné vynulování a naučení adaptací."
+  ],
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi U660E a U660F?",
+      "a": "U660F je verze pro pohon všech kol. Konstrukce převodovky je obdobná."
+    },
+    {
+      "q": "Co znamená „flare“ při řazení?",
+      "a": "Krátké vyskočení otáček motoru během přeřazení, než převodovka zabere. Typicky ukazuje na opotřebení v hydraulickém bloku nebo prokluz spojky."
+    },
+    {
+      "q": "Má RAV4 vždy U660E?",
+      "a": "Ne. RAV4 se vyráběla i s jinými převodovkami (např. U760E nebo CVT). Typ ověříme podle VIN."
+    },
+    {
+      "q": "Dá se U660E opravit bez výměny?",
+      "a": "Ano. Opravuje se hydraulický blok, solenoidy, měnič nebo se provádí repase. Rozhodne diagnostika."
+    }
+  ],
+  "images": [
+    {
+      "src": "/img/prevodovky/schema-hydrodynamicky-automat.svg",
+      "alt": "Schéma principu klasického automatu s hydrodynamickým měničem",
+      "caption": "Zjednodušené schéma principu automatu s měničem (ilustrace, nejde o konkrétní typ).",
+      "kind": "schema",
+      "w": 800,
+      "h": 450,
+      "source": "Vlastní ilustrace A.T. Autoservis",
+      "license": "© A.T. Autoservis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-toyota-u",
+      "title": "Toyota U transmission",
+      "publisher": "Wikipedia (anglicky)",
+      "url": "https://en.wikipedia.org/wiki/Toyota_U_transmission",
+      "type": "souhrnny",
+      "note": "Začátek výroby, kapacita, uspořádání, převody, použití."
+    },
+    {
+      "id": "transgo-u660",
+      "title": "Shift kit SK U660 – instructions",
+      "publisher": "TransGo (výrobce opravných sad), 2014",
+      "url": "https://www.jegs.com/InstallationInstructions/800/887/887-sku660e.pdf",
+      "type": "technicky",
+      "note": "Typické potíže řazení U660 a dotčené vozy."
+    }
+  ],
+  "seo": {
+    "title": "Toyota / Lexus U660E – závady, příznaky a oprava | A.T. Autoservis",
+    "description": "Šestistupňový automat U660E v Toyotě RAV4, Camry, Previa, Highlander a Lexus RX 350: vyskakování otáček při řazení 2–3, prokluz, přemostění měniče. Zdroje a oprava.",
+    "h1": "Toyota / Lexus U660E – závady, příznaky a oprava",
+    "keywords": [
+      "U660E",
+      "RAV4 automat závada",
+      "Lexus RX 350 převodovka",
+      "Toyota Previa automat",
+      "flare 2-3",
+      "oprava převodovky Toyota"
+    ]
+  },
+  "cta": "Vyskakují otáčky při řazení? Objednejte si diagnostiku převodovky.",
+  "related": [
+    "aisin-tf-80sc",
+    "gm-6t40-6t45-6t70",
+    "zf-6hp"
+  ],
+  "serviceLinks": [
+    {
+      "href": "/znacky/toyota/",
+      "label": "Opravy převodovek Toyota"
+    },
+    {
+      "href": "/diagnostika-automaticke-prevodovky/",
+      "label": "Diagnostika převodovky"
+    },
+    {
+      "href": "/vymena-oleje-automaticka-prevodovka/",
+      "label": "Výměna oleje v převodovce"
+    },
+    {
+      "href": "/repase-automaticke-prevodovky/",
+      "label": "Repase převodovky"
+    }
+  ],
+  "author": "Redakce A.T. Autoservis",
+  "reviewer": "Karel",
+  "created": "2026-12-20",
+  "updated": "2026-12-20"
+}
