@@ -42,6 +42,11 @@
       "label": "Převodový rozsah",
       "value": "přibližně 4,00 až 0,45",
       "source": "gears-subaru"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "Subaru Lineartronic CVT Fluid (CVT II, K0425Y0710); u verzí High Torque Subaru HT CVT Fluid (K0421Y0700)",
+      "source": "mobil-cvtf-mv"
     }
   ],
   "cars": [
@@ -272,6 +277,14 @@
       "url": "https://gearsmagazine.com/magazine/worth-another-look-subaru-lineartronic-failures-faults-and-fixes/",
       "type": "odborny",
       "note": "Měnič, P2763, solenoidy, sekundární tlak."
+    },
+    {
+      "id": "mobil-cvtf-mv",
+      "title": "Mobil CVTF Multi-Vehicle – Product Data Sheet",
+      "publisher": "ExxonMobil",
+      "url": "https://www.mobil.com/en-gb/passenger-vehicle-lube/pds/eu-xx-mobil-cvtf-multi-vehicle-",
+      "type": "technicky",
+      "note": "Tabulka použití uvádí originální kapaliny Subaru pro řetězovou převodovku Lineartronic a pro verzi High Torque. Nejde o schválení výrobcem vozu."
     }
   ],
   "seo": {

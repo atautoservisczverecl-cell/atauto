@@ -44,6 +44,16 @@
       "label": "Výroba",
       "value": "2000–2014, Saarbrücken (přes 7 mil. kusů do 3/2014)",
       "source": "wiki-6hp"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "ZF LifeguardFluid 6; verze 6HP19A, 6HP19X, 6HP26A61 a 6HP28AF vyžadují ZF LifeguardFluid 8",
+      "source": "zf-lg6"
+    },
+    {
+      "label": "Výměna oleje (doporučení ZF)",
+      "value": "po 150 000 km",
+      "source": "zf-lg6"
     }
   ],
   "cars": [
@@ -276,6 +286,14 @@
       "url": "https://en.wikipedia.org/wiki/ZF_6HP_transmission",
       "type": "souhrnny",
       "note": "Typy, generace, výroba a použití ve vozech."
+    },
+    {
+      "id": "zf-lg6",
+      "title": "ZF LifeguardFluid 6 – Product Data Sheet",
+      "publisher": "ZF Friedrichshafen AG (ZF Aftermarket)",
+      "url": "https://aftermarket.zf.com/lubricants-datasheets/lifeguardfluid-6/zf-lgf_6_20210719_en.pdf",
+      "type": "oficialni",
+      "note": "Datový list z 19. 7. 2021: olej pro převodovky 6HP, výjimky vyžadující LifeguardFluid 8, doporučená výměna po 150 000 km, schválení podle seznamu maziv ZF TE-ML 11."
     }
   ],
   "seo": {
@@ -319,5 +337,5 @@
   "author": "Redakce A.T. Autoservis",
   "reviewer": "Karel",
   "created": "2026-12-10",
-  "updated": "2026-12-10"
+  "updated": "2026-12-20"
 }

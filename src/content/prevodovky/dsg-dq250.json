@@ -43,6 +43,11 @@
       "label": "Nástupce",
       "value": "DQ381 (od roku 2017)",
       "source": "wiki-dsg"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "originální olej VW G 052 182",
+      "source": "mobil-dctf-mv"
     }
   ],
   "cars": [
@@ -280,6 +285,14 @@
       "url": "https://en.wikipedia.org/wiki/Direct-shift_gearbox",
       "type": "souhrnny",
       "note": "Přehled variant DSG s odkazy na tiskové materiály Volkswagenu."
+    },
+    {
+      "id": "mobil-dctf-mv",
+      "title": "Mobil DCTF Multi-Vehicle – Product Data Sheet",
+      "publisher": "ExxonMobil",
+      "url": "https://www.mobil.com/en-gb/passenger-vehicle-lube/pds/eu-xx-mobil-dctf-multi-vehicle",
+      "type": "technicky",
+      "note": "Tabulka použití výrobce maziv přiřazuje originální oleje VW k převodovkám (G 052 182 pro DQ250 a DQ500, G 052 529 pro DQ501). Nejde o schválení výrobcem vozu."
     }
   ],
   "seo": {
@@ -322,5 +335,5 @@
   "author": "Redakce A.T. Autoservis",
   "reviewer": "Karel",
   "created": "2026-12-10",
-  "updated": "2026-12-10"
+  "updated": "2026-12-20"
 }

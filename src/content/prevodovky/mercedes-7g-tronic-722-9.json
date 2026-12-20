@@ -45,6 +45,11 @@
       "label": "Výroba",
       "value": "2003–2020, závod Stuttgart-Hedelfingen",
       "source": "wiki-7g"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "do výroby 21. 6. 2010 ATF podle MB 236.14 (červený); později MB 236.15 (modrý), u části motorů i MB 236.16. Oleje se nesmí míchat.",
+      "source": "mb-sb-00-40-89d"
     }
   ],
   "cars": [
@@ -263,6 +268,14 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_7G-Tronic_transmission",
       "type": "souhrnny",
       "note": "Parametry, historie, popis nouzového režimu."
+    },
+    {
+      "id": "mb-sb-00-40-89d",
+      "title": "S-B-00.40/89d – Operating Fluid Specification Changes for Automatic Transmission",
+      "publisher": "Mercedes-Benz USA (servisní bulletin, kopie NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10059805-2280.pdf",
+      "type": "oficialni",
+      "note": "Bulletin z 6. 11. 2013 pro americký trh: předepsané ATF podle listů provozních kapalin MB pro převodovky 722.6 a 722.9."
     }
   ],
   "seo": {
@@ -305,5 +318,5 @@
   "author": "Redakce A.T. Autoservis",
   "reviewer": "Karel",
   "created": "2026-12-10",
-  "updated": "2026-12-10"
+  "updated": "2026-12-20"
 }

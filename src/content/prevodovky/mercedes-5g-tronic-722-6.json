@@ -50,6 +50,11 @@
       "label": "Náplň při výměně desky",
       "value": "přibližně 5 l ATF",
       "source": "febi-conductor"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "ATF podle listu provozních kapalin MB 236.14 (podle bulletinu Mercedes-Benz USA z roku 2013)",
+      "source": "mb-sb-00-40-89d"
     }
   ],
   "cars": [
@@ -273,6 +278,14 @@
       "url": "https://theautopian.com/heres-what-a-conductor-plate-is-and-why-it-kills-so-many-mercedes-benzes",
       "type": "odborny",
       "note": "Nouzový režim, rozdíl 722.6 a 722.9 v programování."
+    },
+    {
+      "id": "mb-sb-00-40-89d",
+      "title": "S-B-00.40/89d – Operating Fluid Specification Changes for Automatic Transmission",
+      "publisher": "Mercedes-Benz USA (servisní bulletin, kopie NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10059805-2280.pdf",
+      "type": "oficialni",
+      "note": "Bulletin z 6. 11. 2013 pro americký trh: předepsané ATF podle listů provozních kapalin MB pro převodovky 722.6 a 722.9."
     }
   ],
   "seo": {
