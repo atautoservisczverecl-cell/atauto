@@ -41,6 +41,11 @@
       "label": "Převodové poměry",
       "value": "3,300 / 1,900 / 1,421 / 1,000 / 0,713 / 0,609, R 4,148",
       "source": "wiki-toyota-u"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "Toyota Genuine ATF WS (World Standard)",
+      "source": "toyota-tsb-0036-13"
     }
   ],
   "cars": [
@@ -231,6 +236,14 @@
       "url": "https://www.jegs.com/InstallationInstructions/800/887/887-sku660e.pdf",
       "type": "technicky",
       "note": "Typické potíže řazení U660 a dotčené vozy."
+    },
+    {
+      "id": "toyota-tsb-0036-13",
+      "title": "T-SB-0036-13 – WS ATF Level Adjustment for U660E/F & U760E/F Transmissions",
+      "publisher": "Toyota Motor Sales, USA (kopie NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10060725-2280.pdf",
+      "type": "oficialni",
+      "note": "Servisní bulletin pro americký trh (2013, revize 2014): kontrola a doplnění oleje ATF WS u převodovek U660E/F."
     }
   ],
   "seo": {

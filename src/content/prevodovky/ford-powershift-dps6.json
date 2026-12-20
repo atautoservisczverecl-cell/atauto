@@ -42,6 +42,11 @@
       "label": "Určení",
       "value": "malé a střední vozy s pohonem předních kol",
       "source": "getrag-2010"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "Motorcraft Dual Clutch Transmission Fluid XT-11-QDC, specifikace Ford WSS-M2C200-D2",
+      "source": "ford-xt11qdc"
     }
   ],
   "cars": [
@@ -264,6 +269,14 @@
       "url": "https://en.wikipedia.org/wiki/Ford_PowerShift_transmission",
       "type": "souhrnny",
       "note": "Přehled variant DPS6/MPS6 a příčin uváděných Fordem."
+    },
+    {
+      "id": "ford-xt11qdc",
+      "title": "Motorcraft Dual Clutch Transmission Fluid (XT-11-QDC)",
+      "publisher": "Ford Customer Service Division (FCSD)",
+      "url": "https://www.fcsdchemicalsandlubricants.com/products/transmission-fluid/productdetails?id=85",
+      "type": "oficialni",
+      "note": "Ford uvádí, že kapalina je určena pro suchou dvouspojkovou převodovku DPS6 PowerShift; používat jen tam, kde je předepsána WSS-M2C200-D2. Stránka amerického Fordu."
     }
   ],
   "seo": {
@@ -307,5 +320,5 @@
   "author": "Redakce A.T. Autoservis",
   "reviewer": "Karel",
   "created": "2026-12-10",
-  "updated": "2026-12-10"
+  "updated": "2026-12-20"
 }

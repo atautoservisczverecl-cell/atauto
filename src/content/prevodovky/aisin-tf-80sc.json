@@ -41,6 +41,11 @@
       "label": "Označení podle výrobce",
       "value": "AF40-6 (GM), AM6 (PSA), AW6A-EL (Mazda), TF-81SC / AF21 (Ford, Land Rover)",
       "source": "wiki-tf80"
+    },
+    {
+      "label": "Olej u vozů Volvo",
+      "value": "Volvo Transmission fluid AW1, náplň přibližně 7,0 l (Volvo V70 a S80, modelový rok 2016)",
+      "source": "volvo-v70-atf"
     }
   ],
   "cars": [
@@ -271,6 +276,14 @@
       "url": "https://cobratransmission.blogspot.com/2014/01/tf80sc-valve-body.html",
       "type": "technicky",
       "note": "Opotřebení hydraulického bloku a solenoidů."
+    },
+    {
+      "id": "volvo-v70-atf",
+      "title": "V70 Transmission fluid – grade and volume",
+      "publisher": "Volvo Cars (podpora)",
+      "url": "https://www.volvocars.com/cy/support/car/v70/article/8dc58964f78de60cc0a801e8001b6214",
+      "type": "oficialni",
+      "note": "Údaje Volvo pro V70 MY2016: TF-80SC a TF-80SD s olejem AW1, přibližně 7,0 l. Stejné hodnoty uvádí Volvo i pro S80."
     }
   ],
   "seo": {
