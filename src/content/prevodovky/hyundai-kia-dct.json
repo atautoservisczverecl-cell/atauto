@@ -38,6 +38,11 @@
       "label": "Vývoj a výroba",
       "value": "vlastní konstrukce Hyundai, výroba Hyundai Powertech",
       "source": "hyundai-7dct"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "originální kapalina pro DCT: HK D DCTF TGO-10 PLUS nebo Shell Spirax S6 GHDE 70W DCTF PLUS; náplň přibližně 1,6–1,7 l (Hyundai Tucson 2025, 1.6 T-GDi, pohon předních kol)",
+      "source": "hyundai-tucson-2025-fluids"
     }
   ],
   "cars": [
@@ -248,6 +253,14 @@
       "url": "https://www.hyundai.news/eu/stories/how-dual-clutch-transmission-works/",
       "type": "oficialni",
       "note": "Vlastní vývoj 7DCT, použití v i30."
+    },
+    {
+      "id": "hyundai-tucson-2025-fluids",
+      "title": "Recommended lubricants and capacities | 2025 Hyundai Tucson",
+      "publisher": "Hyundai Motor Company (návod k obsluze)",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4/2025/en_GN/idcd4ca75644f.html",
+      "type": "oficialni",
+      "note": "Návod k obsluze uvádí kapalinu a objem pro dvouspojkovou převodovku u motoru Smartstream G1.6 T-GDi. U jiných modelů a ročníků se může lišit, platí návod konkrétního vozu."
     }
   ],
   "seo": {
