@@ -41,6 +41,11 @@
       "label": "Chlazení oleje",
       "value": "výměník, který zároveň slouží jako filtr",
       "source": "go4trans-dp0"
+    },
+    {
+      "label": "Předepsaný olej",
+      "value": "ATF podle normy PSA B71 2340 (např. Mobil ATF LT 71141; originál Peugeot „ATF 4HP20-AL4“, díl 9736.22)",
+      "source": "mobil-lt71141"
     }
   ],
   "cars": [
@@ -227,6 +232,14 @@
       "url": "https://blog.piecesetpneus.com/?p=157838",
       "type": "odborny",
       "note": "Příznaky, blikající kontrolky, chybové kódy."
+    },
+    {
+      "id": "mobil-lt71141",
+      "title": "Mobil ATF LT 71141 – Product Data Sheet",
+      "publisher": "ExxonMobil (Esso S.A.F.)",
+      "url": "https://www.mobil.com/en-fr/passenger-vehicle-lube/pds/gl-xx-mobil-atf-lt-71141",
+      "type": "technicky",
+      "note": "Datový list uvádí, že olej se používá v převodovkách AL4 a ZF 4HP20, a schválení PSA B71 2340. Originální olej „ATF 4HP20-AL4“ (díl 9736.22) uvádějí návody k obsluze vozů Peugeot 406 a 607."
     }
   ],
   "seo": {

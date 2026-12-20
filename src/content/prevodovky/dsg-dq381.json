@@ -17,7 +17,8 @@
     { "label": "Max. točivý moment", "value": "420 Nm (podle verze 420–430 Nm)", "source": "vw-15let" },
     { "label": "Uložení", "value": "příčné; pohon předních kol (-7F) nebo všech kol (-7A, Haldex)", "source": "wiki-dsg" },
     { "label": "Předchůdce", "value": "DQ250 (6 stupňů), vývojově vychází z DQ380 pro Čínu", "source": "wiki-dsg" },
-    { "label": "Hydraulika", "value": "mechatronika + elektrohydraulické olejové čerpadlo", "source": "vaico-2022" }
+    { "label": "Hydraulika", "value": "mechatronika + elektrohydraulické olejové čerpadlo", "source": "vaico-2022" },
+    { "label": "Předepsaný olej", "value": "originální olej VW/Škoda G 055 529 A2", "source": "skoda-g055529a2" }
   ],
   "cars": [
     { "make": "Volkswagen, Škoda, SEAT / Cupra, Audi", "model": "vozy s příčně uloženým motorem, kde DQ381 nahradila DQ250", "gen": "modely uvedené či modernizované od roku 2017", "years": "od 2017", "engines": "silnější motory TSI a TDI (podle verze vozu)", "drive": "přední i všech kol", "source": "wiki-dsg" }
@@ -90,6 +91,7 @@
     { "src": "/img/prevodovky/schema-dvouspojkova-prevodovka.svg", "alt": "Schéma principu dvouspojkové převodovky DSG", "caption": "Zjednodušené schéma principu dvouspojkové převodovky (ilustrace, nejde o konkrétní typ).", "kind": "schema", "w": 800, "h": 450, "source": "Vlastní ilustrace A.T. Autoservis", "license": "© A.T. Autoservis" }
   ],
   "sources": [
+    { "id": "skoda-g055529a2", "title": "Transmission Oil DSG Škoda G055529A2", "publisher": "Skoda-Parts.com (katalog originálních dílů)", "url": "https://www.skoda-parts.com/spare-part/g055529a2-transmission-oil-dsg-skoda-37530.html", "type": "technicky", "note": "Katalog originálních dílů Škoda popisuje díl G 055 529 A2 jako olej pro sedmistupňovou dvouspojkovou převodovku DQ381." },
     { "id": "wiki-dsg", "title": "Direct-shift gearbox – DQ380 and DQ381", "publisher": "Wikipedia (anglicky)", "url": "https://en.wikipedia.org/wiki/Direct-shift_gearbox", "type": "souhrnny", "note": "Vývoj DQ380 → DQ381, rok uvedení, varianty -7F/-7A." },
     { "id": "vw-15let", "title": "15 años de la transmisión DSG en Volkswagen (tisková zpráva, 6. 12. 2018)", "publisher": "Volkswagen de México", "url": "https://cdn.uc.assets.prezly.com/b67fb998-d21d-4a12-916f-d23a1433dd07/-/inline/no/Press%20Release%20VW%2015%20years%20of%20DSG.pdf", "type": "oficialni", "note": "Uvádí typ DQ381-7 s kapacitou 420 Nm." },
     { "id": "vaico-2022", "title": "VW 7-speed dual-clutch transmission DSG (0GC, DQ381)", "publisher": "VIEROL / VAICO (výrobce náhradních dílů), 12. 12. 2022", "url": "https://blog.vierol-shop.de/en/vw-7-speed-dual-clutch-transmission-dsg-0gc-dq381/", "type": "technicky", "note": "Únik oleje u čerpadla, porucha čerpadla V475, chybové kódy, interval výměny oleje." },
@@ -112,5 +114,5 @@
   "author": "Redakce A.T. Autoservis",
   "reviewer": "Karel",
   "created": "2026-12-10",
-  "updated": "2026-12-10"
+  "updated": "2026-12-20"
 }
