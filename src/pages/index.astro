@@ -76,10 +76,10 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
     </div>
     <div class="wrap">
       <ul class="trust">
-        <li><strong>od {site.since}</strong><span>na českém trhu</span></li>
-        <li><strong>100 %</strong><span>specializace na automatické převodovky</span></li>
-        <li><strong>všechny typy</strong><span>DSG, CVT, klasické automaty, PowerShift</span></li>
-        <li><strong>až 24 měs.</strong><span>záruka na provedené opravy</span></li>
+        <li><span class="num">od {site.since}</span><span>na českém trhu</span></li>
+        <li><span class="num">100 %</span><span>specializace na automatické převodovky</span></li>
+        <li><span class="num">všechny typy</span><span>DSG, CVT, klasické automaty, PowerShift</span></li>
+        <li><span class="num">až 24 měs.</span><span>záruka na provedené opravy</span></li>
       </ul>
     </div>
   </section>
@@ -94,7 +94,7 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
         {symptoms.map((s) => (
           <a class="sym card" href={s.href}>
             <span class="sym-ic"><Icon name={s.icon} size={22} /></span>
-            <span><strong>{s.title}</strong><span>{s.text}</span></span>
+            <span><span class="sym-t">{s.title}</span><span>{s.text}</span></span>
           </a>
         ))}
       </div>
@@ -136,7 +136,7 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
           <a href="/vymena-oleje-automaticka-prevodovka/">Postup a ceník výměny oleje <Icon name="arrow" size={16} /></a>
         </figcaption>
       </figure>
-      <p class="also">Opravujeme také <a href="/oprava-mechatroniky/">mechatroniky a řídicí jednotky</a> a <a href="/chybove-kody-prevodovek/">vysvětlíme chybové kódy</a>. Stálým zákazníkům zajistíme i servisní prohlídku, výměnu oleje v motoru, plnění klimatizace a pneuservis. <strong>Výměnu oleje v převodovce či motoru a diagnostiku si můžete <a href="/rezervace/">rezervovat online</a>.</strong></p>
+      <p class="also">Opravujeme také <a href="/oprava-mechatroniky/">mechatroniky a řídicí jednotky</a> a <a href="/chybove-kody-prevodovek/">vysvětlíme chybové kódy</a>. Stálým zákazníkům zajistíme i servisní prohlídku, výměnu oleje v motoru, plnění klimatizace a pneuservis. <strong>Výměnu oleje v převodovce či motoru a diagnostiku</strong> si můžete <a href="/rezervace/">rezervovat online</a>.</p>
     </div>
   </section>
 
@@ -150,7 +150,7 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
         {types.map((t) => (
           <a class="type" href={t.href}>
             <span class="type-make">{t.make}</span>
-            <strong>{t.name}</strong>
+            <span class="type-name">{t.name}</span>
             <span class="tags">{t.codes.map((c) => <span class="tag">{c}</span>)}</span>
             <span class="more">Závady a opravy <Icon name="arrow" size={16} /></span>
           </a>
@@ -296,13 +296,13 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
   @media (min-width: 900px) { .trust li:nth-child(3) { padding-left: 1rem; } }
   .trust li:last-child { border-right: 0; }
   @media (max-width: 899px) { .trust li:nth-child(2) { border-right: 0; } .trust li:nth-child(-n+2) { border-bottom: 1px solid var(--line-dark); } }
-  .trust strong { font: 700 clamp(1.3rem, 1rem + 1.2vw, 1.85rem) var(--font-display); color: #fff; }
+  .trust .num { font: 700 clamp(1.3rem, 1rem + 1.2vw, 1.85rem) var(--font-display); color: #fff; }
   .trust span { color: var(--on-dark-soft); font-size: .9rem; line-height: 1.4; }
 
   .sym { display: flex; gap: 1rem; align-items: flex-start; text-decoration: none; transition: border-color .2s, transform .2s; }
   .sym:hover { border-color: var(--red); transform: translateY(-2px); }
   .sym-ic { width: 44px; height: 44px; border-radius: 8px; background: var(--red-soft); color: var(--red); display: grid; place-items: center; flex: none; }
-  .sym strong { display: block; font: 600 1.12rem var(--font-display); }
+  .sym span .sym-t { display: block; font: 600 1.12rem var(--font-display); color: inherit; }
   .sym span span { color: var(--text-soft); font-size: .95rem; }
   .sym-warn { margin-top: 1.25rem; display: flex; gap: 1rem; align-items: flex-start; padding: 1.15rem 1.4rem; background: var(--red-soft); border: 1px solid #f1c4bf; border-left: 4px solid var(--red); border-radius: var(--radius); }
   .sym-warn-ic { color: var(--red); flex: none; margin-top: .1rem; }
@@ -334,7 +334,7 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
   .type { background: var(--ink); padding: 1.5rem; display: grid; gap: .6rem; align-content: start; text-decoration: none; transition: background .2s; }
   .type:hover { background: var(--graphite); }
   .type-make { font: 600 .74rem var(--font-display); letter-spacing: .12em; text-transform: uppercase; color: #ff6a5f; }
-  .type strong { font: 700 1.6rem var(--font-display); color: #fff; }
+  .type .type-name { font: 700 1.6rem var(--font-display); color: #fff; }
   .type .more { color: var(--on-dark); }
   .types-more { margin-top: 1.25rem; color: var(--on-dark-soft); }
   .types-more a { color: #fff; font-weight: 600; }
