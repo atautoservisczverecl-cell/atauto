@@ -29,7 +29,7 @@ const mobileNav = cmsMenu.filter((n) => n.in_mobile);
         <li class="has-sub">
           <button type="button" class="sub-btn" aria-expanded="false" aria-current={otherServices.some((o) => path.startsWith(o.href)) ? 'page' : undefined}>Další služby <Icon name="chevron" size={14} /></button>
           <div class="sub">
-            {otherServices.map((o) => <a href={o.href}><strong>{o.label}</strong><small>{o.sub}</small></a>)}
+            {otherServices.map((o) => <a href={o.href}><span class="lbl">{o.label}</span><small>{o.sub}</small></a>)}
             <a class="sub-book" href="/rezervace/">Rezervovat termín online <Icon name="arrow" size={14} /></a>
           </div>
         </li>
@@ -50,22 +50,22 @@ const mobileNav = cmsMenu.filter((n) => n.in_mobile);
   <div class="wrap mm-body">
     <a class="mm-call" href={site.phoneHref} data-track="phone">
       <span class="mm-call-ic"><Icon name="phone" size={24} /></span>
-      <span><strong>{site.phoneShort}</strong><small>Volejte {site.hours}</small></span>
+      <span><span class="lbl">{site.phoneShort}</span><small>Volejte {site.hours}</small></span>
     </a>
     <p class="mm-label">Opravy převodovek</p>
     <div class="mm-grid">
-      {transmissionLinks.map((t) => <a href={t.href}><strong>{t.label}</strong><small>{t.sub}</small></a>)}
+      {transmissionLinks.map((t) => <a href={t.href}><span class="lbl">{t.label}</span><small>{t.sub}</small></a>)}
     </div>
     <p class="mm-label">Další služby</p>
     <div class="mm-grid mm-other">
-      {otherServices.map((o) => <a href={o.href}><strong>{o.label}</strong><small>{o.sub}</small></a>)}
+      {otherServices.map((o) => <a href={o.href}><span class="lbl">{o.label}</span><small>{o.sub}</small></a>)}
     </div>
     <ul class="mm-links">
       <li><a href="/poptavka/">Poptat opravu online <small>Odpovíme obvykle týž pracovní den</small></a></li>
       <li><a href="/problematicke-automaticke-prevodovky/">Problematické převodovky <small>Závady, příznaky a opravy podle typu</small></a></li>
       {mobileNav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
     </ul>
-    <p class="mm-addr"><strong>{site.street}, {site.city}</strong> ({site.region})</p>
+    <p class="mm-addr"><span class="lbl">{site.street}, {site.city}</span> ({site.region})</p>
   </div>
 </div>
 
@@ -97,6 +97,7 @@ const mobileNav = cmsMenu.filter((n) => n.in_mobile);
   .has-sub:hover .sub, .has-sub:focus-within .sub, .has-sub.open .sub { display: grid; gap: .15rem; }
   .nav .sub a { white-space: normal; padding: .6rem .75rem; border-radius: 6px; color: #fff; }
   .nav .sub a:hover { background: rgba(255,255,255,.06); }
+  .sub .lbl { font-weight: 700; }
   .sub small { display: block; font: 400 .85rem var(--font-body); color: var(--on-dark-soft); }
   .nav .sub .sub-book { color: #ff6a5f; display: flex; align-items: center; gap: .35rem; border-top: 1px solid var(--line-dark); border-radius: 0 0 6px 6px; margin-top: .25rem; }
   .header-cta { display: flex; gap: .5rem; align-items: center; }
@@ -118,20 +119,20 @@ const mobileNav = cmsMenu.filter((n) => n.in_mobile);
   .mm-close { align-self: center; display: inline-flex; gap: .4rem; align-items: center; background: none; color: #fff; border: 1px solid var(--line-dark); border-radius: var(--radius); padding: .5rem .8rem; font: 600 1rem var(--font-display); cursor: pointer; }
   .mm-body { display: grid; gap: 1.25rem; padding-top: 1.25rem; }
   .mm-call { display: flex; gap: 1rem; align-items: center; background: var(--red); color: #fff; border-radius: 10px; padding: 1rem 1.2rem; text-decoration: none; }
-  .mm-call strong { display: block; font: 700 1.7rem/1.1 var(--font-display); }
+  .mm-call .lbl { display: block; font: 700 1.7rem/1.1 var(--font-display); }
   .mm-call small { opacity: .9; }
   .mm-call-ic { width: 48px; height: 48px; border-radius: 50%; background: rgba(255,255,255,.16); display: grid; place-items: center; flex: none; }
   .mm-label { font: 600 .8rem var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: #ff6a5f; margin-top: .5rem; }
   .mm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
   .mm-grid.mm-other { grid-template-columns: 1fr; }
   .mm-grid a { border: 1px solid var(--line-dark); background: var(--graphite); border-radius: 8px; padding: .8rem .9rem; text-decoration: none; }
-  .mm-grid strong { display: block; font: 700 1.05rem var(--font-display); }
+  .mm-grid .lbl { display: block; font: 700 1.05rem var(--font-display); }
   .mm-grid small { color: var(--on-dark-soft); }
   .mm-links { list-style: none; margin: 0; padding: 0; }
   .mm-links a { display: block; padding: .9rem 0; border-bottom: 1px solid var(--line-dark); text-decoration: none; font: 600 1.2rem var(--font-display); }
   .mm-links small { display: block; font: 400 .9rem var(--font-body); color: var(--on-dark-soft); }
   .mm-addr { color: var(--on-dark-soft); }
-  .mm-addr strong { color: #fff; }
+  .mm-addr .lbl { color: #fff; font-weight: 700; }
 </style>
 <script>
   // Když se menu a tlačítka v hlavičce nevejdou vedle sebe, schovej nejdřív „Poptat opravu“, pak přepni na menu „☰“.
