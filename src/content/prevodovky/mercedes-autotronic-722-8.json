@@ -14,7 +14,7 @@
   "clutch": "hydrodynamický měnič",
   "years": "2004–2012",
   "summary": "Plynulá převodovka Mercedes-Benz pro A-Klasse W169 a B-Klasse W245. Typické jsou závady řídicí jednotky uvnitř převodovky, snímačů otáček zanesených kovovým otěrem a netěsnosti. Popisujeme příznaky, chybové kódy a opravu.",
-  "intro": "**Autotronic** (typ **722.8**) je plynulá převodovka, kterou Mercedes-Benz představil v červnu **2004** s druhou generací **A-Klasse (W169)**. Výrobce ji tehdy označil za technickou novinku značky – šlo o první CVT v nabídce Mercedes-Benz. Na příplatek byla dostupná pro všechny motory A-Klasse a později i pro **B-Klasse (W245)**.\n\nPřevodovka se používala s benzinovými motory 1,5–2,0 l (včetně A 200 Turbo) i s naftovými motory řady OM 640. Výroba skončila s koncem těchto generací kolem roku **2012**.",
+  "intro": "**Autotronic** (typ **722.8**) je plynulá převodovka, kterou Mercedes-Benz představil v červnu 2004 s druhou generací **A-Klasse (W169)**. Výrobce ji tehdy označil za technickou novinku značky – šlo o první CVT v nabídce Mercedes-Benz. Na příplatek byla dostupná pro všechny motory A-Klasse a později i pro **B-Klasse (W245)**.\n\nPřevodovka se používala s benzinovými motory 1,5–2,0 l (včetně A 200 Turbo) i s naftovými motory řady OM 640. Výroba skončila s koncem těchto generací kolem roku 2012.",
   "principle": "Převod se mění plynule pomocí **tlačného článkového pásu** mezi dvěma páry kuželových řemenic (variátor). Hydraulika mění rozevření řemenic, a tím průměr, na kterém pás obíhá. K rozjezdu slouží hydrodynamický měnič.\n\n**Řídicí jednotka** je umístěna uvnitř převodovky a pracuje v oleji, společně se snímači otáček. Stav a teplota oleje proto přímo ovlivňují elektroniku.",
   "specs": [
     {

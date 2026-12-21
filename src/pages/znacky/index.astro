@@ -21,7 +21,7 @@ const more = ['General Motors (GM)', 'Chrysler', 'Getrag', 'Hyundai', 'Kia', 'Ho
             {b.img ? <img src={b.img.src} alt={b.img.alt} width={b.img.w} height={b.img.h} loading="lazy" /> : <span class="bph" aria-hidden="true">{b.name.slice(0, 2)}</span>}
             <span class="bbody">
               <span class="bmakes">{b.makes}</span>
-              <strong>{b.name}</strong>
+              <span class="bname">{b.name}</span>
               <span class="tags">{b.tags.map((t) => <span class="tag tag-light">{t}</span>)}</span>
               <span class="bmore">Závady, postup opravy, fotky <Icon name="arrow" size={16} /></span>
             </span>
@@ -46,7 +46,7 @@ const more = ['General Motors (GM)', 'Chrysler', 'Getrag', 'Hyundai', 'Kia', 'Ho
   .bph { display: grid; place-items: center; background: var(--ink); color: #fff; font: 700 2rem var(--font-display); }
   .bbody { padding: 1.2rem 1.3rem; display: grid; gap: .5rem; align-content: start; }
   .bmakes { font: 600 .74rem var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--red); }
-  .bbody strong { font: 700 1.4rem var(--font-display); }
+  .bbody .bname { font: 700 1.4rem var(--font-display); }
   .bmore { display: inline-flex; gap: .3rem; align-items: center; font: 600 .92rem var(--font-display); color: var(--red-hover); }
   .also-b { margin-top: 3rem; display: grid; gap: 1rem; max-width: 760px; }
   .also-b p { color: var(--text-soft); }

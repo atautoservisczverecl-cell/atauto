@@ -18,7 +18,7 @@
   "clutch": "hydrodynamický měnič s přemosťovací spojkou",
   "years": "1996–2020",
   "summary": "Pětistupňový automat Mercedes-Benz z let 1996–2020 ve vozech C, E, S, ML, G, Sprinter, ale i v Jeepech, Chryslerech, SsangYongu a Porsche. Nejčastějším problémem je vodicí deska (conductor plate) se snímači otáček a netěsný konektor, kterým olej vzlíná ke kabeláži.",
-  "intro": "**5G-Tronic** (typové označení **722.6**, interně řada W5A) je elektronicky řízený pětistupňový automat Mercedes-Benz. Vyráběl se od roku **1996** do roku **2020** v několika verzích podle točivého momentu – od **W5A 280** (280 Nm) po **W5A 900**. Chrysler jej vyráběl v licenci pod označením **NAG1 / W5A 580**.\n\nPřevodovku najdete v téměř všech Mercedesech přelomu tisíciletí (třídy C, CLK, E, S, ML, G, SLK, Sprinter) a také v Jeepu Grand Cherokee, Chrysleru 300C, Dodge Charger, vozech SsangYong (Rexton, Kyron, Rodius) a v Porsche 911 řad 996 a 997 s Tiptronicem. Nástupcem je [7G-Tronic 722.9](/problematicke-automaticke-prevodovky/mercedes-7g-tronic-722-9/).",
+  "intro": "**5G-Tronic** (typové označení **722.6**, interně řada W5A) je elektronicky řízený pětistupňový automat Mercedes-Benz. Vyráběl se od roku 1996 do roku 2020 v několika verzích podle točivého momentu – od **W5A 280** (280 Nm) po **W5A 900**. Chrysler jej vyráběl v licenci pod označením **NAG1 / W5A 580**.\n\nPřevodovku najdete v téměř všech Mercedesech přelomu tisíciletí (třídy C, CLK, E, S, ML, G, SLK, Sprinter) a také v Jeepu Grand Cherokee, Chrysleru 300C, Dodge Charger, vozech SsangYong (Rexton, Kyron, Rodius) a v Porsche 911 řad 996 a 997 s Tiptronicem. Nástupcem je [7G-Tronic 722.9](/problematicke-automaticke-prevodovky/mercedes-7g-tronic-722-9/).",
   "principle": "Převodovka má tři planetová soukolí, lamelové spojky a brzdy ovládané hydraulikou. Výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení řídí elektronika přes **vodicí desku (conductor plate)**, která leží na hydraulickém bloku uvnitř převodovky. Nese šest solenoidů, dva Hallovy snímače otáček (N2 a N3), snímač teploty a další prvky. Ven z převodovky vede přes **průchodku s O-kroužky**, na kterou se připojuje konektor kabeláže.",
   "specs": [
     {
@@ -122,7 +122,7 @@
       "source": "wiki-5g"
     }
   ],
-  "carsNote": "Konkrétní verze (W5A 330, 400, 580 aj.) závisí na motoru. Údaje o použití jsou souhrnné a **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku převodovky.",
+  "carsNote": "Konkrétní verze (W5A 330, 400, 580 aj.) závisí na motoru. Údaje o použití jsou souhrnné a nejsou úplné. Převodovku ve vašem voze ověříme podle VIN nebo štítku převodovky.",
   "faults": [
     {
       "title": "Závada vodicí desky (conductor plate) a snímačů otáček",

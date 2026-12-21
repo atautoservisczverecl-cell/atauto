@@ -14,7 +14,7 @@
   "clutch": "hydrodynamický měnič s přemosťovací spojkou",
   "years": "od roku 2006",
   "summary": "První šestistupňový automat Toyoty pro příčně uložené motory – RAV4, Camry, Avalon, Highlander, Previa a Lexus RX 350 a ES 350. Popisuje se u něj „flare“ při řazení 2–3, prokluz ve 3. a 4. stupni a chyby prokluzu přemostění měniče.",
-  "intro": "**U660E** (verze s pohonem všech kol **U660F**) je šestistupňová automatická převodovka **Toyota** pro vozy s příčně uloženým motorem. Výroba začala v lednu **2006** a šlo o první šestistupňový automat Toyoty této koncepce. Je dimenzována na točivý moment až **400 Nm**, takže se používala i s motory **3.5 V6**.\n\nV Evropě ji najdete hlavně v **RAV4** (3. generace, XA30), **Previa**, **Lexus RX 350** a v dovozových vozech z USA – Camry, Avalon, Highlander, Venza, Sienna a Lexus ES 350.",
+  "intro": "**U660E** (verze s pohonem všech kol **U660F**) je šestistupňová automatická převodovka **Toyota** pro vozy s příčně uloženým motorem. Výroba začala v lednu 2006 a šlo o první šestistupňový automat Toyoty této koncepce. Je dimenzována na točivý moment až 400 Nm, takže se používala i s motory **3.5 V6**.\n\nV Evropě ji najdete hlavně v **RAV4** (3. generace, XA30), **Previa**, **Lexus RX 350** a v dovozových vozech z USA – Camry, Avalon, Highlander, Venza, Sienna a Lexus ES 350.",
   "principle": "Převodovka používá uspořádání **Lepelletier** – jednoduché planetové soukolí pohání soukolí Ravigneaux. Spojky a brzdy ovládá hydraulika, výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení řídí elektronika přes solenoidy v hydraulickém bloku. Kvalita řazení závisí na stavu hydraulického bloku, softwaru a oleje.",
   "specs": [
     {
@@ -95,7 +95,7 @@
       "source": "wiki-toyota-u"
     }
   ],
-  "carsNote": "Údaje o použití jsou souhrnné a **nejsou úplné**; u některých vozů se v různých letech používaly i jiné převodovky (např. U760E). Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
+  "carsNote": "Údaje o použití jsou souhrnné a nejsou úplné; u některých vozů se v různých letech používaly i jiné převodovky (např. U760E). Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
   "faults": [
     {
       "title": "„Flare“ při řazení 2–3 a prokluz ve 3. a 4. stupni",

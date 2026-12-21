@@ -55,7 +55,7 @@ const faq = [
               <div class="unit-b">
                 <div>
                   <h4>Nejčastější závady</h4>
-                  <ul class="faults">{u.faults.map((x) => <li data-text={`${x.title} ${x.text}`.toLowerCase()}><strong>{x.title}.</strong> {x.text}</li>)}</ul>
+                  <ul class="faults">{u.faults.map((x) => <li data-text={`${x.title} ${x.text}`.toLowerCase()}><span class="ft">{x.title}.</span> {x.text}</li>)}</ul>
                 </div>
                 <div>
                   <h4>Typické chybové kódy</h4>
@@ -139,6 +139,7 @@ const faq = [
   @media (min-width: 900px) { .unit-b { grid-template-columns: 1fr 1fr; gap: 2.5rem; } }
   .unit-b h4 { font: 600 .78rem var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: .7rem; }
   .faults { margin: 0; padding-left: 1.1rem; display: grid; gap: .6rem; font-size: .97rem; }
+  .faults .ft { font-weight: 700; }
   .faults li::marker { color: var(--red); }
   .codes { margin: 0; display: grid; gap: 0; }
   .code { display: grid; grid-template-columns: 5.5rem 1fr; gap: .8rem; padding: .55rem 0; border-bottom: 1px solid var(--line); scroll-margin-top: 160px; }

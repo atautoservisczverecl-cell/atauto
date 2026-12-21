@@ -19,7 +19,7 @@
   "clutch": "hydrodynamický měnič s přemosťovací spojkou",
   "years": "od roku 2008",
   "summary": "Šestistupňové automaty GM v Opel Astra J, Zafira C, Insignia, Mokka, Antara a v Chevroletech Cruze, Orlando, Captiva a Malibu. Typickou závadou je prasklá vlnitá podložka spojky 3-5-R, kterou GM popsal v technickém bulletinu. Popisujeme příznaky a opravu.",
-  "intro": "**6T40** a silnější **6T45** jsou šestistupňové automatické převodovky **General Motors** (Hydra-Matic) pro vozy s příčně uloženým motorem. Poprvé se objevily v roce **2008** v Chevroletu Malibu. Konstrukčně vycházejí z větší **6T70/6T75**, kterou GM vyvinul společně s Fordem (u Fordu 6F).\n\nV Evropě je najdete hlavně v **Opelech** (Astra J, Zafira C, Insignia, Mokka, Antara) a **Chevroletech** (Cruze, Orlando, Captiva). Ve stejných vozech se převodovky nazývají podle kódu RPO, například **MH8** (6T40) nebo **MH7** (6T45).",
+  "intro": "**6T40** a silnější **6T45** jsou šestistupňové automatické převodovky **General Motors** (Hydra-Matic) pro vozy s příčně uloženým motorem. Poprvé se objevily v roce 2008 v Chevroletu Malibu. Konstrukčně vycházejí z větší **6T70/6T75**, kterou GM vyvinul společně s Fordem (u Fordu 6F).\n\nV Evropě je najdete hlavně v Opelech (Astra J, Zafira C, Insignia, Mokka, Antara) a Chevroletech (Cruze, Orlando, Captiva). Ve stejných vozech se převodovky nazývají podle kódu RPO, například **MH8** (6T40) nebo **MH7** (6T45).",
   "principle": "Převodovka má planetová soukolí a lamelové spojky ovládané hydraulikou. Výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou. Řídicí jednotka převodovky (TCM) je spojena se solenoidy v hydraulickém bloku.\n\nJednou z klíčových částí je **spojka 3-5-R**, která se zapíná pro 3. a 5. stupeň a pro zpátečku. Její píst dosedá na **vlnitou (pružnou) podložku** – při jejím prasknutí převodovka ztratí právě tyto stupně.",
   "specs": [
     {
@@ -104,12 +104,12 @@
       "source": "gm-pi0780a"
     }
   ],
-  "carsNote": "Silnější motory (např. V6) používaly 6T70/6T75. Údaje o použití **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
+  "carsNote": "Silnější motory (např. V6) používaly 6T70/6T75. Údaje o použití nejsou úplné. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
   "faults": [
     {
       "title": "Prasklá vlnitá podložka spojky 3-5-R",
       "area": "mechanika",
-      "text": "GM v technické informaci **PI0780A** (červen 2015) popisuje u převodovek **6T30/40/45/50** vyrobených do **15. 1. 2011** příznaky **prokluz nebo ztráta zpátečky a 3. stupně**, ztráta jízdy vpřed a kód **P0776**. Příčinou je **prasklá vlnitá podložka spojky 3-5-R**. Náprava: nový píst a podložka, vyčištění převodovky od úlomků a výměna filtru čerpadla a filtrační desky solenoidů. Výrobce dílů uvádí, že se závada objevuje i u pozdějších kusů.",
+      "text": "GM v technické informaci **PI0780A** (červen 2015) popisuje u převodovek 6T30/40/45/50 vyrobených do 15. 1. 2011 příznaky **prokluz nebo ztráta zpátečky a 3. stupně**, ztráta jízdy vpřed a kód **P0776**. Příčinou je **prasklá vlnitá podložka spojky 3-5-R**. Náprava: nový píst a podložka, vyčištění převodovky od úlomků a výměna filtru čerpadla a filtrační desky solenoidů. Výrobce dílů uvádí, že se závada objevuje i u pozdějších kusů.",
       "basis": "oficialni",
       "sources": [
         "gm-pi0780a",

@@ -111,7 +111,7 @@
       "source": "gearboxlist-dq500"
     }
   ],
-  "carsNote": "Stejné modely se vyráběly i s jinými převodovkami DSG (DQ200, DQ250, DQ381) nebo s manuálem. Údaje o použití pocházejí z technických přehledů a **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku převodovky.",
+  "carsNote": "Stejné modely se vyráběly i s jinými převodovkami DSG (DQ200, DQ250, DQ381) nebo s manuálem. Údaje o použití pocházejí z technických přehledů a nejsou úplné. Převodovku ve vašem voze ověříme podle VIN nebo štítku převodovky.",
   "faults": [
     {
       "title": "Zanesení ventilů mechatroniky",

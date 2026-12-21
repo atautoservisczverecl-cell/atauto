@@ -17,7 +17,7 @@
   "clutch": "hydrodynamický měnič s přemosťovací spojkou",
   "years": "od roku 2002",
   "summary": "Pětistupňový automat Aisin pro vozy s příčně uloženým motorem – Volvo, Opel, Saab, Renault, Nissan a další. Typické jsou závady hydraulického bloku a solenoidů, tvrdé nebo zpožděné zařazení a u Volva „ráz“ při rozjezdu řešený aktualizací softwaru.",
-  "intro": "**AW55-50SN** a silnější **AW55-51SN** jsou pětistupňové automatické převodovky japonského výrobce **Aisin AW** pro vozy s příčně uloženým motorem. Wikipedie uvádí nasazení od roku **2002**. Převodovka nese podle výrobce vozu různá označení – **AF23** a **AF33** u vozů GM (Opel, Saab), **RE5F22A** u Nissanu.\n\nPodle technických materiálů se stejně koncipovaný hydraulický blok používá ve vozech **GM, Volvo, Saturn, Nissan, Saab, Opel a Renault**.",
+  "intro": "**AW55-50SN** a silnější **AW55-51SN** jsou pětistupňové automatické převodovky japonského výrobce **Aisin AW** pro vozy s příčně uloženým motorem. Wikipedie uvádí nasazení od roku 2002. Převodovka nese podle výrobce vozu různá označení – **AF23** a **AF33** u vozů GM (Opel, Saab), **RE5F22A** u Nissanu.\n\nPodle technických materiálů se stejně koncipovaný hydraulický blok používá ve vozech **GM, Volvo, Saturn, Nissan, Saab, Opel a Renault**.",
   "principle": "Převodovka má planetová soukolí, lamelové spojky a brzdy ovládané hydraulikou. Výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení řídí elektronika pomocí **spínacích solenoidů** a tří **lineárních solenoidů** (SLT, SLS, SLU), které plynule regulují tlak. Na přesné funkci hydraulického bloku a solenoidů závisí kvalita řazení i zařazení D a R.",
   "specs": [
     {

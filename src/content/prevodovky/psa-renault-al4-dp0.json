@@ -14,7 +14,7 @@
   "clutch": "hydrodynamický měnič s přemosťovací spojkou",
   "years": "od roku 1999",
   "summary": "Čtyřstupňový automat PSA a Renaultu v Peugeotu 206, 307, 308, 407, Citroënu C3, C4, C5 a Renaultu Clio, Mégane, Scénic či Kangoo. Je citlivý na přehřátí; typicky selhává elektromagnetický ventil regulace tlaku a hydraulický blok.",
-  "intro": "**AL4** je čtyřstupňová automatická převodovka, kterou společně vyvinuly **PSA** (Peugeot, Citroën) a **Renault**. Renault ji označuje **DP0**. Sériová výroba začala v roce **1999** a převodovka se používala až do poloviny minulého desetiletí s motory zhruba 1,4–2,0 l.\n\nPatří k nejrozšířenějším automatům v malých a středních vozech prodávaných v Česku – od Peugeotu 206 a 307 přes Citroën C4 a C5 po Renault Clio, Mégane a Scénic.",
+  "intro": "**AL4** je čtyřstupňová automatická převodovka, kterou společně vyvinuly **PSA** (Peugeot, Citroën) a **Renault**. Renault ji označuje **DP0**. Sériová výroba začala v roce 1999 a převodovka se používala až do poloviny minulého desetiletí s motory zhruba 1,4–2,0 l.\n\nPatří k nejrozšířenějším automatům v malých a středních vozech prodávaných v Česku – od Peugeotu 206 a 307 přes Citroën C4 a C5 po Renault Clio, Mégane a Scénic.",
   "principle": "Převodovka má planetová soukolí, lamelové spojky a pásové brzdy ovládané hydraulikou. Výkon přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nTlak v převodovce reguluje **elektromagnetický ventil regulace tlaku** (EPC) a řazení zajišťují sekvenční solenoidy v hydraulickém bloku. Olej chladí výměník, který slouží zároveň jako filtr.",
   "specs": [
     {
@@ -86,7 +86,7 @@
       "source": "go4trans-dp0"
     }
   ],
-  "carsNote": "Údaje o použití pocházejí z technického přehledu a **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
+  "carsNote": "Údaje o použití pocházejí z technického přehledu a nejsou úplné. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
   "faults": [
     {
       "title": "Citlivost na přehřátí",

@@ -15,7 +15,7 @@
   "clutch": "hydrodynamický měnič s přemostěním",
   "years": "od roku 2009",
   "summary": "Řetězová CVT Subaru v Outbacku, Legacy, Foresteru, XV/Crosstreku, Imprezi, Levorgu a WRX. Subaru prodloužilo záruku na CVT na 10 let a vyhlásilo svolávací akci kvůli softwaru, který mohl vést k prokluzu řetězu. Popisujeme závady a opravu.",
-  "intro": "**Lineartronic** je plynulá převodovka (CVT) **Subaru** s **kovovým řetězem** a hydrodynamickým měničem. Poprvé se objevila v páté generaci Legacy a Outbacku pro modelový rok 2010. Existují dvě hlavní verze:\n\n- **TR580** – pro motory s točivým momentem do zhruba **250 Nm** (Impreza, XV/Crosstrek, Forester 2.5, Outback/Legacy 2.5 od 2013),\n- **TR690** – pro silnější motory do **400 Nm** (Outback 3.6, Forester 2.0 turbo, WRX, Levorg 2.0 turbo, Ascent, Outback 2.4 turbo).\n\nVšechny verze se kombinují se stálým pohonem všech kol Subaru, takže součástí převodovky je i spojka rozdělování momentu na zadní nápravu.",
+  "intro": "**Lineartronic** je plynulá převodovka (CVT) Subaru s **kovovým řetězem** a hydrodynamickým měničem. Poprvé se objevila v páté generaci Legacy a Outbacku pro modelový rok 2010. Existují dvě hlavní verze:\n\n- **TR580** – pro motory s točivým momentem do zhruba 250 Nm (Impreza, XV/Crosstrek, Forester 2.5, Outback/Legacy 2.5 od 2013),\n- **TR690** – pro silnější motory do 400 Nm (Outback 3.6, Forester 2.0 turbo, WRX, Levorg 2.0 turbo, Ascent, Outback 2.4 turbo).\n\nVšechny verze se kombinují se stálým pohonem všech kol Subaru, takže součástí převodovky je i spojka rozdělování momentu na zadní nápravu.",
   "principle": "Převod se mění plynule pomocí **tažného řetězu** mezi dvěma páry kuželových řemenic. Hydraulika mění jejich rozevření; **sekundární tlak** zajišťuje přítlak řemenic k řetězu. Pokud klesne, řetěz prokluzuje a poškozuje sebe i řemenice.\n\nK rozjezdu slouží **hydrodynamický měnič** s přemosťovací spojkou. Od roku 2015 software v některých situacích simuluje stupně. Pohon zadní nápravy řídí elektrohydraulická spojka (transfer clutch) ovládaná solenoidem.",
   "specs": [
     {
@@ -96,12 +96,12 @@
       "source": "nhtsa-21v955"
     }
   ],
-  "carsNote": "Přiřazení TR580 a TR690 k jednotlivým modelům se podle zdrojů v některých letech liší. Údaje o použití **nejsou úplné**. Verzi převodovky ověříme podle VIN.",
+  "carsNote": "Přiřazení TR580 a TR690 k jednotlivým modelům se podle zdrojů v některých letech liší. Údaje o použití nejsou úplné. Verzi převodovky ověříme podle VIN.",
   "faults": [
     {
       "title": "Prodloužená záruka na CVT",
       "area": "mechanika",
-      "text": "Subaru v USA prodloužilo záruku na CVT z 5 let / 60 000 mil na **10 let / 100 000 mil** – nejprve pro modely **2010–2015** (Legacy, Outback, Impreza, Crosstrek, Forester, WRX; přibližně 1,5 milionu vozů), v roce 2018 také pro modely **2016–2017**. Kryje mimo jiné **měnič a jeho těsnění, hydraulický blok a přední těsnění čerpadla**. Subaru uvádí, že nejde o reakci na konkrétní závadu; v Kanadě běžel obdobný program 10 let / 160 000 km.",
+      "text": "Subaru v USA prodloužilo záruku na CVT z 5 let / 60 000 mil na **10 let / 100 000 mil** – nejprve pro modely 2010–2015 (Legacy, Outback, Impreza, Crosstrek, Forester, WRX; přibližně 1,5 milionu vozů), v roce 2018 také pro modely 2016–2017. Kryje mimo jiné **měnič a jeho těsnění, hydraulický blok a přední těsnění čerpadla**. Subaru uvádí, že nejde o reakci na konkrétní závadu; v Kanadě běžel obdobný program 10 let / 160 000 km.",
       "basis": "oficialni",
       "sources": [
         "subaru-tsb-16-115-18",
@@ -112,7 +112,7 @@
     {
       "title": "Software a prokluz řetězu (svolávací akce)",
       "area": "software",
-      "text": "Svolávací akce **21V955** se týkala **Ascent 2019–2020** a **Legacy/Outback 2020** (téměř 200 000 vozů). Chybný program řídicí jednotky mohl při zařazení D nebo R hned po nastartování sepnout spojku dřív, než byl dostatečný přítlak řemenic. **Řetěz mohl prokluzovat**, vodítko řetězu se mohlo rozlomit a v krajním případě se řetěz **přetrhnout se ztrátou pohonu**. Náprava: přeprogramování, kontrola vodítka a při poškození výměna převodovky.",
+      "text": "Svolávací akce **21V955** se týkala Ascent 2019–2020 a Legacy/Outback 2020 (téměř 200 000 vozů). Chybný program řídicí jednotky mohl při zařazení D nebo R hned po nastartování sepnout spojku dřív, než byl dostatečný přítlak řemenic. **Řetěz mohl prokluzovat**, vodítko řetězu se mohlo rozlomit a v krajním případě se řetěz **přetrhnout se ztrátou pohonu**. Náprava: přeprogramování, kontrola vodítka a při poškození výměna převodovky.",
       "basis": "oficialni",
       "sources": [
         "nhtsa-21v955"

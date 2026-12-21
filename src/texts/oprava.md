@@ -89,10 +89,10 @@ Chybový kód z diagnostiky si můžete vyhledat v [databázi chybových kódů]
 
 Cenu opravy nelze férově říct bez diagnostiky. Stejný příznak může znamenat výměnu jednoho snímače i opotřebené spojky. Cenu ovlivňuje hlavně:
 
-- **typ převodovky** a dostupnost dílů (originální díl, kvalitní druhovýroba, repasovaný díl),
-- **rozsah závady**: zda stačí oprava na voze, nebo je nutná demontáž převodovky,
-- **stav oleje a dalších dílů**, které závada mohla poškodit,
-- **potřeba programování a adaptací** po opravě.
+- typ převodovky a dostupnost dílů (originální díl, kvalitní druhovýroba, repasovaný díl),
+- rozsah závady: zda stačí oprava na voze, nebo je nutná demontáž převodovky,
+- stav oleje a dalších dílů, které závada mohla poškodit,
+- potřeba programování a adaptací po opravě.
 
 Cenu a termín vám vždy řekneme po diagnostice a odsouhlasíme je předem. Ceny diagnostiky najdete na stránce [diagnostika automatické převodovky](/diagnostika-automaticke-prevodovky/), orientační ceny výměny oleje v [ceníku výměny oleje](/vymena-oleje-automaticka-prevodovka/#cenik).
 

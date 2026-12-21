@@ -86,7 +86,7 @@
       "source": "planeterenault-edc"
     }
   ],
-  "carsNote": "Stejné modely se vyráběly s různými verzemi EDC i s manuálem. Údaje o použití **nejsou úplné**. Verzi převodovky ověříme podle VIN a štítku.",
+  "carsNote": "Stejné modely se vyráběly s různými verzemi EDC i s manuálem. Údaje o použití nejsou úplné. Verzi převodovky ověříme podle VIN a štítku.",
   "faults": [
     {
       "title": "Cukání a rázy, přepnutí do neutrálu",
