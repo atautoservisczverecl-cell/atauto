@@ -86,7 +86,7 @@
       "source": "planeterenault-edc"
     }
   ],
-  "carsNote": "Stejné modely se vyráběly s různými verzemi EDC i s manuálem. Údaje o použití **nejsou úplné**. Verzi převodovky ověříme podle VIN a štítku.",
+  "carsNote": "Stejné modely se vyráběly s různými verzemi EDC i s manuálem. Údaje o použití nejsou úplné. Verzi převodovky ověříme podle VIN a štítku.",
   "faults": [
     {
       "title": "Cukání a rázy, přepnutí do neutrálu",
@@ -236,7 +236,7 @@
   ],
   "seo": {
     "title": "Renault EDC (DC4, DW6, DW5) – závady, příznaky a oprava | A.T. Autoservis",
-    "description": "Dvouspojková převodovka Renault EDC v Mégane, Clio, Captur, Scénic, Kadjar a Talisman: cukání, přehřívání, opotřebení suchých spojek, netěsnosti. Zdroje a oprava.",
+    "description": "Dvouspojková převodovka Renault EDC v Mégane, Clio, Captur, Scénic, Kadjar a Talisman: cukání, přehřívání, opotřebení suchých spojek, netěsnosti.",
     "h1": "Renault EDC (DC4, DW6, DW5) – závady, příznaky a oprava",
     "keywords": [
       "Renault EDC",

@@ -16,7 +16,7 @@
   "clutch": "suchá dvojitá spojka s dvouhmotovým setrvačníkem",
   "years": "od roku 2015 (7DCT)",
   "summary": "Vlastní dvouspojková převodovka Hyundai a Kia v i30, Tucson, Kona a obdobných modelech Kia. Hyundai řešil zpožděný záběr v horku svolávací akcí s přeprogramováním a chvění spojky technickým bulletinem s novým materiálem spojky.",
-  "intro": "**7DCT** je sedmistupňová dvouspojková převodovka, kterou si **Hyundai Motor Group** vyvinul sám a vyrábí ji dceřiná společnost Hyundai Powertech. Používá **suchou dvojitou spojku** a dvouhmotový setrvačník. Verze **D7GF1** je určena pro menší motory s nižším točivým momentem, **D7UF1** pro silnější motory (typicky 1.6 T-GDi).\n\nHyundai uvádí, že 7DCT nabízí oproti šestistupňovému automatu nižší spotřebu; v Evropě ji najdete například v **Hyundai i30**, **Tucson**, **Kona** a v obdobných vozech Kia. Starší šestistupňová **6DCT** se používala jen v několika modelech.",
+  "intro": "**7DCT** je sedmistupňová dvouspojková převodovka, kterou si Hyundai Motor Group vyvinul sám a vyrábí ji dceřiná společnost Hyundai Powertech. Používá **suchou dvojitou spojku** a dvouhmotový setrvačník. Verze **D7GF1** je určena pro menší motory s nižším točivým momentem, **D7UF1** pro silnější motory (typicky 1.6 T-GDi).\n\nHyundai uvádí, že 7DCT nabízí oproti šestistupňovému automatu nižší spotřebu; v Evropě ji najdete například v Hyundai i30, Tucson, Kona a v obdobných vozech Kia. Starší šestistupňová **6DCT** se používala jen v několika modelech.",
   "principle": "Jedna spojka přenáší výkon na liché stupně, druhá na sudé a zpátečku. Další stupeň je předřazen, takže řazení proběhne přepnutím spojek bez přerušení tahu.\n\nSpojky jsou **suché** a ovládá je elektromechanický aktuátor přes táhla. Správné nastavení aktuátoru a naučené hodnoty (adaptace) přímo ovlivňují rozjezd a kvalitu řazení. Suchá spojka je citlivá na přehřátí při pomalém popojíždění.",
   "specs": [
     {
@@ -83,7 +83,7 @@
       "source": "hyundai-tsb-22at007"
     }
   ],
-  "carsNote": "Převodovku 7DCT používají také obdobné modely Kia. Údaje o použití vycházejí z dokumentů Hyundai a **nejsou úplné**. Typ převodovky ověříme podle VIN.",
+  "carsNote": "Převodovku 7DCT používají také obdobné modely Kia. Údaje o použití vycházejí z dokumentů Hyundai a nejsou úplné. Typ převodovky ověříme podle VIN.",
   "faults": [
     {
       "title": "Zpožděný záběr spojky v horku (svolávací akce)",

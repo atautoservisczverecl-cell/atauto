@@ -51,7 +51,7 @@ const offers = { '@type': 'AggregateOffer', priceCurrency: 'CZK', lowPrice: Math
           <p class="lead">Ceny jsou orientační včetně DPH a liší se podle typu převodovky, množství oleje a použitých dílů. Pro přesnou kalkulaci nám pošlete model, rok výroby a typ převodovky.</p>
         </div>
         <ul class="prices">
-          {prices.map(([b, p, h]) => <li><a href={h}>{b}</a><strong>{p} Kč</strong></li>)}
+          {prices.map(([b, p, h]) => <li><a href={h}>{b}</a><span class="price">{p} Kč</span></li>)}
         </ul>
         <div class="price-cta">
           <a class="btn btn-red" href="/poptavka/">Chci přesnou cenu <Icon name="arrow" /></a>
@@ -76,7 +76,7 @@ const offers = { '@type': 'AggregateOffer', priceCurrency: 'CZK', lowPrice: Math
   .prices li { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
   .prices a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
   .prices a:hover { text-decoration-color: currentColor; }
-  .prices strong { font-family: var(--font-display); font-weight: 600; white-space: nowrap; }
+  .prices .price { font-family: var(--font-display); font-weight: 600; white-space: nowrap; }
   .price-cta { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; margin-top: 1.75rem; color: var(--text-soft); font-size: .95rem; }
   .price-cta span { flex: 1 1 320px; }
   .gb-h { margin: 3.5rem 0 1.25rem; font-size: 1.5rem; }

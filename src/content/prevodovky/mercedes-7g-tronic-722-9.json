@@ -77,7 +77,7 @@
     {
       "title": "Výpadek signálu snímače výstupních otáček",
       "area": "elektronika",
-      "text": "Servisní pokyn Mercedes-Benz LI27.50-P-056467 (2013) popisuje u vybraných vozů řad X204, 207, 212, 218 a 231 stížnosti na kvalitu řazení nebo **nouzový režim** s chybami P0722, P0723, P0729–P0735, P0606 aj. Příčina: **snímač výstupních otáček se vlivem vibrací může dostat mimo rozsah snímání** a převodovka do dalšího nastartování nezaznamená výstupní otáčky. Náprava podle provedení vozu: aktualizace softwaru, případně opravná sada integrovaného řízení převodovky (VGS).",
+      "text": "Servisní pokyn Mercedes-Benz LI27.50-P-056467 (2013) popisuje u vybraných vozů řad X204, 207, 212, 218 a 231 stížnosti na kvalitu řazení nebo **nouzový režim** s chybami P0722, P0723, P0729–P0735, P0606 aj. Příčina: **snímač výstupních otáček** se vlivem vibrací může dostat mimo rozsah snímání a převodovka do dalšího nastartování nezaznamená výstupní otáčky. Náprava podle provedení vozu: aktualizace softwaru, případně opravná sada integrovaného řízení převodovky (VGS).",
       "basis": "oficialni",
       "sources": [
         "mb-tsb-2013"

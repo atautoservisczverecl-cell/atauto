@@ -19,7 +19,7 @@
   "clutch": "hydrodynamický měnič s přemosťovací spojkou",
   "years": "od roku 2005",
   "summary": "Rozšířený šestistupňový automat Aisin pro motory do 450 Nm – Volvo, Ford, Opel/Saab, Peugeot/Citroën, Mazda, Land Rover Freelander 2 a Alfa Romeo. Typické jsou zanesený hydraulický blok a solenoidy, spálená spojka C2 a zanesený chladič oleje.",
-  "intro": "**AWTF-80SC** je šestistupňová automatická převodovka **Aisin AW** pro vozy s příčně uloženým motorem a točivým momentem až **450 Nm**. Podle Wikipedie se vyráběla v letech **2005–2019**; některé technické přehledy uvádějí první nasazení už dříve. Silnější varianta se jmenuje **TF-81SC** (u Fordu **AF21**).\n\nKaždý výrobce vozů ji označuje jinak: **AF40-6** (GM – Opel, Saab), **AM6** (PSA – Peugeot, Citroën), **AW6A-EL** (Mazda), **TF-80SC** (Volvo). Díky tomu patří k nejrozšířenějším převodovkám ve vozech střední a vyšší třídy kolem roku 2010.",
+  "intro": "**AWTF-80SC** je šestistupňová automatická převodovka **Aisin AW** pro vozy s příčně uloženým motorem a točivým momentem až 450 Nm. Podle Wikipedie se vyráběla v letech **2005–2019**; některé technické přehledy uvádějí první nasazení už dříve. Silnější varianta se jmenuje **TF-81SC** (u Fordu **AF21**).\n\nKaždý výrobce vozů ji označuje jinak: **AF40-6** (GM – Opel, Saab), **AM6** (PSA – Peugeot, Citroën), **AW6A-EL** (Mazda), **TF-80SC** (Volvo). Díky tomu patří k nejrozšířenějším převodovkám ve vozech střední a vyšší třídy kolem roku 2010.",
   "principle": "Převodovka má planetová soukolí, lamelové spojky a brzdy ovládané hydraulikou, výkon od motoru přenáší **hydrodynamický měnič** s přemosťovací spojkou.\n\nŘazení řídí elektronika pomocí solenoidů v hydraulickém bloku. Kvalita řazení závisí na čistotě oleje – otěr z obložení měniče a lamel se usazuje v hydraulickém bloku a zhoršuje funkci ventilů.",
   "specs": [
     {
@@ -113,7 +113,7 @@
       "source": "wiki-tf80"
     }
   ],
-  "carsNote": "Uvedené modely se vyráběly i s jinými převodovkami. Údaje o použití jsou souhrnné a **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
+  "carsNote": "Uvedené modely se vyráběly i s jinými převodovkami. Údaje o použití jsou souhrnné a nejsou úplné. Převodovku ve vašem voze ověříme podle VIN nebo štítku.",
   "faults": [
     {
       "title": "Zanesení hydraulického bloku a solenoidů",
@@ -288,7 +288,7 @@
   ],
   "seo": {
     "title": "Aisin TF-80SC / AM6 / AF40-6 – závady, příznaky a oprava | A.T. Autoservis",
-    "description": "Šestistupňový automat Aisin TF-80SC (AM6, AF40-6, AW6A-EL) ve Volvu, Fordu, Opelu, Peugeotu a Mazdě: hydraulika, solenoidy, spojka C2, chladič oleje. Zdroje a oprava.",
+    "description": "Šestistupňový automat Aisin TF-80SC (AM6, AF40-6, AW6A-EL) ve Volvu, Fordu, Opelu, Peugeotu a Mazdě: hydraulika, solenoidy, spojka C2, chladič oleje.",
     "h1": "Aisin TF-80SC / TF-81SC – závady, příznaky a oprava",
     "keywords": [
       "TF-80SC",

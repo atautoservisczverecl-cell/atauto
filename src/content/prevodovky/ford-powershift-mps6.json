@@ -115,7 +115,7 @@
       "source": "gearboxlist-6dct450"
     }
   ],
-  "carsNote": "Uvedené modely se vyráběly i s jinými převodovkami (manuál, klasický automat, suchá DPS6). Údaje pocházejí z technických přehledů a **nejsou úplné**. Typ převodovky ověříme podle VIN nebo štítku.",
+  "carsNote": "Uvedené modely se vyráběly i s jinými převodovkami (manuál, klasický automat, suchá DPS6). Údaje pocházejí z technických přehledů a nejsou úplné. Typ převodovky ověříme podle VIN nebo štítku.",
   "faults": [
     {
       "title": "Únava tlumičových pružin spojky a rozpad plastových dílů",

@@ -221,7 +221,7 @@ const nav = [
         {t.sources.map((s) => (
           <li id={`zdroj-${s.id}`}>
             <span class="src-type">{SOURCE_TYPES[s.type]}</span>
-            <strong>{s.url ? <a href={s.url} rel="nofollow noopener" target="_blank">{s.title}</a> : s.title}</strong>
+            <span class="src-title">{s.url ? <a href={s.url} rel="nofollow noopener" target="_blank">{s.title}</a> : s.title}</span>
             <span class="src-pub">{s.publisher}</span>
             {s.note && <span class="src-note">{s.note}</span>}
           </li>
@@ -243,7 +243,7 @@ const nav = [
           {related.map((r) => (
             <a class="rel-card" href={urlOf(r.slug)}>
               <span class="rel-cat">{CATEGORIES[r.category]}</span>
-              <strong>{r.name}</strong>
+              <span class="rel-name">{r.name}</span>
               <small>{r.codes.join(' · ')}</small>
             </a>
           ))}
@@ -338,6 +338,7 @@ const nav = [
   .sources { display: grid; gap: .8rem; padding-left: 1.4rem; margin: 0; }
   .sources li { display: grid; gap: .1rem; scroll-margin-top: 80px; }
   .sources li:target { background: var(--red-soft); border-radius: 4px; }
+  .sources .src-title { font-weight: 700; }
   .sources a { color: var(--red-hover); }
   .src-type { font: 600 .7rem var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--text-soft); }
   .src-pub, .src-note { font-size: .9rem; color: var(--text-soft); }
@@ -348,6 +349,7 @@ const nav = [
   .rel-card { display: grid; gap: .25rem; padding: 1.1rem; background: var(--white); border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }
   .rel-card:hover { border-color: var(--ink); }
   .rel-cat { font: 600 .72rem var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--red-hover); }
+  .rel-card .rel-name { font-weight: 700; }
   .rel-card small { color: var(--text-soft); }
   .back { margin-top: 1.5rem; }
   .final-cta { padding-bottom: calc(clamp(2.5rem, 2rem + 2vw, 4rem) + 20px); }

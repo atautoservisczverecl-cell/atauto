@@ -20,7 +20,7 @@
   "clutch": "hydrodynamický měnič s přemostěním",
   "years": "od roku 2012",
   "summary": "Nástupce JF011E v Nissan Qashqai J11, X-Trail T32, Rogue, Altima, Murano a Renault Koleos. Nissan v USA kvůli nim vyhlásil servisní kampaň s přeprogramováním a prodloužil záruku na 7 let / 84 000 mil. Popisujeme příznaky, příčiny a opravu.",
-  "intro": "**JF016E** a **JF017E** jsou plynulé převodovky (CVT) japonského výrobce **Jatco**, souhrnně označované **CVT8**. Od roku **2012** nahradily starší [JF011E](/problematicke-automaticke-prevodovky/jatco-jf011e/). Nissan je označuje kódy **RE0F10D/F** (JF016E) a **RE0F10E/G** (JF017E), Renault mimo jiné **FK0**.\n\n**JF016E** je určena pro motory do zhruba 2,5 l a točivý moment kolem **250 Nm** – typicky Qashqai J11, X-Trail T32, Rogue a Altima. **JF017E** je silnější (podle verze až **380 Nm**) a používá se ve větších vozech jako Murano, Pathfinder a Infiniti QX60, ale i v některých verzích Qashqai a X-Trail. Obě převodovky mají stejný typ problémů, ale liší se díly – typ proto vždy ověřujeme podle VIN.",
+  "intro": "**JF016E** a **JF017E** jsou plynulé převodovky (CVT) japonského výrobce Jatco, souhrnně označované CVT8. Od roku 2012 nahradily starší [JF011E](/problematicke-automaticke-prevodovky/jatco-jf011e/). Nissan je označuje kódy RE0F10D/F (JF016E) a RE0F10E/G (JF017E), Renault mimo jiné FK0.\n\nJF016E je určena pro motory do zhruba 2,5 l a točivý moment kolem 250 Nm – typicky Qashqai J11, X-Trail T32, Rogue a Altima. JF017E je silnější (podle verze až 380 Nm) a používá se ve větších vozech jako Murano, Pathfinder a Infiniti QX60, ale i v některých verzích Qashqai a X-Trail. Obě převodovky mají stejný typ problémů, ale liší se díly – typ proto vždy ověřujeme podle VIN.",
   "principle": "Převod se mění plynule pomocí **ocelového řemene** (u JF017E ve verzi RE0F10G **tažného řetězu**) mezi dvěma páry kuželových řemenic. Hydraulika mění rozevření řemenic podle tlaku, který řídí elektronika přes solenoidy v hydraulickém bloku.\n\nK rozjezdu slouží **hydrodynamický měnič** s přemosťovací spojkou. Pokud hydraulický tlak klesne, řemen začne na řemenicích prokluzovat a poškozuje jejich povrch – proto jsou u CVT kritické tlak oleje, jeho čistota a software.",
   "specs": [
     {
@@ -105,12 +105,12 @@
       "source": "gearboxlist-jf017e"
     }
   ],
-  "carsNote": "Nissan a Renault používají v podobných vozech i jiné CVT Jatco (např. JF015E pro menší motory). Údaje o použití pocházejí z technických přehledů a dokumentů Nissanu a **nejsou úplné**. Typ převodovky ověříme podle VIN.",
+  "carsNote": "Nissan a Renault používají v podobných vozech i jiné CVT Jatco (např. JF015E pro menší motory). Údaje o použití pocházejí z technických přehledů a dokumentů Nissanu a nejsou úplné. Typ převodovky ověříme podle VIN.",
   "faults": [
     {
       "title": "Pokles hydraulického tlaku a prokluz řemene",
       "area": "software",
-      "text": "Nissan v prosinci 2016 vyhlásil v USA dobrovolnou servisní kampaň **PC490 „CVT Reprogramming“** pro **Altima (L33) 2013–2016** a **Rogue (T32) 2014–2016**, celkem přes 1,6 milionu vozů. Podle Nissanu může **klesnout hydraulický tlak a řemen v CVT prokluzuje**; rozsvítí se kontrolka s kódem **P0776** a u některých vozů se zhorší zrychlení. Nápravou bylo **přeprogramování softwaru CVT** bez výměny dílů.",
+      "text": "Nissan v prosinci 2016 vyhlásil v USA dobrovolnou servisní kampaň **PC490 „CVT Reprogramming“** pro Altima (L33) 2013–2016 a Rogue (T32) 2014–2016, celkem přes 1,6 milionu vozů. Podle Nissanu může **klesnout hydraulický tlak a řemen v CVT prokluzuje**; rozsvítí se kontrolka s kódem **P0776** a u některých vozů se zhorší zrychlení. Nápravou bylo **přeprogramování softwaru CVT** bez výměny dílů.",
       "basis": "oficialni",
       "sources": [
         "nissan-pc490"
@@ -119,7 +119,7 @@
     {
       "title": "Prodloužená záruka na CVT (Rogue, Pathfinder)",
       "area": "mechanika",
-      "text": "V roce 2022 Nissan v USA prodloužil záruku na CVT u **Rogue (T32) 2014–2018**, **Rogue Select 2015** a **Pathfinder (R52) 2015–2018** z 5 let / 60 000 mil na **7 let / 84 000 mil**. Záruka kryje převodovku včetně **hydraulického bloku, měniče, chladiče** a přeprogramování řídicí jednotky. Šlo o součást vyrovnání hromadné žaloby, ne o svolávací akci; ukazuje ale, které díly výrobce považoval za rizikové.",
+      "text": "V roce 2022 Nissan v USA prodloužil záruku na CVT u Rogue (T32) 2014–2018, Rogue Select 2015 a Pathfinder (R52) 2015–2018 z 5 let / 60 000 mil na **7 let / 84 000 mil**. Záruka kryje převodovku včetně **hydraulického bloku, měniče, chladiče** a přeprogramování řídicí jednotky. Šlo o součást vyrovnání hromadné žaloby, ne o svolávací akci; ukazuje ale, které díly výrobce považoval za rizikové.",
       "basis": "oficialni",
       "sources": [
         "nissan-warranty-2022"

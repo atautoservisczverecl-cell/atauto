@@ -18,7 +18,7 @@
   "clutch": "hydrodynamický měnič s řízeným prokluzem přemostění",
   "years": "od roku 2003",
   "summary": "Šestistupňový automat Aisin, který VW označuje 09G. Najdete ho v Golfu, Jettě, Passatu, Touranu, Octavii, Leonu, Audi A3 i v Mini. Volkswagen řešil tvrdé řazení za studena výměnou hydraulického bloku a softwaru. Popisujeme příznaky a opravu.",
-  "intro": "**TF-60SN** je šestistupňová automatická převodovka **Aisin AW** pro vozy s příčně uloženým motorem. Koncern Volkswagen ji používá pod kódem **09G** (varianty **09K** a **09M**), Mini pod označením **GA6F21WA**. Podle technického přehledu se vyrábí od roku **2003** a je dimenzována na točivý moment kolem **250 Nm** (u Mini 280 Nm).\n\nV koncernu VW šlo dlouho o hlavní „klasický“ automat pro vozy kategorie Golf a Passat vedle převodovek DSG – typicky s motory 1.6, 2.0 a 2.5 benzin nebo s naftovými motory v Transporteru T5. Pozor na záměnu s **09D** (TR-60SN), což je jiná, podélně uložená převodovka pro Touareg a Cayenne.",
+  "intro": "**TF-60SN** je šestistupňová automatická převodovka **Aisin AW** pro vozy s příčně uloženým motorem. Koncern Volkswagen ji používá pod kódem **09G** (varianty **09K** a **09M**), Mini pod označením **GA6F21WA**. Podle technického přehledu se vyrábí od roku 2003 a je dimenzována na točivý moment kolem 250 Nm (u Mini 280 Nm).\n\nV koncernu VW šlo dlouho o hlavní „klasický“ automat pro vozy kategorie Golf a Passat vedle převodovek DSG – typicky s motory 1.6, 2.0 a 2.5 benzin nebo s naftovými motory v Transporteru T5. Pozor na záměnu s **09D** (TR-60SN), což je jiná, podélně uložená převodovka pro Touareg a Cayenne.",
   "principle": "Převodovka má planetová soukolí, lamelové spojky a brzdy ovládané hydraulikou. Výkon od motoru přenáší **hydrodynamický měnič**, jehož přemosťovací spojka pracuje s **řízeným prokluzem**. To snižuje spotřebu, ale zvyšuje opotřebení obložení – otěr pak znečišťuje olej a hydraulický blok.\n\nŘazení řídí elektronika přes solenoidy v hydraulickém bloku. Olej chladí výměník napojený na chladicí okruh motoru.",
   "specs": [
     {
@@ -112,7 +112,7 @@
       "source": "gearboxlist-tf60"
     }
   ],
-  "carsNote": "Stejné modely se vyráběly i s převodovkami DSG nebo s manuálem. Údaje o použití **nejsou úplné**. Převodovku ve vašem voze ověříme podle VIN nebo štítku (kód 09G).",
+  "carsNote": "Stejné modely se vyráběly i s převodovkami DSG nebo s manuálem. Údaje o použití nejsou úplné. Převodovku ve vašem voze ověříme podle VIN nebo štítku (kód 09G).",
   "faults": [
     {
       "title": "Tvrdé řazení za studena – výměna hydraulického bloku (VW)",
@@ -278,7 +278,7 @@
   ],
   "seo": {
     "title": "Aisin TF-60SN / VW 09G – závady, příznaky a oprava | A.T. Autoservis",
-    "description": "Šestistupňový automat 09G (Aisin TF-60SN) v Golfu, Passatu, Touranu, Octavii a Mini: tvrdé řazení za studena, hydraulický blok, výměník oleje, měnič. Zdroje a oprava.",
+    "description": "Šestistupňový automat 09G (Aisin TF-60SN) v Golfu, Passatu, Touranu, Octavii a Mini: tvrdé řazení za studena, hydraulický blok, výměník oleje, měnič.",
     "h1": "Aisin TF-60SN (VW 09G) – závady, příznaky a oprava",
     "keywords": [
       "09G",
