@@ -6,7 +6,7 @@ import { mainNav } from '../data/nav';
 import { photos as sitePhotos, photoLabels } from '../data/photos';
 import seoPages from '../data/seo-pages.json';
 
-export type Table = 'menu_items' | 'pages' | 'services' | 'gallery_photos' | 'bookings' | 'blocked_days' | 'prevodovky';
+export type Table = 'menu_items' | 'pages' | 'services' | 'gallery_photos' | 'bookings' | 'blocked_days' | 'prevodovky' | 'inquiries' | 'messages';
 export type Row = Record<string, any>;
 export interface Stats { daily: { day: string; views: number; visitors: number; calls: number; leads: number }[]; pages: [string, number][]; sources: [string, number][]; devices: [string, number][] }
 
@@ -20,6 +20,7 @@ export const keyOf = (t: Table) => (t === 'pages' || t === 'prevodovky' ? 'slug'
 const orderOf: Partial<Record<Table, [string, boolean]>> = {
   menu_items: ['position', true], services: ['position', true], gallery_photos: ['position', true],
   pages: ['slug', true], bookings: ['date', false], blocked_days: ['day', true], prevodovky: ['slug', true],
+  inquiries: ['created_at', false], messages: ['created_at', false],
 };
 
 // ---------- výchozí obsah (stejný jako na webu) ----------
@@ -37,7 +38,7 @@ export const DEFAULTS: Partial<Record<Table, Row[]>> = {
   ],
   gallery_photos: Object.entries(sitePhotos).flatMap(([cat, list]) => list.map((p, i) => ({ id: `${cat}-${i}`, storage_path: p.src, alt: p.alt, category: cat, width: p.w, height: p.h }))).map((p, i) => ({ ...p, position: i })),
   pages: (seoPages as Row[]).map((p) => ({ ...p })),
-  bookings: [], blocked_days: [],
+  bookings: [], blocked_days: [], inquiries: [], messages: [],
   // databáze převodovek: výchozí obsah z repozitáře (src/content/prevodovky/*.json)
   prevodovky: Object.entries(import.meta.glob('../content/prevodovky/*.json', { eager: true, import: 'default' }) as Record<string, Row>)
     .map(([file, data]) => ({ slug: file.split('/').pop()!.replace(/\.json$/, ''), status: data.status, data, _file: true })),
@@ -156,4 +157,26 @@ export async function publish(): Promise<string> {
   const r = await fetch('/api/publikovat', { method: 'POST', headers: { Authorization: `Bearer ${data.session?.access_token}` } });
   if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'Publikování se nepovedlo.');
   return 'ok';
+}
+
+// Odeslání odpovědi zákazníkovi (api/odpoved.js). V ukázce se nic neodesílá, jen se zapíše do historie v prohlížeči.
+export async function sendReply(payload: Row): Promise<{ logged: boolean }> {
+  if (!live) {
+    await save('messages', { to_email: payload.to, subject: payload.subject, body: payload.text, template: payload.template, booking_id: payload.booking_id || null, inquiry_id: payload.inquiry_id || null, created_at: new Date().toISOString() });
+    return { logged: true };
+  }
+  const { data } = await sb!.auth.getSession();
+  const r = await fetch('/api/odpoved', { method: 'POST', headers: { Authorization: `Bearer ${data.session?.access_token}`, 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || 'E-mail se nepodařilo odeslat.');
+  return { logged: !!j.logged };
+}
+
+// Dosud odeslané odpovědi k rezervaci nebo poptávce (bez tabulky messages vrátí prázdný seznam).
+export async function sentMessages(field: 'booking_id' | 'inquiry_id', id: string): Promise<Row[]> {
+  try {
+    if (!live) return (await list('messages')).filter((m) => m[field] === id);
+    const { data, error } = await sb!.from('messages').select('*').eq(field, id).order('created_at', { ascending: false });
+    return error ? [] : data;
+  } catch { return []; }
 }

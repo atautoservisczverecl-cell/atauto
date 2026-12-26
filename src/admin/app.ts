@@ -1,6 +1,7 @@
 // Administrace A.T. Autoservis – logika obrazovek (bez frameworku).
 import { CATEGORIES, CONSTRUCTIONS, FAULT_AREAS, SOURCE_TYPES, transmissionSchema } from '../data/prevodovky-schema';
-import { live, sb, list, save, remove, uploadPhoto, deletePhotoFile, photoUrl, stats, publish, demoReset, categories, keyOf, type Row, type Table } from './store';
+import { composeReply } from './reply';
+import { sentMessages, live, sb, list, save, remove, uploadPhoto, deletePhotoFile, photoUrl, stats, publish, demoReset, categories, keyOf, type Row, type Table } from './store';
 
 const $ = <T extends HTMLElement = HTMLElement>(s: string, el: ParentNode = document) => el.querySelector(s) as T;
 const $$ = <T extends HTMLElement = HTMLElement>(s: string, el: ParentNode = document) => Array.from(el.querySelectorAll(s)) as T[];
@@ -81,7 +82,7 @@ function start(who: string) {
   refreshBadge();
 }
 
-const screens: Record<string, () => Promise<void>> = { prehled: overview, rezervace: bookings, realizace: gallery, sluzby: services, menu: menu, stranky: pages, prevodovky: transmissions };
+const screens: Record<string, () => Promise<void>> = { prehled: overview, rezervace: bookings, poptavky: inquiries, realizace: gallery, sluzby: services, menu: menu, stranky: pages, prevodovky: transmissions };
 async function go(tab: string) {
   current = tab;
   $$('.tabs button').forEach((b) => (b.dataset.tab === tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
@@ -92,6 +93,7 @@ async function go(tab: string) {
 
 async function refreshBadge() {
   try { const n = (await list('bookings')).filter((b) => b.status === 'nova').length; const el = $('#badge-new'); el.textContent = String(n); el.hidden = !n; } catch {}
+  try { const n = (await list('inquiries')).filter((b) => b.status === 'nova').length; const el = $('#badge-inq'); el.textContent = String(n); el.hidden = !n; } catch {}
 }
 
 // ---------- PŘEHLED ----------
@@ -140,7 +142,7 @@ async function bookings() {
   const rows = all.filter(f[bkFilter]).sort((a, b) => (a.confirmed_date || a.date).localeCompare(b.confirmed_date || b.date));
   const blocked = await list('blocked_days');
   view().innerHTML = `
-    <div class="vh"><div><h1>Rezervace</h1><p>Termíny z formuláře na webu. Potvrďte je telefonicky nebo e-mailem a změňte stav.</p></div>
+    <div class="vh"><div><h1>Rezervace</h1><p>Termíny z formuláře na webu. V detailu můžete zákazníkovi rovnou odpovědět e-mailem.</p></div>
       <div class="filters">${[['aktivni', 'Aktuální'], ['nova', 'Nové'], ['potvrzena', 'Potvrzené'], ['vse', 'Všechny']].map(([k, l]) => `<button class="chipb" data-f="${k}" aria-pressed="${bkFilter === k}">${l}</button>`).join('')}</div></div>
     ${rows.length ? `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Termín</th><th>Služba</th><th>Zákazník</th><th>Vůz</th><th>Stav</th><th></th></tr></thead><tbody>
       ${rows.map((b) => `<tr class="${b.status === 'nova' ? 'is-new' : ''}">
@@ -164,8 +166,17 @@ async function bookings() {
   $$('[data-unblock]').forEach((b) => (b.onclick = async () => { await remove('blocked_days', b.dataset.unblock!).catch(fail); bookings(); }));
 }
 
+// Rozepsaná odpověď: po odeslání nebo návratu se znovu otevře seznam, ze kterého se odpovídalo.
+function reply(kind: 'bookings' | 'inquiries', row: Row) {
+  $<HTMLDialogElement>('#dlg').close();
+  composeReply(view(), kind, row, { toast, confirm: confirmDlg, done: () => { refreshBadge(); go(kind === 'bookings' ? 'rezervace' : 'poptavky'); } });
+}
+async function showHistory(field: 'booking_id' | 'inquiry_id', id: string) {
+  const box = $('#msgs'); const rows = await sentMessages(field, id);
+  if (rows.length && box.isConnected) box.innerHTML = `<h3>Odeslané e-maily</h3>${rows.map((m) => `<details><summary>${fmtTs(m.created_at)} · ${esc(m.subject)}</summary><p>${esc(m.body)}</p></details>`).join('')}`;
+}
+
 function bookingDetail(b: Row) {
-  const mail = b.email ? `mailto:${encodeURIComponent(b.email)}?subject=${encodeURIComponent('Potvrzení termínu – A.T. Autoservis')}&body=${encodeURIComponent(`Dobrý den,\n\npotvrzujeme termín ${fmtDate(b.confirmed_date || b.date)} (${(b.services || []).join(', ')}).\nAdresa: Nádražní 272, Hostivice.\n\nS pozdravem\nA.T. Autoservis, 721 004 440`)}` : '';
   dialog(`<h2>Rezervace: ${esc(b.name)}</h2>
     <dl class="kv">
       <dt>Služba</dt><dd>${esc((b.services || []).join(', '))}</dd>
@@ -173,7 +184,7 @@ function bookingDetail(b: Row) {
       ${b.date_alt ? `<dt>Náhradní den</dt><dd>${fmtDate(b.date_alt)}</dd>` : ''}
       <dt>Během servisu</dt><dd>${esc(b.wait || '')}</dd>
       <dt>Telefon</dt><dd><a href="tel:${esc(String(b.phone).replace(/\s/g, ''))}">${esc(b.phone)}</a></dd>
-      ${b.email ? `<dt>E-mail</dt><dd><a href="${mail}">${esc(b.email)}</a></dd>` : ''}
+      ${b.email ? `<dt>E-mail</dt><dd>${esc(b.email)}</dd>` : ''}
       <dt>Vůz</dt><dd>${esc([b.brand, b.model, b.year, b.engine, b.km && b.km + ' km'].filter(Boolean).join(' · '))}</dd>
       ${b.vin ? `<dt>VIN / převodovka</dt><dd>${esc(b.vin)}</dd>` : ''}
       ${b.message ? `<dt>Poznámka</dt><dd>${esc(b.message)}</dd>` : ''}
@@ -184,19 +195,76 @@ function bookingDetail(b: Row) {
       <label>Potvrzený den <input type="date" name="confirmed_date" value="${esc(b.confirmed_date || b.date)}"></label>
     </div>
     <label>Interní poznámka <textarea name="admin_note" rows="2" style="min-height:70px">${esc(b.admin_note || '')}</textarea></label>
-    <div class="dlg-acts"><button class="b b-danger" value="delete" formnovalidate>Smazat</button><span style="flex:1"></span>${b.email ? `<a class="b" href="${mail}">Napsat e-mail</a>` : ''}<button class="b" value="cancel" formnovalidate>Zavřít</button><button class="b b-red" value="ok">Uložit</button></div>`,
+    <div class="msgs" id="msgs"></div>
+    <div class="dlg-acts"><button class="b b-danger" value="delete" formnovalidate>Smazat</button><span style="flex:1"></span><button class="b" type="button" id="reply">Odpovědět e-mailem</button><button class="b" value="cancel" formnovalidate>Zavřít</button><button class="b b-red" value="ok">Uložit</button></div>`,
     async (fd, _form, action) => {
       if (action === 'delete') { if (!(await confirmDlg('Opravdu smazat tuto rezervaci?'))) return; await remove('bookings', b.id); toast('Smazáno'); }
       else { await save('bookings', { ...b, status: fd.get('status'), confirmed_date: fd.get('confirmed_date') || null, admin_note: fd.get('admin_note') || null }); toast('Uloženo'); }
       refreshBadge(); bookings();
     });
+  $('#reply').onclick = () => reply('bookings', { ...b, confirmed_date: $<HTMLInputElement>('#dlg-form [name=confirmed_date]').value || b.confirmed_date });
+  showHistory('booking_id', b.id);
+}
+
+// ---------- POPTÁVKY ----------
+const inqLabel: Record<string, string> = { nova: 'Nová', odpovezeno: 'Odpovězeno', hotovo: 'Hotovo' };
+let inqFilter = 'aktivni';
+async function inquiries() {
+  let all: Row[];
+  try { all = await list('inquiries'); }
+  catch (e: any) {
+    if (!/inquiries/.test(e?.message || '')) throw e;
+    view().innerHTML = '<div class="vh"><div><h1>Poptávky</h1></div></div><div class="card"><p class="empty">V databázi zatím chybí tabulka pro poptávky. Spusťte v Supabase soubor supabase/odpovedi.sql. Do té doby chodí poptávky jen na e-mail info@atautoservis.cz.</p></div>';
+    return;
+  }
+  const rows = all.filter((r) => inqFilter === 'vse' || (inqFilter === 'aktivni' ? r.status !== 'hotovo' : r.status === inqFilter));
+  view().innerHTML = `
+    <div class="vh"><div><h1>Poptávky</h1><p>Poptávky oprav z formulářů na webu. V detailu můžete rovnou odpovědět e-mailem nebo poslat cenu.</p></div>
+      <div class="filters">${[['aktivni', 'Aktuální'], ['nova', 'Nové'], ['odpovezeno', 'Odpovězené'], ['vse', 'Všechny']].map(([k, l]) => `<button class="chipb" data-f="${k}" aria-pressed="${inqFilter === k}">${l}</button>`).join('')}</div></div>
+    ${rows.length ? `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Přišlo</th><th>Zákazník</th><th>Vůz</th><th>Závada</th><th>Stav</th><th></th></tr></thead><tbody>
+      ${rows.map((r) => `<tr class="${r.status === 'nova' ? 'is-new' : ''}">
+        <td>${fmtTs(r.created_at)}</td>
+        <td>${esc(r.name)}<br><small>${esc(r.phone || r.email)}</small></td>
+        <td>${esc([r.brand, r.model, r.year].filter(Boolean).join(' '))}</td>
+        <td>${esc(String(r.symptoms || r.message || '').slice(0, 90))}</td>
+        <td><span class="st st-${r.status}">${inqLabel[r.status]}</span></td>
+        <td><button class="b b-sm" data-open="${esc(r.id)}">Detail</button></td></tr>`).join('')}
+    </tbody></table></div>` : `<div class="card"><p class="empty">${inqFilter === 'aktivni' ? 'Žádné aktuální poptávky.' : 'Nic tu není.'}</p></div>`}`;
+  $$('[data-f]').forEach((b) => (b.onclick = () => { inqFilter = b.dataset.f!; inquiries(); }));
+  $$('[data-open]').forEach((b) => (b.onclick = () => inquiryDetail(all.find((x) => x.id === b.dataset.open)!)));
+}
+
+function inquiryDetail(r: Row) {
+  const dd = (label: string, v: unknown) => (v ? `<dt>${label}</dt><dd>${esc(v)}</dd>` : '');
+  dialog(`<h2>Poptávka: ${esc(r.name)}</h2>
+    <dl class="kv">
+      ${r.phone ? `<dt>Telefon</dt><dd><a href="tel:${esc(String(r.phone).replace(/\s/g, ''))}">${esc(r.phone)}</a></dd>` : ''}
+      ${dd('E-mail', r.email)}
+      ${dd('Vůz', [r.brand, r.model, r.year, r.engine, r.km && r.km + ' km'].filter(Boolean).join(' · '))}
+      ${dd('Převodovka', [r.gearbox, r.gearbox_code].filter(Boolean).join(' · '))}
+      ${dd('Projevy závady', r.symptoms)}
+      ${dd('Popis', r.message)}
+      ${dd('Přílohy', r.files ? `${r.files} (najdete je v e-mailu na info@atautoservis.cz)` : '')}
+      <dt>Odesláno</dt><dd>${fmtTs(r.created_at)}</dd>
+    </dl>
+    <label>Stav <select name="status">${Object.entries(inqLabel).map(([k, l]) => `<option value="${k}" ${r.status === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+    <label>Interní poznámka <textarea name="admin_note" rows="2" style="min-height:70px">${esc(r.admin_note || '')}</textarea></label>
+    <div class="msgs" id="msgs"></div>
+    <div class="dlg-acts"><button class="b b-danger" value="delete" formnovalidate>Smazat</button><span style="flex:1"></span><button class="b" type="button" id="reply">Odpovědět e-mailem</button><button class="b" value="cancel" formnovalidate>Zavřít</button><button class="b b-red" value="ok">Uložit</button></div>`,
+    async (fd, _form, action) => {
+      if (action === 'delete') { if (!(await confirmDlg('Opravdu smazat tuto poptávku?'))) return; await remove('inquiries', r.id); toast('Smazáno'); }
+      else { await save('inquiries', { ...r, status: fd.get('status'), admin_note: fd.get('admin_note') || null }); toast('Uloženo'); }
+      refreshBadge(); inquiries();
+    });
+  $('#reply').onclick = () => reply('inquiries', r);
+  showHistory('inquiry_id', r.id);
 }
 
 // potvrzení bez window.confirm (inline)
-function confirmDlg(msg: string): Promise<boolean> {
+function confirmDlg(msg: string, yes = 'Ano, smazat'): Promise<boolean> {
   return new Promise((res) => {
     const d = document.createElement('dialog');
-    d.innerHTML = `<form method="dialog" style="padding:1.25rem;display:grid;gap:1rem"><p>${esc(msg)}</p><div class="dlg-acts"><button class="b" value="no">Ne</button><button class="b b-red" value="yes">Ano, smazat</button></div></form>`;
+    d.innerHTML = `<form method="dialog" style="padding:1.25rem;display:grid;gap:1rem"><p>${esc(msg)}</p><div class="dlg-acts"><button class="b" value="no">Ne</button><button class="b b-red" value="yes">${esc(yes)}</button></div></form>`;
     document.body.append(d); d.showModal(); d.onclose = () => { res(d.returnValue === 'yes'); d.remove(); };
   });
 }
