@@ -32,6 +32,7 @@ import '../../styles/global.css';
       <nav class="tabs" aria-label="Sekce administrace">
         <button data-tab="prehled" aria-current="page">Přehled</button>
         <button data-tab="rezervace">Rezervace <span class="badge" id="badge-new" hidden></span></button>
+        <button data-tab="poptavky">Poptávky <span class="badge" id="badge-inq" hidden></span></button>
         <button data-tab="realizace">Fotky realizací</button>
         <button data-tab="sluzby">Služby</button>
         <button data-tab="menu">Menu</button>
@@ -40,7 +41,7 @@ import '../../styles/global.css';
       </nav>
       <div class="side-foot">
         <button class="b b-red b-full" id="publish">Publikovat změny na web</button>
-        <p class="pub-note" id="pub-note">Rezervace se ukládají hned. Změny obsahu se na webu projeví po publikování.</p>
+        <p class="pub-note" id="pub-note">Rezervace a poptávky se ukládají hned. Změny obsahu se na webu projeví po publikování.</p>
         <a href="/" target="_blank" rel="noopener" class="side-link">Otevřít web ↗</a>
         <button class="side-link" id="passwd" hidden>Změnit heslo</button>
         <button class="side-link" id="logout">Odhlásit <span id="who"></span></button>
@@ -138,6 +139,7 @@ import '../../styles/global.css';
   .st-nova { background: var(--red-soft); color: var(--red); }
   .st-potvrzena { background: #e3f3ea; color: var(--ok); }
   .st-zamitnuta { background: #eceef0; color: var(--text-soft); }
+  .st-odpovezeno { background: #e3f3ea; color: var(--ok); }
   .st-hotovo { background: #e7eefb; color: #2453a6; }
   .filters { display: flex; flex-wrap: wrap; gap: .4rem; }
   .chipb { border: 1px solid #c9ced4; background: #fff; border-radius: 99px; padding: .3rem .8rem; font-size: .85rem; cursor: pointer; }
@@ -179,6 +181,30 @@ import '../../styles/global.css';
   .kv { display: grid; grid-template-columns: max-content 1fr; gap: .3rem 1rem; font-size: .92rem; }
   .kv dt { color: var(--text-soft); }
   .kv dd { margin: 0; overflow-wrap: anywhere; }
+
+  .msgs { font-size: .9rem; display: grid; gap: .4rem; }
+  .msgs:empty { display: none; }
+  .msgs h3 { font-size: .95rem; }
+  .msgs summary { cursor: pointer; padding: .3rem 0; }
+  .msgs details p { white-space: pre-line; background: var(--paper); border-radius: 6px; padding: .7rem .8rem; overflow-wrap: anywhere; }
+
+  .rp { display: grid; gap: 1.25rem; align-items: start; }
+  @media (min-width: 1180px) { .rp { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+  .rp-form { display: grid; gap: 1rem; }
+  .rp-lab { display: grid; gap: .35rem; font-weight: 600; font-size: .88rem; }
+  .rp-tpl, .rp-sw { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .rp-tpl .b, .rp-sw .b { font-family: var(--font-body); min-height: 42px; }
+  .rp .b[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .rp textarea { min-height: 240px; line-height: 1.5; }
+  .rp-item { display: grid; grid-template-columns: minmax(0, 1fr) 110px 42px; gap: .4rem; margin-bottom: .4rem; }
+  .rp-form [hidden] { display: none !important; }
+  .rp-prev { background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .rp-bar { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: space-between; align-items: center; padding: .7rem 1rem; border-bottom: 1px solid var(--line); }
+  .rp-bar h2 { font-size: 1.05rem; }
+  .rp-head { padding: .8rem 1rem; border-bottom: 1px solid var(--line); font-size: .9rem; color: var(--text-soft); overflow-wrap: anywhere; }
+  .rp-head strong { display: block; color: var(--text); font-size: 1.05rem; }
+  .rp-prev iframe { display: block; border: 0; width: 100%; margin: 0 auto; background: #f2f3f5; }
+  .rp-prev iframe.m { max-width: 390px; }
 
   .toast { position: fixed; bottom: max(16px, env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; padding: .7rem 1.1rem; border-radius: 8px; font-size: .92rem; z-index: 100; box-shadow: 0 10px 30px rgba(0,0,0,.3); }
   .toast.bad { background: var(--red); }

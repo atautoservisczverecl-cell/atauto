@@ -1,6 +1,7 @@
 // Vercel Serverless Function: příjem poptávky z formuláře a odeslání e-mailem přes Resend.
 // Proměnné prostředí: RESEND_API_KEY, INQUIRY_TO (příjemce), INQUIRY_FROM (ověřený odesílatel v Resend).
 import { staffEmail, customerEmail } from './_email.js';
+import { SUPABASE_URL, SUPABASE_KEY } from './_admin.js';
 export const config = { api: { bodyParser: false } };
 
 const MAX_FILES = 3, MAX_TOTAL = 8 * 1024 * 1024;
@@ -34,6 +35,7 @@ export default async function handler(req, res) {
       attachments.push({ filename: f.name, content: Buffer.from(await f.arrayBuffer()).toString('base64') });
     }
 
+    const saved = fields.form === 'rezervace' ? null : saveInquiry({ ...fields, name, phone, email }, attachments.length);
     const staff = staffEmail(fields, name);
     const msg = {
       to: (process.env.INQUIRY_TO || 'info@atautoservis.cz').split(',').map((s) => s.trim()).filter(Boolean),
@@ -47,6 +49,7 @@ export default async function handler(req, res) {
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),
     });
+    await saved; // do administrace se poptávka uloží, i kdyby e-mail neodešel
     const send = (from) => post({ from, ...msg });
     const FROM = process.env.INQUIRY_FROM || 'Web A.T. Autoservis <web@atautoservis.cz>';
     let r = await send(FROM);
@@ -68,6 +71,17 @@ export default async function handler(req, res) {
   } catch (e) {
     console.error(e); return res.status(500).json({ ok: false, error: 'Odeslání se nepovedlo. Zavolejte nám prosím.' });
   }
+}
+
+// Uloží poptávku pro administraci. Chyba (např. chybějící tabulka) nesmí zabránit odeslání e-mailu.
+const INQUIRY_COLS = ['form', 'name', 'phone', 'email', 'brand', 'model', 'year', 'engine', 'km', 'gearbox', 'gearbox_code', 'symptoms', 'message', 'page'];
+async function saveInquiry(fields, files) {
+  const row = { files };
+  for (const k of INQUIRY_COLS) row[k] = fields[k] ? String(fields[k]).slice(0, 5000) : k === 'name' || k === 'phone' ? '' : null;
+  try {
+    const r = await fetch(`${SUPABASE_URL}/rest/v1/inquiries`, { method: 'POST', signal: AbortSignal.timeout(4000), headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}`, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify(row) });
+    if (!r.ok) console.error('inquiry save', r.status, (await r.text()).slice(0, 300));
+  } catch (e) { console.error('inquiry save', e); }
 }
 
 // Diagnostika odesílání (bez tajných údajů): /stav-odesilani/
