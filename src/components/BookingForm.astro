@@ -37,7 +37,7 @@ const waitOptions = [
 const years = Array.from({ length: new Date().getFullYear() - 1989 }, (_, i) => new Date().getFullYear() - i);
 const id = 'rez';
 ---
-<form class="bform" id="rezervace-form" method="post" action="/api/poptavka" novalidate data-booking data-slots={JSON.stringify(serviceSlots)}>
+<form class="bform" id="rezervace-form" method="post" action="/api/poptavka/" novalidate data-booking data-slots={JSON.stringify(serviceSlots)}>
   <input type="hidden" name="form" value="rezervace" />
   <input type="hidden" name="page" value={Astro.url.pathname} />
   <input type="hidden" name="ts" value="" />
@@ -384,25 +384,24 @@ const id = 'rez';
       const btn = form.querySelector<HTMLButtonElement>('.btn-submit')!;
       btn.disabled = true; const label = btn.innerHTML; btn.textContent = 'Odesílám…';
       const fd = new FormData(form);
-      let demo = false, saved = false;
+      const demo = !live; let saved = false;
       const s = (k: string) => (String(fd.get(k) || '').trim() || null);
       try {
         await insert('bookings', { services: fd.getAll('services'), date: s('date'), time_window: s('time'), wait: s('wait'), brand: s('brand'), model: s('model'), year: s('year'), engine: s('engine'), km: s('km'), vin: s('vin'), name: s('name'), phone: s('phone'), email: s('email'), message: s('message') });
         saved = true;
       } catch {}
       try {
+        if (demo) throw 0; // náhled bez serveru
         const res = await fetch(form.action, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
-        if (res.status === 404 || res.status === 405) demo = true;
-        else if (!res.ok) { const j = await res.json().catch(() => ({})); throw new Error(j.error || 'Odeslání se nepovedlo.'); }
-      } catch (ex: any) {
-        if (ex instanceof TypeError || location.hostname.endsWith('claude.ai') || location.protocol === 'file:') demo = true;
-        else if (saved) { /* rezervace je v databázi, jen e-mail neodešel */ }
+        if (!res.ok) throw new Error('Odeslání se nepovedlo.');
+      } catch {
+        if (demo || saved) { /* rezervace je uložená (v databázi, v náhledu v prohlížeči), jen e-mail neodešel */ }
         else { btn.disabled = false; btn.innerHTML = label; return showError('Rezervaci se nepodařilo odeslat. Zkuste to prosím znovu, nebo zavolejte na 721 004 440.'); }
       }
       const w = window as any; (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', form_id: 'rezervace', services: fd.getAll('services').join(', '), page_path: location.pathname }); if (typeof w.fbq === 'function') w.fbq('track', 'Lead', { content_name: 'rezervace' });
       success.querySelector<HTMLElement>('.sum')!.textContent = `${fd.getAll('services').join(' + ')} · ${fmt(String(fd.get('date')))}${fd.get('time') ? `, ${fd.get('time')}` : ''}${fd.get('wait') ? ` · ${fd.get('wait')}` : ''}`;
       form.hidden = true; success.hidden = false;
-      if (demo && !live) success.querySelector<HTMLElement>('.demo-note')!.hidden = false;
+      if (demo) success.querySelector<HTMLElement>('.demo-note')!.hidden = false;
       success.style.scrollMarginTop = '96px'; success.focus({ preventScroll: true }); success.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
