@@ -7,7 +7,7 @@ const { compact = false, id = 'poptavka-form' } = Astro.props;
 const brands = ['Alfa Romeo','Audi','BMW','Citroën','Cupra','Dacia','Fiat','Ford','Honda','Hyundai','Chevrolet','Chrysler','Jaguar','Jeep','Kia','Land Rover','Lexus','Mazda','Mercedes-Benz','Mini','Mitsubishi','Nissan','Opel','Peugeot','Porsche','Renault','Seat','Subaru','Suzuki','Škoda','Toyota','Volkswagen','Volvo','Jiná značka'];
 const years = Array.from({ length: new Date().getFullYear() - 1989 }, (_, i) => new Date().getFullYear() - i);
 ---
-<form class="iform" id={id} method="post" action="/api/poptavka" enctype="multipart/form-data" novalidate data-inquiry>
+<form class="iform" id={id} method="post" action="/api/poptavka/" enctype="multipart/form-data" novalidate data-inquiry>
   <input type="hidden" name="form" value={compact ? 'kratka-poptavka' : 'poptavka'} />
   <input type="hidden" name="page" value={Astro.url.pathname} />
   <input type="hidden" name="ts" value="" />
@@ -62,7 +62,7 @@ const years = Array.from({ length: new Date().getFullYear() - 1989 }, (_, i) => 
     <div class="f"><label for={`${id}-msg`}>Popis problému *</label><textarea id={`${id}-msg`} name="message" rows={compact ? 3 : 5} required placeholder="Kdy se závada projevuje (za studena, po zahřátí, při rozjezdu…), chybové kódy, co už se opravovalo."></textarea></div>
     {!compact && (
       <div class="f">
-        <label for={`${id}-files`} class="upload"><Icon name="upload" /> <span>Přiložit fotky nebo diagnostický protokol <small>JPG, PNG, HEIC nebo PDF, max. 3 soubory, celkem do 8 MB</small></span></label>
+        <label for={`${id}-files`} class="upload"><Icon name="upload" /> <span>Přiložit fotky nebo diagnostický protokol <small>JPG, PNG, HEIC nebo PDF, max. 3 soubory, fotky zmenšíme automaticky</small></span></label>
         <input id={`${id}-files`} name="files" type="file" accept="image/*,.pdf,.heic" multiple class="file" />
         <p class="file-list" aria-live="polite"></p>
       </div>
@@ -115,7 +115,21 @@ const years = Array.from({ length: new Date().getFullYear() - 1989 }, (_, i) => 
   .demo-note { font-size: .88rem; background: #fff6d6; border: 1px solid #e8d48a; padding: .6rem .8rem; border-radius: var(--radius); }
 </style>
 <script>
-  const MAX_FILES = 3, MAX_BYTES = 8 * 1024 * 1024;
+  import { live } from '../lib/cms-public';
+  // Vercel odmítne požadavek nad 4,5 MB (chyba 413), proto se fotky před odesláním zmenší a přílohy drží pod 4 MB.
+  const MAX_FILES = 3, MAX_BYTES = 4 * 1024 * 1024, MAX_SIDE = 2000;
+  const size = (a: File[]) => a.reduce((s, f) => s + f.size, 0);
+  async function shrink(f: File): Promise<File> {
+    if (!/^image\//.test(f.type) || f.size < 500 * 1024) return f;
+    try {
+      const bmp = await createImageBitmap(f);
+      const k = Math.min(1, MAX_SIDE / Math.max(bmp.width, bmp.height));
+      const c = document.createElement('canvas'); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+      const x = c.getContext('2d')!; x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(bmp, 0, 0, c.width, c.height); bmp.close();
+      const blob = await new Promise<Blob | null>((ok) => c.toBlob(ok, 'image/jpeg', 0.82));
+      return blob && blob.size < f.size ? new File([blob], f.name.replace(/\.\w+$/, '') + '.jpg', { type: 'image/jpeg' }) : f;
+    } catch { return f; } // formát, který prohlížeč neumí otevřít (např. HEIC), se pošle beze změny
+  }
   document.querySelectorAll<HTMLFormElement>('form[data-inquiry]').forEach((form) => {
     const ts = form.querySelector<HTMLInputElement>('input[name=ts]');
     if (ts) ts.value = String(Date.now());
@@ -138,21 +152,28 @@ const years = Array.from({ length: new Date().getFullYear() - 1989 }, (_, i) => 
         const name = form.querySelector(`label[for="${invalid[0].id}"]`)?.textContent?.replace('*', '').trim();
         return showError(`Vyplňte prosím pole „${name ?? 'označené hvězdičkou'}“.`, invalid[0]);
       }
-      if (files?.files) {
-        const arr = Array.from(files.files);
-        if (arr.length > MAX_FILES) return showError('Přiložte nejvýše 3 soubory.', files);
-        if (arr.reduce((s, f) => s + f.size, 0) > MAX_BYTES) return showError('Soubory jsou dohromady větší než 8 MB. Zmenšete je nebo pošlete méně fotek.', files);
-      }
+      const picked = Array.from(files?.files ?? []);
+      if (picked.length > MAX_FILES) return showError('Přiložte nejvýše 3 soubory.', files);
       const btn = form.querySelector<HTMLButtonElement>('.btn-submit')!;
       btn.disabled = true; const label = btn.innerHTML; btn.textContent = 'Odesílám…';
-      let demo = false;
-      try {
-        const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-        if (res.status === 404 || res.status === 405) demo = true;
-        else if (!res.ok) { const j = await res.json().catch(() => ({})); throw new Error(j.error || 'Odeslání se nepovedlo.'); }
-      } catch (ex: any) {
-        if (ex instanceof TypeError || location.hostname.endsWith('claude.ai') || location.protocol === 'file:') demo = true;
-        else { btn.disabled = false; btn.innerHTML = label; return showError(ex.message?.includes('Zavolejte') ? 'Poptávku se nepodařilo odeslat. Zkuste to prosím znovu, nebo zavolejte na 721 004 440.' : `${ex.message} Zkuste to prosím znovu, nebo zavolejte na 721 004 440.`); }
+      const fail = (msg: string, field?: Element | null) => { btn.disabled = false; btn.innerHTML = label; showError(msg, field); };
+      const body = new FormData(form);
+      if (picked.length) {
+        const small = await Promise.all(picked.map(shrink));
+        if (size(small) > MAX_BYTES) return fail('Přílohy jsou příliš velké (dohromady nejvýše 4 MB). Pošlete jich prosím méně, nebo poptávku odešlete bez nich a soubory nám pošlete na info@atautoservis.cz.', files);
+        body.delete('files'); small.forEach((f) => body.append('files', f, f.name));
+      }
+      // Potvrzení se zobrazí jen tehdy, když server příjem opravdu potvrdí (výjimkou je náhled bez serveru).
+      const demo = !live;
+      if (!demo) {
+        let ok = false, msg = '';
+        try {
+          const res = await fetch(form.action, { method: 'POST', body, headers: { Accept: 'application/json' } });
+          const j = await res.json().catch(() => ({}));
+          ok = res.ok && j.ok === true;
+          if (res.status === 400 && typeof j.error === 'string') msg = j.error;
+        } catch {}
+        if (!ok) return fail(msg || 'Poptávku se nepodařilo odeslat. Zkuste to prosím znovu, nebo zavolejte na 721 004 440.');
       }
       const w = window as any; (w.dataLayer = w.dataLayer || []).push({ event: 'generate_lead', form_id: form.id, page_path: location.pathname }); if (typeof w.fbq === 'function') w.fbq('track', 'Lead', { content_name: 'poptavka' });
       form.hidden = true; success.hidden = false;
